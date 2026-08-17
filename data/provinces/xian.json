@@ -1,0 +1,203 @@
+{
+  "id": "xian",
+  "name_en": "Xi'an",
+  "name_zh": "西安",
+  "en": [
+    {
+      "id": "xian-001",
+      "date": "August 17, 2026",
+      "region": "Shaanxi · Xi'an",
+      "dishes": [
+        {
+          "name": "Yangrou Paomo（羊肉泡馍）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Hand-Torn",
+            "Millennium-Old"
+          ],
+          "description": "Xi'an's soul food and the city's undisputed culinary crown. A dense, unleavened flatbread (饦饦馍) is torn by hand into chickpea-sized morsels, then submerged in a milky lamb broth that has simmered for hours with lamb bones, marrow, and over a dozen spices. Topped with tender lamb slices, wood ear fungus, glass noodles, and cilantro, finished with a spoonful of chili paste and pickled garlic.",
+          "history": "With roots tracing back over 1,000 years to the Tang and Song Dynasties, yangrou paomo grew up along the Silk Road, where Muslim Hui traders and caravan merchants needed a hearty, portable meal. Legend says the dish was popularized by Zhao Kuangyin, the founding emperor of the Song Dynasty, who craved the humble lamb-and-bread soup of his youth. Today it is Xi'an's most famous dish and a recognized national intangible cultural heritage.",
+          "method": "1. Simmer lamb bones, marrow, and leg meat for 6+ hours with star anise, cinnamon, fennel, ginger, and Sichuan peppercorn until the broth turns milky.<br>2. Tear the unleavened flatbread (饦饦馍) by hand into chickpea-sized pieces — the smaller, the better.<br>3. Blanch the torn bread briefly in boiling water to soften.<br>4. Place bread in a bowl, ladle the rich lamb broth over it.<br>5. Top with sliced lamb, wood ear fungus, glass noodles, and cilantro.<br>6. Finish with chili paste and pickled garlic on the side.",
+          "eatingGuide": "<b>The tearing is part of the ritual — don't let them do it for you.</b> Sit down, wash your hands, and tear the flatbread into pieces the size of a soybean. The smaller you tear, the more broth each piece absorbs. Season it yourself with chili paste and pickled garlic. Eat the bread and broth together with chopsticks, sipping the soup between bites. Locals order it '水围城' (water surrounding the city) for extra broth.",
+          "culturalCode": "<b>Eating paomo is a social ritual, not fast food.</b> In old Xi'an, friends gather around a table, tearing bread and talking for an hour before the soup even arrives. The slow, meditative act of tearing the bread is as important as the eating. Hui Muslim culture deeply shaped this dish — look for the halal (清真) sign, which guarantees authentic lamb and no pork.",
+          "honestTalk": "<b>Tear it yourself or the locals will quietly judge you.</b> Pre-torn machine-cut bread is considered sacrilege. The dish is filling — one bowl can easily be a whole meal. Go to a place with '老字号' (old brand) in the name, like Laosunjia (老孙家) or Tong Sheng Xiang (同盛祥). Expect ¥30-50 for an authentic bowl."
+        },
+        {
+          "name": "Roujiamo（肉夹馍）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Meat Lover",
+            "Century-old Tradition"
+          ],
+          "description": "Often called 'the world's oldest hamburger,' roujiamo is Xi'an's legendary street sandwich. Succulent pork belly is braised for hours in a master broth of over 20 spices until it collapses into rich, glossy shreds, then stuffed into a freshly baked, crisp-shelled flatbread (白吉馍) that shatters when you bite. The contrast of crunchy bread and melting meat is pure street-food perfection.",
+          "history": "Dating back to the Qin Dynasty (3rd century BC), roujiamo is one of China's oldest recorded foods. The name literally means 'meat in bread,' and its lineage is often claimed to predate the Western hamburger by nearly 2,000 years. The flatbread, baijimo, originated in the Tang Dynasty as a portable ration for soldiers and merchants on the Silk Road.",
+          "method": "1. Braise pork belly in a spiced master broth with star anise, cinnamon, cloves, and rock sugar for 3-4 hours until tender.<br>2. Pull the braised pork into chunky shreds, keeping some fat for richness.<br>3. Bake the baijimo flatbread in a clay oven until the shell is crisp and blistered.<br>4. Split the hot bread, stuff generously with shredded pork.<br>5. Spoon a little braising broth over the meat, add chopped cilantro and green chili if desired.",
+          "eatingGuide": "<b>Eat it immediately, while the bread is still crackling.</b> The magic is the contrast — crisp shell, soft crumb, and juicy, melting meat. Ask for '肥瘦' (fat and lean mixed) for the best flavor; pure lean is drier. One is a snack, two is a meal. Pair it with a bowl of liangpi for the classic Xi'an combo.",
+          "culturalCode": "<b>The taste of a thousand years of street commerce.</b> Roujiamo stalls have fed Xi'an for millennia, from Silk Road merchants to modern commuters. The best shops have been run by the same families for generations, guarding secret braising broths that never fully cool. In Muslim Xi'an, you'll also find the beef version (腊汁牛肉夹馍) made with halal beef.",
+          "honestTalk": "<b>The best ones are at small, crowded street stalls, not fancy restaurants.</b> Look for a queue of locals and a giant pot of braising pork visible at the front. The '樊记' (Fan's) brand is the most famous, but humble neighborhood stalls are often just as good. Expect ¥10-15 each. The fat is the flavor — don't ask for lean."
+        },
+        {
+          "name": "Liangpi（凉皮）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Summer",
+            "Refreshing",
+            "Street Food"
+          ],
+          "description": "Xi'an's answer to summer heat — silky, translucent noodles made from wheat starch, served cold and slicked with a bright dressing of chili oil, black vinegar, garlic water, and sesame paste. Topped with julienned cucumber, blanched bean sprouts, and a sprinkle of crushed peanuts. It's the perfect cool, sour, spicy, chewy counterpoint to the city's heavier lamb and pork dishes.",
+          "history": "Liangpi has been a Xi'an staple for over 2,000 years, with legends tracing it to the Qin Dynasty (221-206 BC), when rice farmers near the ancient capital first steamed starch into sheets and cut them into noodles. Over centuries it evolved into the wheat-starch version eaten today, becoming the city's defining summer street food.",
+          "method": "1. Mix wheat flour and water into a dough, then wash the dough in water to separate starch from gluten.<br>2. Let the starch water settle, pour off the clear liquid, keeping the settled starch.<br>3. Steam the starch in thin layers until translucent, then cool.<br>4. Cut the steamed sheets into wide ribbon noodles.<br>5. Toss with chili oil, black vinegar, garlic water, and a touch of sesame paste.<br>6. Top with julienned cucumber, bean sprouts, and crushed peanuts.",
+          "eatingGuide": "<b>Mix everything thoroughly before the first bite.</b> The dressing pools at the bottom, so toss the noodles until every strand is slick and red. It should be cold, sour, and gently numbing. Order it '加辣' (extra spicy) if you can handle heat, or ask for less chili oil if you can't. It's the perfect partner to a hot roujiamo — the classic '三秦套餐' (Shaanxi combo).",
+          "culturalCode": "<b>The official cooling system of a city that bakes in summer.</b> Xi'an summers are brutal, and liangpi is how the city survives them. The sight of vendors slicing glossy, translucent noodles and tossing them with red chili oil is as much a part of Xi'an street life as the city walls themselves.",
+          "honestTalk": "<b>It looks simple, but the texture is everything.</b> Great liangpi is bouncy and slippery, never mushy. The rice version (米皮) is thicker and softer; the wheat version (面皮) is more elastic. Try both. The famous '魏家凉皮' chain is consistent, but a packed street stall at lunchtime is usually better. ¥8-15 a bowl."
+        },
+        {
+          "name": "Biang Biang Noodles（Biangbiang面/油泼面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Hand-Pulled",
+            "Spicy",
+            "Shaanxi Classic"
+          ],
+          "description": "The noodle with the most complex Chinese character in the language (58 strokes). Thick, belt-wide noodles are hand-slapped and pulled to order, then buried under a mound of minced garlic, chili flakes, and chopped scallions. A sizzling ladle of smoking-hot oil is poured over the top, blooming the chili into a fragrant, crimson slick that clings to every wide, chewy strand.",
+          "history": "Biang biang noodles come from the Guanzhong Plain, the wheat-growing heartland surrounding Xi'an. The dish's name is onomatopoeic — said to mimic the 'biang biang' sound of the dough being slapped against the table. Its famous 58-stroke character is legendary for being so complex that no dictionary could contain it, symbolizing the region's deep, earthy noodle culture.",
+          "method": "1. Knead high-gluten wheat flour, water, and salt into a firm dough, rest for an hour.<br>2. Cut into thick strips, then slap and stretch each strip by hand into long, belt-wide noodles.<br>3. Boil the noodles until wide, springy, and slightly chewy.<br>4. Arrange minced garlic, chili flakes, and chopped scallions on top.<br>5. Heat a generous ladle of oil until smoking, pour directly over the garlic and chili.<br>6. Splash with soy sauce and black vinegar, toss and serve.",
+          "eatingGuide": "<b>Mix it the moment the hot oil hits.</b> The sizzle is the signal — toss immediately so every wide noodle is coated in the blooming chili oil. The noodles should be thick, wide, and gloriously chewy, not soft. Eat them noisily; slurping is correct here. A splash of black vinegar at the end brightens everything.",
+          "culturalCode": "<b>A dish written in a character so famous it became a legend.</b> The 58-stroke 'biang' character is a cultural artifact in itself, found only in this dish's name. It represents the Guanzhong people's love of hearty, unpretentious wheat food — the staple that built the armies and merchants of the ancient capital.",
+          "honestTalk": "<b>It's oily and glorious — embrace it.</b> The hot oil is the point, not a mistake. If you're watching calories, this is the wrong dish. The wide noodles are a workout for your chopsticks; don't be shy about using both hands. Find a shop that slaps the dough in front of you — that's the sign of fresh, authentic biang biang mian. ¥15-25 a bowl."
+        },
+        {
+          "name": "Hulu Chicken（葫芦鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Imperial",
+            "Crispy"
+          ],
+          "description": "Xi'an's most famous banquet dish, shaped like a gourd (葫芦). A whole chicken is bound into a graceful hourglass form, then poached, steamed, and finally deep-fried until the skin blisters into shatteringly crisp, golden-brown crackling while the meat stays impossibly moist. Served whole, it's torn apart with gloved hands and dipped in Sichuan pepper-salt.",
+          "history": "Hulu chicken traces back to the Tang Dynasty (618-907 AD), when it was served at the imperial court of Chang'an, then the largest city on earth. The three-step cooking method — poach, steam, fry — was refined by the celebrated Tang minister and gourmand Wei Juyuan, whose legendary 'Shaowei feast' included the dish. It remains Xi'an's proudest banquet centerpiece.",
+          "method": "1. Select a whole young chicken, truss it into a gourd-like shape with twine.<br>2. Poach gently in a spiced broth until just cooked through.<br>3. Steam to lock in moisture and deepen flavor.<br>4. Air-dry briefly, then deep-fry at high heat until the skin is golden and crackling.<br>5. Serve whole with Sichuan pepper-salt (花椒盐) for dipping.",
+          "eatingGuide": "<b>Put on the glove and tear it apart with your hands.</b> Hulu chicken is finger food — the proper way is to pull it apart while hot, letting the steam rise. The skin is the prize: shatteringly crisp, with a whisper of aromatic oil. Dip each piece in the Sichuan pepper-salt, which numbs and brightens the rich meat.",
+          "culturalCode": "<b>A dish born in the banquet halls of the world's greatest ancient capital.</b> When Tang Dynasty Chang'an hosted envoys from across Asia, hulu chicken was the kind of theatrical centerpiece that displayed the empire's culinary sophistication. Ordering it in Xi'an today connects you to 1,300 years of imperial dining.",
+          "honestTalk": "<b>The best versions are in the famous '老字号' restaurants, not street stalls.</b> This is a proper sit-down dish. Xi'an's '西安饭庄' (Xi'an Restaurant) is the classic name to try it. It's meant for sharing — order it as the centerpiece of a group meal. The skin is sensational hot but loses its crackle as it cools, so dig in immediately. ¥80-150 for a whole chicken."
+        },
+        {
+          "name": "Zeng Gao（甑糕）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Sweet",
+            "Breakfast",
+            "Ancient Recipe"
+          ],
+          "description": "Xi'an's ancient breakfast dessert, named after the zeng — a clay or iron steaming vessel used in China for over 3,000 years. Layer upon layer of glutinous rice and jujubes (red dates) are steamed for hours until they fuse into a dense, sticky, naturally sweet cake the color of mahogany. Served hot, cut into wedges, its caramelized jujube sweetness needs no added sugar.",
+          "history": "Zeng gao is one of China's oldest surviving dishes, with a lineage stretching back to the Bronze Age. The 'zeng' steamer it's cooked in was the predecessor of the modern steamer, and the technique of layering rice with jujubes appears in texts from the Western Zhou Dynasty (11th century BC). In Xi'an it has been a breakfast staple for generations, sold from dawn by street vendors.",
+          "method": "1. Soak glutinous rice overnight until fully hydrated.<br>2. Pit and soak red dates (jujubes).<br>3. In a zeng steamer, layer glutinous rice and jujubes in alternating rows.<br>4. Steam for 4-6 hours until the rice is sticky and the jujubes have melted into a dark syrup.<br>5. Serve hot, scooping into wedges as the jujube syrup oozes between the rice layers.",
+          "eatingGuide": "<b>Eat it hot, ideally at dawn.</b> Zeng gao is at its best fresh from the steamer, when the jujube syrup is molten and the rice is at peak stickiness. A spoonful should stretch into glossy strings. It's naturally sweet from the dates — resist adding sugar. Pair it with a cup of tea for the perfect old-Xi'an breakfast.",
+          "culturalCode": "<b>A breakfast that tastes of three thousand years.</b> The zeng vessel is a direct link to China's earliest cooking technology. Eating zeng gao is eating living history — the same layered rice-and-jujube sweetness that fed the farmers and officials of the Zhou Dynasty capital, not far from today's Xi'an.",
+          "honestTalk": "<b>It's much sweeter and denser than it looks.</b> A small wedge is plenty — it's rich, sticky, and filling. Look for the early-morning vendors with the tall steaming pot, usually gone by 10 AM. The street version in the Muslim Quarter and around the city wall is the real deal. ¥5-10 for a generous portion."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "xian-001",
+      "date": "August 17, 2026",
+      "region": "Shaanxi · Xi'an",
+      "dishes": [
+        {
+          "name": "Yangrou Paomo（羊肉泡馍）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Hand-Torn",
+            "Millennium-Old"
+          ],
+          "description": "Xi'an's soul food and the city's undisputed culinary crown. A dense, unleavened flatbread (饦饦馍) is torn by hand into chickpea-sized morsels, then submerged in a milky lamb broth that has simmered for hours with lamb bones, marrow, and over a dozen spices. Topped with tender lamb slices, wood ear fungus, glass noodles, and cilantro, finished with a spoonful of chili paste and pickled garlic.",
+          "history": "With roots tracing back over 1,000 years to the Tang and Song Dynasties, yangrou paomo grew up along the Silk Road, where Muslim Hui traders and caravan merchants needed a hearty, portable meal. Legend says the dish was popularized by Zhao Kuangyin, the founding emperor of the Song Dynasty, who craved the humble lamb-and-bread soup of his youth. Today it is Xi'an's most famous dish and a recognized national intangible cultural heritage.",
+          "method": "1. Simmer lamb bones, marrow, and leg meat for 6+ hours with star anise, cinnamon, fennel, ginger, and Sichuan peppercorn until the broth turns milky.<br>2. Tear the unleavened flatbread (饦饦馍) by hand into chickpea-sized pieces — the smaller, the better.<br>3. Blanch the torn bread briefly in boiling water to soften.<br>4. Place bread in a bowl, ladle the rich lamb broth over it.<br>5. Top with sliced lamb, wood ear fungus, glass noodles, and cilantro.<br>6. Finish with chili paste and pickled garlic on the side.",
+          "eatingGuide": "<b>The tearing is part of the ritual — don't let them do it for you.</b> Sit down, wash your hands, and tear the flatbread into pieces the size of a soybean. The smaller you tear, the more broth each piece absorbs. Season it yourself with chili paste and pickled garlic. Eat the bread and broth together with chopsticks, sipping the soup between bites. Locals order it '水围城' (water surrounding the city) for extra broth.",
+          "culturalCode": "<b>Eating paomo is a social ritual, not fast food.</b> In old Xi'an, friends gather around a table, tearing bread and talking for an hour before the soup even arrives. The slow, meditative act of tearing the bread is as important as the eating. Hui Muslim culture deeply shaped this dish — look for the halal (清真) sign, which guarantees authentic lamb and no pork.",
+          "honestTalk": "<b>Tear it yourself or the locals will quietly judge you.</b> Pre-torn machine-cut bread is considered sacrilege. The dish is filling — one bowl can easily be a whole meal. Go to a place with '老字号' (old brand) in the name, like Laosunjia (老孙家) or Tong Sheng Xiang (同盛祥). Expect ¥30-50 for an authentic bowl."
+        },
+        {
+          "name": "Roujiamo（肉夹馍）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Meat Lover",
+            "Century-old Tradition"
+          ],
+          "description": "Often called 'the world's oldest hamburger,' roujiamo is Xi'an's legendary street sandwich. Succulent pork belly is braised for hours in a master broth of over 20 spices until it collapses into rich, glossy shreds, then stuffed into a freshly baked, crisp-shelled flatbread (白吉馍) that shatters when you bite. The contrast of crunchy bread and melting meat is pure street-food perfection.",
+          "history": "Dating back to the Qin Dynasty (3rd century BC), roujiamo is one of China's oldest recorded foods. The name literally means 'meat in bread,' and its lineage is often claimed to predate the Western hamburger by nearly 2,000 years. The flatbread, baijimo, originated in the Tang Dynasty as a portable ration for soldiers and merchants on the Silk Road.",
+          "method": "1. Braise pork belly in a spiced master broth with star anise, cinnamon, cloves, and rock sugar for 3-4 hours until tender.<br>2. Pull the braised pork into chunky shreds, keeping some fat for richness.<br>3. Bake the baijimo flatbread in a clay oven until the shell is crisp and blistered.<br>4. Split the hot bread, stuff generously with shredded pork.<br>5. Spoon a little braising broth over the meat, add chopped cilantro and green chili if desired.",
+          "eatingGuide": "<b>Eat it immediately, while the bread is still crackling.</b> The magic is the contrast — crisp shell, soft crumb, and juicy, melting meat. Ask for '肥瘦' (fat and lean mixed) for the best flavor; pure lean is drier. One is a snack, two is a meal. Pair it with a bowl of liangpi for the classic Xi'an combo.",
+          "culturalCode": "<b>The taste of a thousand years of street commerce.</b> Roujiamo stalls have fed Xi'an for millennia, from Silk Road merchants to modern commuters. The best shops have been run by the same families for generations, guarding secret braising broths that never fully cool. In Muslim Xi'an, you'll also find the beef version (腊汁牛肉夹馍) made with halal beef.",
+          "honestTalk": "<b>The best ones are at small, crowded street stalls, not fancy restaurants.</b> Look for a queue of locals and a giant pot of braising pork visible at the front. The '樊记' (Fan's) brand is the most famous, but humble neighborhood stalls are often just as good. Expect ¥10-15 each. The fat is the flavor — don't ask for lean."
+        },
+        {
+          "name": "Liangpi（凉皮）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Summer",
+            "Refreshing",
+            "Street Food"
+          ],
+          "description": "Xi'an's answer to summer heat — silky, translucent noodles made from wheat starch, served cold and slicked with a bright dressing of chili oil, black vinegar, garlic water, and sesame paste. Topped with julienned cucumber, blanched bean sprouts, and a sprinkle of crushed peanuts. It's the perfect cool, sour, spicy, chewy counterpoint to the city's heavier lamb and pork dishes.",
+          "history": "Liangpi has been a Xi'an staple for over 2,000 years, with legends tracing it to the Qin Dynasty (221-206 BC), when rice farmers near the ancient capital first steamed starch into sheets and cut them into noodles. Over centuries it evolved into the wheat-starch version eaten today, becoming the city's defining summer street food.",
+          "method": "1. Mix wheat flour and water into a dough, then wash the dough in water to separate starch from gluten.<br>2. Let the starch water settle, pour off the clear liquid, keeping the settled starch.<br>3. Steam the starch in thin layers until translucent, then cool.<br>4. Cut the steamed sheets into wide ribbon noodles.<br>5. Toss with chili oil, black vinegar, garlic water, and a touch of sesame paste.<br>6. Top with julienned cucumber, bean sprouts, and crushed peanuts.",
+          "eatingGuide": "<b>Mix everything thoroughly before the first bite.</b> The dressing pools at the bottom, so toss the noodles until every strand is slick and red. It should be cold, sour, and gently numbing. Order it '加辣' (extra spicy) if you can handle heat, or ask for less chili oil if you can't. It's the perfect partner to a hot roujiamo — the classic '三秦套餐' (Shaanxi combo).",
+          "culturalCode": "<b>The official cooling system of a city that bakes in summer.</b> Xi'an summers are brutal, and liangpi is how the city survives them. The sight of vendors slicing glossy, translucent noodles and tossing them with red chili oil is as much a part of Xi'an street life as the city walls themselves.",
+          "honestTalk": "<b>It looks simple, but the texture is everything.</b> Great liangpi is bouncy and slippery, never mushy. The rice version (米皮) is thicker and softer; the wheat version (面皮) is more elastic. Try both. The famous '魏家凉皮' chain is consistent, but a packed street stall at lunchtime is usually better. ¥8-15 a bowl."
+        },
+        {
+          "name": "Biang Biang Noodles（Biangbiang面/油泼面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Hand-Pulled",
+            "Spicy",
+            "Shaanxi Classic"
+          ],
+          "description": "The noodle with the most complex Chinese character in the language (58 strokes). Thick, belt-wide noodles are hand-slapped and pulled to order, then buried under a mound of minced garlic, chili flakes, and chopped scallions. A sizzling ladle of smoking-hot oil is poured over the top, blooming the chili into a fragrant, crimson slick that clings to every wide, chewy strand.",
+          "history": "Biang biang noodles come from the Guanzhong Plain, the wheat-growing heartland surrounding Xi'an. The dish's name is onomatopoeic — said to mimic the 'biang biang' sound of the dough being slapped against the table. Its famous 58-stroke character is legendary for being so complex that no dictionary could contain it, symbolizing the region's deep, earthy noodle culture.",
+          "method": "1. Knead high-gluten wheat flour, water, and salt into a firm dough, rest for an hour.<br>2. Cut into thick strips, then slap and stretch each strip by hand into long, belt-wide noodles.<br>3. Boil the noodles until wide, springy, and slightly chewy.<br>4. Arrange minced garlic, chili flakes, and chopped scallions on top.<br>5. Heat a generous ladle of oil until smoking, pour directly over the garlic and chili.<br>6. Splash with soy sauce and black vinegar, toss and serve.",
+          "eatingGuide": "<b>Mix it the moment the hot oil hits.</b> The sizzle is the signal — toss immediately so every wide noodle is coated in the blooming chili oil. The noodles should be thick, wide, and gloriously chewy, not soft. Eat them noisily; slurping is correct here. A splash of black vinegar at the end brightens everything.",
+          "culturalCode": "<b>A dish written in a character so famous it became a legend.</b> The 58-stroke 'biang' character is a cultural artifact in itself, found only in this dish's name. It represents the Guanzhong people's love of hearty, unpretentious wheat food — the staple that built the armies and merchants of the ancient capital.",
+          "honestTalk": "<b>It's oily and glorious — embrace it.</b> The hot oil is the point, not a mistake. If you're watching calories, this is the wrong dish. The wide noodles are a workout for your chopsticks; don't be shy about using both hands. Find a shop that slaps the dough in front of you — that's the sign of fresh, authentic biang biang mian. ¥15-25 a bowl."
+        },
+        {
+          "name": "Hulu Chicken（葫芦鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Imperial",
+            "Crispy"
+          ],
+          "description": "Xi'an's most famous banquet dish, shaped like a gourd (葫芦). A whole chicken is bound into a graceful hourglass form, then poached, steamed, and finally deep-fried until the skin blisters into shatteringly crisp, golden-brown crackling while the meat stays impossibly moist. Served whole, it's torn apart with gloved hands and dipped in Sichuan pepper-salt.",
+          "history": "Hulu chicken traces back to the Tang Dynasty (618-907 AD), when it was served at the imperial court of Chang'an, then the largest city on earth. The three-step cooking method — poach, steam, fry — was refined by the celebrated Tang minister and gourmand Wei Juyuan, whose legendary 'Shaowei feast' included the dish. It remains Xi'an's proudest banquet centerpiece.",
+          "method": "1. Select a whole young chicken, truss it into a gourd-like shape with twine.<br>2. Poach gently in a spiced broth until just cooked through.<br>3. Steam to lock in moisture and deepen flavor.<br>4. Air-dry briefly, then deep-fry at high heat until the skin is golden and crackling.<br>5. Serve whole with Sichuan pepper-salt (花椒盐) for dipping.",
+          "eatingGuide": "<b>Put on the glove and tear it apart with your hands.</b> Hulu chicken is finger food — the proper way is to pull it apart while hot, letting the steam rise. The skin is the prize: shatteringly crisp, with a whisper of aromatic oil. Dip each piece in the Sichuan pepper-salt, which numbs and brightens the rich meat.",
+          "culturalCode": "<b>A dish born in the banquet halls of the world's greatest ancient capital.</b> When Tang Dynasty Chang'an hosted envoys from across Asia, hulu chicken was the kind of theatrical centerpiece that displayed the empire's culinary sophistication. Ordering it in Xi'an today connects you to 1,300 years of imperial dining.",
+          "honestTalk": "<b>The best versions are in the famous '老字号' restaurants, not street stalls.</b> This is a proper sit-down dish. Xi'an's '西安饭庄' (Xi'an Restaurant) is the classic name to try it. It's meant for sharing — order it as the centerpiece of a group meal. The skin is sensational hot but loses its crackle as it cools, so dig in immediately. ¥80-150 for a whole chicken."
+        },
+        {
+          "name": "Zeng Gao（甑糕）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Sweet",
+            "Breakfast",
+            "Ancient Recipe"
+          ],
+          "description": "Xi'an's ancient breakfast dessert, named after the zeng — a clay or iron steaming vessel used in China for over 3,000 years. Layer upon layer of glutinous rice and jujubes (red dates) are steamed for hours until they fuse into a dense, sticky, naturally sweet cake the color of mahogany. Served hot, cut into wedges, its caramelized jujube sweetness needs no added sugar.",
+          "history": "Zeng gao is one of China's oldest surviving dishes, with a lineage stretching back to the Bronze Age. The 'zeng' steamer it's cooked in was the predecessor of the modern steamer, and the technique of layering rice with jujubes appears in texts from the Western Zhou Dynasty (11th century BC). In Xi'an it has been a breakfast staple for generations, sold from dawn by street vendors.",
+          "method": "1. Soak glutinous rice overnight until fully hydrated.<br>2. Pit and soak red dates (jujubes).<br>3. In a zeng steamer, layer glutinous rice and jujubes in alternating rows.<br>4. Steam for 4-6 hours until the rice is sticky and the jujubes have melted into a dark syrup.<br>5. Serve hot, scooping into wedges as the jujube syrup oozes between the rice layers.",
+          "eatingGuide": "<b>Eat it hot, ideally at dawn.</b> Zeng gao is at its best fresh from the steamer, when the jujube syrup is molten and the rice is at peak stickiness. A spoonful should stretch into glossy strings. It's naturally sweet from the dates — resist adding sugar. Pair it with a cup of tea for the perfect old-Xi'an breakfast.",
+          "culturalCode": "<b>A breakfast that tastes of three thousand years.</b> The zeng vessel is a direct link to China's earliest cooking technology. Eating zeng gao is eating living history — the same layered rice-and-jujube sweetness that fed the farmers and officials of the Zhou Dynasty capital, not far from today's Xi'an.",
+          "honestTalk": "<b>It's much sweeter and denser than it looks.</b> A small wedge is plenty — it's rich, sticky, and filling. Look for the early-morning vendors with the tall steaming pot, usually gone by 10 AM. The street version in the Muslim Quarter and around the city wall is the real deal. ¥5-10 for a generous portion."
+        }
+      ]
+    }
+  ]
+}

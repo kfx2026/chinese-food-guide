@@ -164,13 +164,9 @@ html += '''
 </div></footer>
 </body></html>'''
 
-# Write output — 直接覆盖 index.html（GitHub Pages 认这个文件名）
-out_path = os.path.join(BASE, 'index.html')
+# Write output — 单文件版输出到 index_single.html（不覆盖原始 index.html）
+out_path = os.path.join(BASE, 'index_single.html')
 with open(out_path, 'w', encoding='utf-8') as f:
-    f.write(html)
-# 同时保留 index_single.html 作为备份
-backup_path = os.path.join(BASE, 'index_single.html')
-with open(backup_path, 'w', encoding='utf-8') as f:
     f.write(html)
 
 size_kb = os.path.getsize(out_path) / 1024
