@@ -132,7 +132,7 @@ while ($true) {
                 $wait += 5
                 if (Test-Path $logOut) {
                     $tail = Get-Content $logOut -Raw -ErrorAction SilentlyContinue
-                    if ($tail -match "部署完成") {
+                    if ($tail -match "部署完成|DONE") {
                         Write-Log "✅ [$site] 自动部署完成（见 $logOut）"
                         break
                     }

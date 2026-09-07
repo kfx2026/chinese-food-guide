@@ -238,7 +238,15 @@ async function loadFoodData() {
     const promises = index.provinces
       .filter(p => p.status === 'live')
       .map(p => fetch('data/provinces/' + p.id + '.json').then(r => r.json()));
-    const provinces = await Promise.all(promises);
+    // allSettled: a missing JSON file must NOT block the whole site
+    const results = await Promise.allSettled(promises);
+    const provinces = results
+      .filter(r => r.status === 'fulfilled' && r.value && r.value.id)
+      .map(r => r.value);
+    if (results.some(r => r.status === 'rejected')) {
+      console.warn('Some province data failed to load:',
+        results.filter(r => r.status === 'rejected').map(r => r.reason));
+    }
     for (const p of provinces) {
       if (p.en) FOOD_DATA.en.push(...p.en);
       if (p.zh) FOOD_DATA.zh.push(...p.zh);
@@ -261,7 +269,11 @@ const PROVINCE_IMAGES = {
   jiangsu: 'images/jiangsu-card.jpg',
   hunan: 'images/changsha-cuisine-hero.png',
   henan: 'images/zhengzhou/cbd-ruyi-lake.jpg',
-  guangdong: 'images/jiangsu-card.jpg', // fallback
+  zhejiang: 'images/gen-zhejiang-1.svg',
+  beijing: 'images/beijing-card.svg',
+  guangzhou: 'images/guangzhou-card.svg',
+  xian: 'images/xian-card.svg',
+  guangdong: 'images/guangzhou-card.svg', // alias for legacy
   yunnan: 'images/sichuan-card.jpg',    // fallback
 };
 const PROVINCE_IMAGES_ZH = PROVINCE_IMAGES; // same images
@@ -351,7 +363,7 @@ function renderProvinceCards() {
 
   grid.innerHTML = provinces.map(p => `
     <div class="province-card page-reveal" onclick="scrollToProvince('${p.id}')">
-      <div class="province-card__bg" style="background-image:url(${p.img})"></div>
+      <div class="province-card__bg${p.img ? '' : ' province-card__bg--nog'}"${p.img ? ` style="background-image:url(${p.img})"` : ''}></div>
       <div class="province-card__overlay"></div>
       <span class="province-card__count">${p.count} ${PAGE_LANG === 'zh' ? '道菜' : 'dishes'}</span>
       <div class="province-card__content">

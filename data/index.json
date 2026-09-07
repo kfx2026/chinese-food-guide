@@ -55,6 +55,27 @@
    "name_zh": "浙江省",
    "dish_count": 3,
    "status": "live"
+  },
+  {
+   "id": "guangzhou",
+   "name_en": "Guangdong",
+   "name_zh": "广东",
+   "dish_count": 6,
+   "status": "live"
+  },
+  {
+   "id": "xian",
+   "name_en": "Shaanxi",
+   "name_zh": "陕西",
+   "dish_count": 6,
+   "status": "live"
+  },
+  {
+   "id": "shandong",
+   "name_en": "Shandong",
+   "name_zh": "山东省",
+   "dish_count": 3,
+   "status": "live"
   }
  ]
 }

@@ -27,7 +27,7 @@
             "早餐",
             "汤"
           ],
-          "image": "images/zhengzhou/hulatang.jpg"
+          "image": "images/henan/hula-tang.jpg"
         },
         {
           "name": "Zhengzhou Hui Mian (烩面)",
@@ -48,7 +48,7 @@
             "暖胃",
             "羊肉"
           ],
-          "image": "images/zhengzhou/huimian.jpg"
+          "image": "images/henan/hui-mian.jpg"
         },
         {
           "name": "Daokou Roast Chicken (道口烧鸡)",
@@ -69,7 +69,7 @@
             "宫廷",
             "烤"
           ],
-          "image": "images/zhengzhou/daokou-chicken.jpg"
+          "image": "images/henan/daokou-chicken.jpg"
         },
         {
           "name": "Kaifeng Soup Dumplings (开封灌汤包)",
@@ -90,7 +90,7 @@
             "包子",
             "汤"
           ],
-          "image": "images/zhengzhou/soup-dumplings.jpg"
+          "image": "images/henan/kaifeng-baozi.jpg"
         }
       ]
     }
@@ -120,7 +120,7 @@
             "早餐",
             "汤"
           ],
-          "image": "images/zhengzhou/hulatang.jpg"
+          "image": "images/henan/hula-tang.jpg"
         },
         {
           "name": "Zhengzhou Hui Mian (烩面)",
@@ -141,7 +141,7 @@
             "暖胃",
             "羊肉"
           ],
-          "image": "images/zhengzhou/huimian.jpg"
+          "image": "images/henan/hui-mian.jpg"
         },
         {
           "name": "Daokou Roast Chicken (道口烧鸡)",
@@ -162,7 +162,7 @@
             "宫廷",
             "烤"
           ],
-          "image": "images/zhengzhou/daokou-chicken.jpg"
+          "image": "images/henan/daokou-chicken.jpg"
         },
         {
           "name": "Kaifeng Soup Dumplings (开封灌汤包)",
@@ -183,7 +183,7 @@
             "包子",
             "汤"
           ],
-          "image": "images/zhengzhou/soup-dumplings.jpg"
+          "image": "images/henan/kaifeng-baozi.jpg"
         }
       ]
     }

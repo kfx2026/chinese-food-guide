@@ -1,5 +1,41 @@
 [
  {
+  "name": "Cattail Shoots in Milk Broth",
+  "image": "images/gen-shandong-3.svg",
+  "tags": [
+   "Jinan elegance",
+   "spring city delicacy",
+   "milky white soup"
+  ],
+  "description": "Tender hearts of Daming Lake cattail shoots simmered in milk-white broth, thick and mellow as fresh cream. Shoots are translucent, crisp, and fiber-free, with a clean sweetness that echoes. The soup tastes rich yet light, lifted by ham and shiitake—one spoonful seems to drink the essence of a spring itself, a unique vegetarian treasure of the spring city.",
+  "region": "Shandong · 济南",
+  "date": "2026-09-06"
+ },
+ {
+  "name": "Braised Intestines in Nine Turns",
+  "image": "images/gen-shandong-2.svg",
+  "tags": [
+   "Soul of Lu cuisine",
+   "five-flavor composite",
+   "skill dish"
+  ],
+  "description": "Intestines pass through blanching, boiling, layering, and braising; the result is date-red, glossy, shaped in looping coils. Texture is soft-sticky yet springy: first sour, then sweet, then salty, finishing with light bitterness and spice—five flavors rotating on the tongue in rich sauce, revealing the true meaning of 'nine turns'.",
+  "region": "Shandong · 济南",
+  "date": "2026-09-06"
+ },
+ {
+  "name": "Sweet and Sour Carp",
+  "image": "images/gen-shandong-1.svg",
+  "tags": [
+   "Shandong cuisine flagship",
+   "sweet and sour crispy",
+   "banquet finale"
+  ],
+  "description": "Yellow River carp fried golden with tail raised high, draped in an amber sweet-and-sour sauce. The skin cracks like thin ice; within, the flesh is tender and snow-white. Sour leads into sweet, sweetness never overwhelming freshness, with a glossy glaze clinging to the plate—the definitive taste of New Year in old Jinan memory.",
+  "region": "Shandong · 济南",
+  "date": "2026-09-06"
+ },
+ {
   "name": "Dongpo Pork",
   "image": "images/gen-zhejiang-3.svg",
   "tags": [

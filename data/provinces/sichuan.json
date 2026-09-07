@@ -171,7 +171,7 @@
       "dishes": [
         {
           "name": "Leshan Sweet Glazed Duck (Tianpi Ya)",
-          "image": "images/tianpi-ya.jpg",
+          "image": "images/tianpi-ya.svg",
           "tags": [
             "Signature",
             "Sweet-Savory"
@@ -185,7 +185,7 @@
         },
         {
           "name": "Bobo Chicken",
-          "image": "images/bobo-chicken.jpg",
+          "image": "images/bobo-chicken.svg",
           "tags": [
             "Cold",
             "Spicy-Numbing"
@@ -463,7 +463,7 @@
       "dishes": [
         {
           "name": "甜皮鸭",
-          "image": "images/tianpi-ya.jpg",
+          "image": "images/tianpi-ya.svg",
           "tags": [
             "招牌",
             "甜酥"
@@ -477,7 +477,7 @@
         },
         {
           "name": "钵钵鸡",
-          "image": "images/bobo-chicken.jpg",
+          "image": "images/bobo-chicken.svg",
           "tags": [
             "冷吃",
             "麻辣"

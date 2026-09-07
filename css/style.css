@@ -137,7 +137,7 @@ a:hover { color: var(--coral); }
 }
 .hero__bg {
   position: absolute; inset: 0;
-  background: url('../assets/images/hero-food.jpg') center/cover no-repeat;
+  background: url('../images/changsha-cuisine-hero.jpg') center/cover no-repeat;
   opacity: .25;
 }
 .hero__overlay {
@@ -288,6 +288,9 @@ a:hover { color: var(--coral); }
   transition: transform .5s;
 }
 .province-card:hover .province-card__bg { transform: scale(1.06); }
+.province-card__bg--nog {
+  background: linear-gradient(160deg, #5a3420 0%, #2c1810 60%, #1a3a2a 100%);
+}
 .province-card__overlay {
   position: absolute; inset: 0;
   background: linear-gradient(0deg, rgba(44,24,16,.85) 0%, rgba(44,24,16,.1) 100%);
