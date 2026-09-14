@@ -1,0 +1,203 @@
+{
+  "id": "guilin",
+  "name_en": "Guilin",
+  "name_zh": "桂林",
+  "en": [
+    {
+      "id": "guilin-001",
+      "date": "September 14, 2026",
+      "region": "Guangxi · Guilin",
+      "dishes": [
+        {
+          "name": "Guilin Rice Noodles（桂林米粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Iconic",
+            "Century-old"
+          ],
+          "description": "The breakfast that fuels an entire city. Guilin's rice noodles are made from fresh early-season rice, pressed into round, silky strands and served in a rich brine (lu) made from pork bones, spices, and fermented bean paste. Topped with braised beef, crispy roasted pork (guoshao), pickled beans, and roasted peanuts, then finished with a splash of bone broth — this is the soul of Guilin, eaten every single morning for under ¥10.",
+          "history": "Rice noodles came to Guilin along the ancient Qin-era Ling Canal, built to link the Xiang and Li rivers over 2,000 years ago. Northern soldiers stationed in the south craved wheat noodles, so locals adapted them to rice — creating the tender, springy strands that became Guilin's defining breakfast. The city's 'noodle culture' (米粉文化) is now legendary: every neighborhood has its favorite shop, and the queue is always longest at dawn.",
+          "method": "1. Soak early-season rice overnight, then stone-grind into a fine slurry.<br>2. Steam the slurry into sheets, then press into round noodles.<br>3. Blanch the fresh noodles in boiling water for seconds.<br>4. Prepare the lu (brine) from pork bones, star anise, and fermented bean paste.<br>5. Top with braised beef, guoshao, pickled beans, peanuts, and scallions.<br>6. Add hot bone broth, or eat dry with the lu as a sauce.",
+          "eatingGuide": "<b>Eat it dry first, then add broth.</b> The classic Guilin way is to mix the lu, chili, and pickles into the noodles without broth — that's the purest flavor. When the noodles are gone, add the hot bone broth to the remaining sauce and sip it. Every shop has a self-serve chili and pickle station; load up the sour bamboo shoots and fermented chili.",
+          "culturalCode": "<b>Guilin's day begins with a bowl of mifen.</b> The greeting '吃粉了吗?' (had your noodles yet?) is the city's 'good morning.' A good shop is judged by its lu and its guoshao (crispy roast pork) — locals travel across town for the perfect bowl, and the longest queue is always the answer.",
+          "honestTalk": "<b>Skip the tourist versions and find a hole-in-the-wall.</b> The real Guilin rice noodles are a working-class breakfast, not a fancy dish. Look for a shop full of locals at 8 AM, order 'er liang mifen' (two-ounce noodles, about ¥6-8), and add the toppings yourself. The free-flowing pickles and chili are where the magic happens."
+        },
+        {
+          "name": "Yangshuo Beer Fish（阳朔啤酒鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Riverside",
+            "Fresh"
+          ],
+          "description": "The signature dish of Yangshuo, born from the Li River's bounty. Fresh river carp or grass carp is shallow-fried, then simmered in a whole bottle of local beer with tomatoes, green peppers, garlic, and Li River water, creating a sauce that's sweet, savory, and faintly hoppy. The fish soaks up the beer's maltiness and turns impossibly tender — a dish that tastes exactly like the riverside town where it was invented.",
+          "history": "Legend traces beer fish to the 1980s, when a Yangshuo riverboat cook ran out of the usual cooking wine and grabbed a bottle of beer instead. The malt lent a surprising depth to the river fish, and a local classic was born. It has since become Yangshuo's single most famous dish — every restaurant on West Street claims the original recipe, and no visitor leaves without trying it.",
+          "method": "1. Catch or select a fresh Li River carp or grass carp.<br>2. Clean, score the flesh, and shallow-fry until golden.<br>3. Add whole garlic cloves, tomato wedges, and green pepper strips.<br>4. Pour in a full bottle of beer (use a mild lager).<br>5. Add Li River water and simmer until the sauce reduces and thickens.<br>6. Finish with scallions and serve in a wide shallow pot.",
+          "eatingGuide": "<b>Mop up the sauce — it's the star.</b> The fish is good, but the beer-tomato sauce is what you'll remember. Order steamed rice and spoon the sauce over it, or tear off pieces of the fish and dunk them back in. The cheeks and the belly are the tenderest parts — claim them first. Serve family-style with a table full of sides.",
+          "culturalCode": "<b>A dish born on the Li River.</b> Beer fish is inseparable from Yangshuo's riverboat dining culture — the flat-bottomed boats and riverside restaurants that line the Li River at dusk. It's the taste of a lazy Yangshuo evening: fish pulled from the river, beer from the local brewery, and the karst peaks silhouetted in the distance.",
+          "honestTalk": "<b>West Street versions are wildly inconsistent.</b> The famous restaurants serve crowd-pleasing versions that are fine but not the real thing. For the best, head to the riverside restaurants outside West Street's center, or ask a local guide. Expect ¥60-100 for a fish. And don't be surprised when a whole bottle of beer goes into the pot — that's the point."
+        },
+        {
+          "name": "Lipu Taro Pork（荔浦芋扣肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Steamed",
+            "Sweet-Savory"
+          ],
+          "description": "A magnificent banquet dish built on Guangxi's two treasures: Lipu's famously powdery, fragrant taro and a slab of pork belly. The two are sliced, marinated with fermented red bean curd and five-spice, then steamed together for hours until the pork is meltingly tender and the taro has absorbed every drop of savory fat. Served inverted onto a plate, it glistens in layers of mahogany pork and purple-tinged taro.",
+          "history": "Lipu taro has been a Guangxi delicacy since the Ming Dynasty, so prized it was once sent as tribute to the imperial court. The pairing of taro and pork belly — 'taro soaked in pork fat, pork steeped in taro fragrance' (芋含肉香，肉浸芋香) — became the region's defining banquet dish, served at weddings, New Year feasts, and every celebration worth its salt.",
+          "method": "1. Select fatty, well-marbled pork belly and Lipu taro.<br>2. Blanch the pork, then fry until the skin puffs and crisps.<br>3. Slice both pork and taro into even, thick slabs.<br>4. Marinate with fermented red bean curd, soy, and five-spice.<br>5. Arrange in alternating layers in a bowl, skin-side down.<br>6. Steam for 2-3 hours, then invert onto a serving plate.",
+          "eatingGuide": "<b>One bite must include both pork and taro.</b> The whole appeal is the contrast: rich, melting pork against powdery, fragrant taro that's soaked up the fat. It's rich, so eat it with plain rice and pickled vegetables to cut the heaviness. This is a shared banquet dish — one serving feeds the whole table, not one person.",
+          "culturalCode": "<b>The grand finale of a Guangxi feast.</b> Lipu taro pork is the dish Guangxi families bring out to honor guests and mark big occasions. The labor-intensive steaming process — hours over a low flame — signals respect in a culture where hospitality is measured in effort, not words. The bigger the slab, the bigger the honor.",
+          "honestTalk": "<b>It's unapologetically rich and fatty.</b> If you avoid pork fat, this dish is not for you — the fat is the entire point. But properly made, the fat should be silky, not greasy, and the taro should crumble with a fork. Good versions are worth the calories; mediocre ones are just oily. Look for tender, fragrant taro that falls apart."
+        },
+        {
+          "name": "Stuffed River Snails（桂林田螺酿）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Stuffed",
+            "Local Classic"
+          ],
+          "description": "Guilin's answer to stuffed vegetables, and the crown jewel of its famous 'stuffed' (niang) cooking tradition. River snails are emptied, their meat minced and mixed with pork, water chestnuts, and herbs, then stuffed back into the shells with the spiced filling. Simmered in a broth of chili, ginger, and sour bamboo shoots, each snail delivers a burst of savory, sour, and spicy in a single slurp.",
+          "history": "The art of 'niang' (酿, stuffing) arrived in Guangxi with Hakka migrants centuries ago — a technique for stretching meat and celebrating abundance. In Guilin, cooks turned it on the humble river snail, creating a dish that became a beloved street and night-market staple. It's now part of the legendary 'Guilin Eighteen Stuffed Dishes' (桂林十八酿) that define the region's home cooking.",
+          "method": "1. Clean river snails thoroughly and remove the flesh from the shells.<br>2. Mince the snail meat and mix with pork, water chestnuts, and scallions.<br>3. Stuff the filling back into the shells, mounding it on top.<br>4. Prepare a broth of sour bamboo shoots, chili, ginger, and garlic.<br>5. Simmer the stuffed snails until the filling is cooked through.<br>6. Serve hot in the broth, with toothpicks for digging out the meat.",
+          "eatingGuide": "<b>Slurp the broth, then pry out the filling.</b> The trick is to suck the flavorful broth from the shell first, then use a toothpick to tease out the meat-and-filling in one piece. The sour-spicy broth is addictive — sip it between snails. Order a plate to share, and don't wear white; this is messy, hands-on eating.",
+          "culturalCode": "<b>The art of 'niang' is Guilin's culinary signature.</b> From snails to bitter melon to tofu and eggplants, Guangxi cooks can stuff almost anything. Stuffed snails represent the region's talent for turning humble, local ingredients into something celebratory — a philosophy of 'make the most of what the land gives.'",
+          "honestTalk": "<b>It's fiddly and messy — that's part of the fun.</b> Getting the filling out of the shell takes practice; your first few snails will be a struggle. The sour bamboo shoot flavor is strong and an acquired taste for some. If you love bold, sour-spicy food, this is a must; if you prefer mild flavors, start with a milder stuffed vegetable instead."
+        },
+        {
+          "name": "Gongcheng Oil Tea（恭城油茶）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Traditional",
+            "Yao Ethnic",
+            "Comfort"
+          ],
+          "description": "Not a drink but a meal — a dark, aromatic 'soup-tea' that is the daily fuel of Guangxi's Yao ethnic people. Tea leaves and ginger are pounded in a stone mortar with oil, then brewed and served hot with fried rice puffs, peanuts, scallions, and salt. Savory, warming, and faintly bitter, oil tea is poured and drunk continuously, bowl after bowl, in a ritual that has sustained mountain communities for centuries.",
+          "history": "Oil tea (youcha) has been brewed by the Yao people of Gongcheng for over a thousand years. Born of necessity in the mountains — where a hot, oily, calorie-dense drink was survival fuel — it evolved into a cornerstone of Yao hospitality. Today it's recognized as a Guangxi intangible cultural heritage, and 'beating oil tea' (打油茶) remains a social art passed down through generations.",
+          "method": "1. Heat oil in a clay pot and fry tea leaves with ginger until fragrant.<br>2. Pound the tea and ginger with a wooden hammer (the '打' in 打油茶).<br>3. Add water and boil, then strain into a bowl.<br>4. Add fried rice puffs, peanuts, scallions, and salt.<br>5. Serve immediately — the first bowl is bitter, the second is sweet.<br>6. Repeat the pounding and brewing for each fresh round.",
+          "eatingGuide": "<b>There's an order to it: bitter first, then sweet.</b> The first bowl is deliberately bitter (苦), the second is considered the best (甜), and the third is for lingering conversation (回). Sip it slowly and hot, and nibble the fried rice puffs and peanuts between sips. Don't drink it like tea — treat it like a savory broth or light meal.",
+          "culturalCode": "<b>Oil tea is the Yao people's welcome mat.</b> In Gongcheng, a guest is never served plain water — oil tea is the greeting, the conversation, and the meal all in one. The rhythmic pounding of tea and ginger in the stone mortar is the sound of Yao kitchens across the mountains. To share oil tea is to be welcomed as family.",
+          "honestTalk": "<b>It's an acquired taste — savory and bitter, not sweet.</b> If you expect a sweet tea, you'll be startled; oil tea is salty, gingery, and pungent. Many first-timers struggle with the first bowl. Start with the second-round bowl (less bitter) and add more rice puffs. If you love strong, warming, savory flavors, it becomes addictive."
+        },
+        {
+          "name": "Ginkgo Stewed Old Duck（白果炖老鸭）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Nourishing",
+            "Slow-cooked",
+            "Autumn"
+          ],
+          "description": "A slow-simmered tonic from Xing'an County, home of the world's oldest ginkgo forest. A mature duck is stewed gently with ginkgo nuts, ginger, and herbs for hours until the meat falls from the bone and the broth turns rich and golden. The ginkgo's delicate, slightly sweet nuttiness balances the duck's richness — a dish prized as both comfort food and autumn nourishment.",
+          "history": "Xing'an County in northern Guilin is home to the 'Ginkgo Kingdom' — villages shaded by ginkgo trees over a thousand years old. Ginkgo nuts (baiguo) have been used in local cooking and medicine for centuries, and their pairing with old duck became a regional tonic for autumn and winter. The dish embodies Guangxi's tradition of 'food as medicine' — nourishing, warming, and restorative.",
+          "method": "1. Select a mature (old) duck and blanch it to remove impurities.<br>2. Crack and peel fresh ginkgo nuts, removing the bitter core.<br>3. Place duck and ginkgo in a clay pot with ginger and herbs.<br>4. Add water and bring to a boil, then reduce to a bare simmer.<br>5. Stew for 2-3 hours until the duck is tender and the broth golden.<br>6. Season lightly with salt and serve the broth and duck together.",
+          "eatingGuide": "<b>Drink the broth first — that's where the nourishment is.</b> The golden, gingery broth is the reason this dish exists; sip it hot while it's at its most fragrant. Then pick the tender duck meat and eat it with a dipping sauce of soy and chili. The ginkgo nuts are soft and sweet — a treat on their own. Best in autumn and winter.",
+          "culturalCode": "<b>Food as medicine, Guangxi-style.</b> In Xing'an, the ginkgo tree is a living ancestor — villages are built around thousand-year-old trees, and their nuts are woven into both cooking and wellness. Ginkgo stewed duck represents the region's belief that a good meal should also heal and warm the body. It's autumn on a spoon.",
+          "honestTalk": "<b>Ginkgo nuts must be cooked and eaten in moderation.</b> Raw ginkgo is mildly toxic, so this dish must be properly stewed — and even then, the nuts are eaten in small amounts. The broth's medicinal, gingery flavor isn't for everyone, but it's deeply comforting on a cold day. Ask for a smaller portion if you're unsure; it's rich and filling."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "guilin-001",
+      "date": "September 14, 2026",
+      "region": "Guangxi · Guilin",
+      "dishes": [
+        {
+          "name": "Guilin Rice Noodles（桂林米粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Iconic",
+            "Century-old"
+          ],
+          "description": "The breakfast that fuels an entire city. Guilin's rice noodles are made from fresh early-season rice, pressed into round, silky strands and served in a rich brine (lu) made from pork bones, spices, and fermented bean paste. Topped with braised beef, crispy roasted pork (guoshao), pickled beans, and roasted peanuts, then finished with a splash of bone broth — this is the soul of Guilin, eaten every single morning for under ¥10.",
+          "history": "Rice noodles came to Guilin along the ancient Qin-era Ling Canal, built to link the Xiang and Li rivers over 2,000 years ago. Northern soldiers stationed in the south craved wheat noodles, so locals adapted them to rice — creating the tender, springy strands that became Guilin's defining breakfast. The city's 'noodle culture' (米粉文化) is now legendary: every neighborhood has its favorite shop, and the queue is always longest at dawn.",
+          "method": "1. Soak early-season rice overnight, then stone-grind into a fine slurry.<br>2. Steam the slurry into sheets, then press into round noodles.<br>3. Blanch the fresh noodles in boiling water for seconds.<br>4. Prepare the lu (brine) from pork bones, star anise, and fermented bean paste.<br>5. Top with braised beef, guoshao, pickled beans, peanuts, and scallions.<br>6. Add hot bone broth, or eat dry with the lu as a sauce.",
+          "eatingGuide": "<b>Eat it dry first, then add broth.</b> The classic Guilin way is to mix the lu, chili, and pickles into the noodles without broth — that's the purest flavor. When the noodles are gone, add the hot bone broth to the remaining sauce and sip it. Every shop has a self-serve chili and pickle station; load up the sour bamboo shoots and fermented chili.",
+          "culturalCode": "<b>Guilin's day begins with a bowl of mifen.</b> The greeting '吃粉了吗?' (had your noodles yet?) is the city's 'good morning.' A good shop is judged by its lu and its guoshao (crispy roast pork) — locals travel across town for the perfect bowl, and the longest queue is always the answer.",
+          "honestTalk": "<b>Skip the tourist versions and find a hole-in-the-wall.</b> The real Guilin rice noodles are a working-class breakfast, not a fancy dish. Look for a shop full of locals at 8 AM, order 'er liang mifen' (two-ounce noodles, about ¥6-8), and add the toppings yourself. The free-flowing pickles and chili are where the magic happens."
+        },
+        {
+          "name": "Yangshuo Beer Fish（阳朔啤酒鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Riverside",
+            "Fresh"
+          ],
+          "description": "The signature dish of Yangshuo, born from the Li River's bounty. Fresh river carp or grass carp is shallow-fried, then simmered in a whole bottle of local beer with tomatoes, green peppers, garlic, and Li River water, creating a sauce that's sweet, savory, and faintly hoppy. The fish soaks up the beer's maltiness and turns impossibly tender — a dish that tastes exactly like the riverside town where it was invented.",
+          "history": "Legend traces beer fish to the 1980s, when a Yangshuo riverboat cook ran out of the usual cooking wine and grabbed a bottle of beer instead. The malt lent a surprising depth to the river fish, and a local classic was born. It has since become Yangshuo's single most famous dish — every restaurant on West Street claims the original recipe, and no visitor leaves without trying it.",
+          "method": "1. Catch or select a fresh Li River carp or grass carp.<br>2. Clean, score the flesh, and shallow-fry until golden.<br>3. Add whole garlic cloves, tomato wedges, and green pepper strips.<br>4. Pour in a full bottle of beer (use a mild lager).<br>5. Add Li River water and simmer until the sauce reduces and thickens.<br>6. Finish with scallions and serve in a wide shallow pot.",
+          "eatingGuide": "<b>Mop up the sauce — it's the star.</b> The fish is good, but the beer-tomato sauce is what you'll remember. Order steamed rice and spoon the sauce over it, or tear off pieces of the fish and dunk them back in. The cheeks and the belly are the tenderest parts — claim them first. Serve family-style with a table full of sides.",
+          "culturalCode": "<b>A dish born on the Li River.</b> Beer fish is inseparable from Yangshuo's riverboat dining culture — the flat-bottomed boats and riverside restaurants that line the Li River at dusk. It's the taste of a lazy Yangshuo evening: fish pulled from the river, beer from the local brewery, and the karst peaks silhouetted in the distance.",
+          "honestTalk": "<b>West Street versions are wildly inconsistent.</b> The famous restaurants serve crowd-pleasing versions that are fine but not the real thing. For the best, head to the riverside restaurants outside West Street's center, or ask a local guide. Expect ¥60-100 for a fish. And don't be surprised when a whole bottle of beer goes into the pot — that's the point."
+        },
+        {
+          "name": "Lipu Taro Pork（荔浦芋扣肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Steamed",
+            "Sweet-Savory"
+          ],
+          "description": "A magnificent banquet dish built on Guangxi's two treasures: Lipu's famously powdery, fragrant taro and a slab of pork belly. The two are sliced, marinated with fermented red bean curd and five-spice, then steamed together for hours until the pork is meltingly tender and the taro has absorbed every drop of savory fat. Served inverted onto a plate, it glistens in layers of mahogany pork and purple-tinged taro.",
+          "history": "Lipu taro has been a Guangxi delicacy since the Ming Dynasty, so prized it was once sent as tribute to the imperial court. The pairing of taro and pork belly — 'taro soaked in pork fat, pork steeped in taro fragrance' (芋含肉香，肉浸芋香) — became the region's defining banquet dish, served at weddings, New Year feasts, and every celebration worth its salt.",
+          "method": "1. Select fatty, well-marbled pork belly and Lipu taro.<br>2. Blanch the pork, then fry until the skin puffs and crisps.<br>3. Slice both pork and taro into even, thick slabs.<br>4. Marinate with fermented red bean curd, soy, and five-spice.<br>5. Arrange in alternating layers in a bowl, skin-side down.<br>6. Steam for 2-3 hours, then invert onto a serving plate.",
+          "eatingGuide": "<b>One bite must include both pork and taro.</b> The whole appeal is the contrast: rich, melting pork against powdery, fragrant taro that's soaked up the fat. It's rich, so eat it with plain rice and pickled vegetables to cut the heaviness. This is a shared banquet dish — one serving feeds the whole table, not one person.",
+          "culturalCode": "<b>The grand finale of a Guangxi feast.</b> Lipu taro pork is the dish Guangxi families bring out to honor guests and mark big occasions. The labor-intensive steaming process — hours over a low flame — signals respect in a culture where hospitality is measured in effort, not words. The bigger the slab, the bigger the honor.",
+          "honestTalk": "<b>It's unapologetically rich and fatty.</b> If you avoid pork fat, this dish is not for you — the fat is the entire point. But properly made, the fat should be silky, not greasy, and the taro should crumble with a fork. Good versions are worth the calories; mediocre ones are just oily. Look for tender, fragrant taro that falls apart."
+        },
+        {
+          "name": "Stuffed River Snails（桂林田螺酿）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Stuffed",
+            "Local Classic"
+          ],
+          "description": "Guilin's answer to stuffed vegetables, and the crown jewel of its famous 'stuffed' (niang) cooking tradition. River snails are emptied, their meat minced and mixed with pork, water chestnuts, and herbs, then stuffed back into the shells with the spiced filling. Simmered in a broth of chili, ginger, and sour bamboo shoots, each snail delivers a burst of savory, sour, and spicy in a single slurp.",
+          "history": "The art of 'niang' (酿, stuffing) arrived in Guangxi with Hakka migrants centuries ago — a technique for stretching meat and celebrating abundance. In Guilin, cooks turned it on the humble river snail, creating a dish that became a beloved street and night-market staple. It's now part of the legendary 'Guilin Eighteen Stuffed Dishes' (桂林十八酿) that define the region's home cooking.",
+          "method": "1. Clean river snails thoroughly and remove the flesh from the shells.<br>2. Mince the snail meat and mix with pork, water chestnuts, and scallions.<br>3. Stuff the filling back into the shells, mounding it on top.<br>4. Prepare a broth of sour bamboo shoots, chili, ginger, and garlic.<br>5. Simmer the stuffed snails until the filling is cooked through.<br>6. Serve hot in the broth, with toothpicks for digging out the meat.",
+          "eatingGuide": "<b>Slurp the broth, then pry out the filling.</b> The trick is to suck the flavorful broth from the shell first, then use a toothpick to tease out the meat-and-filling in one piece. The sour-spicy broth is addictive — sip it between snails. Order a plate to share, and don't wear white; this is messy, hands-on eating.",
+          "culturalCode": "<b>The art of 'niang' is Guilin's culinary signature.</b> From snails to bitter melon to tofu and eggplants, Guangxi cooks can stuff almost anything. Stuffed snails represent the region's talent for turning humble, local ingredients into something celebratory — a philosophy of 'make the most of what the land gives.'",
+          "honestTalk": "<b>It's fiddly and messy — that's part of the fun.</b> Getting the filling out of the shell takes practice; your first few snails will be a struggle. The sour bamboo shoot flavor is strong and an acquired taste for some. If you love bold, sour-spicy food, this is a must; if you prefer mild flavors, start with a milder stuffed vegetable instead."
+        },
+        {
+          "name": "Gongcheng Oil Tea（恭城油茶）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Traditional",
+            "Yao Ethnic",
+            "Comfort"
+          ],
+          "description": "Not a drink but a meal — a dark, aromatic 'soup-tea' that is the daily fuel of Guangxi's Yao ethnic people. Tea leaves and ginger are pounded in a stone mortar with oil, then brewed and served hot with fried rice puffs, peanuts, scallions, and salt. Savory, warming, and faintly bitter, oil tea is poured and drunk continuously, bowl after bowl, in a ritual that has sustained mountain communities for centuries.",
+          "history": "Oil tea (youcha) has been brewed by the Yao people of Gongcheng for over a thousand years. Born of necessity in the mountains — where a hot, oily, calorie-dense drink was survival fuel — it evolved into a cornerstone of Yao hospitality. Today it's recognized as a Guangxi intangible cultural heritage, and 'beating oil tea' (打油茶) remains a social art passed down through generations.",
+          "method": "1. Heat oil in a clay pot and fry tea leaves with ginger until fragrant.<br>2. Pound the tea and ginger with a wooden hammer (the '打' in 打油茶).<br>3. Add water and boil, then strain into a bowl.<br>4. Add fried rice puffs, peanuts, scallions, and salt.<br>5. Serve immediately — the first bowl is bitter, the second is sweet.<br>6. Repeat the pounding and brewing for each fresh round.",
+          "eatingGuide": "<b>There's an order to it: bitter first, then sweet.</b> The first bowl is deliberately bitter (苦), the second is considered the best (甜), and the third is for lingering conversation (回). Sip it slowly and hot, and nibble the fried rice puffs and peanuts between sips. Don't drink it like tea — treat it like a savory broth or light meal.",
+          "culturalCode": "<b>Oil tea is the Yao people's welcome mat.</b> In Gongcheng, a guest is never served plain water — oil tea is the greeting, the conversation, and the meal all in one. The rhythmic pounding of tea and ginger in the stone mortar is the sound of Yao kitchens across the mountains. To share oil tea is to be welcomed as family.",
+          "honestTalk": "<b>It's an acquired taste — savory and bitter, not sweet.</b> If you expect a sweet tea, you'll be startled; oil tea is salty, gingery, and pungent. Many first-timers struggle with the first bowl. Start with the second-round bowl (less bitter) and add more rice puffs. If you love strong, warming, savory flavors, it becomes addictive."
+        },
+        {
+          "name": "Ginkgo Stewed Old Duck（白果炖老鸭）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Nourishing",
+            "Slow-cooked",
+            "Autumn"
+          ],
+          "description": "A slow-simmered tonic from Xing'an County, home of the world's oldest ginkgo forest. A mature duck is stewed gently with ginkgo nuts, ginger, and herbs for hours until the meat falls from the bone and the broth turns rich and golden. The ginkgo's delicate, slightly sweet nuttiness balances the duck's richness — a dish prized as both comfort food and autumn nourishment.",
+          "history": "Xing'an County in northern Guilin is home to the 'Ginkgo Kingdom' — villages shaded by ginkgo trees over a thousand years old. Ginkgo nuts (baiguo) have been used in local cooking and medicine for centuries, and their pairing with old duck became a regional tonic for autumn and winter. The dish embodies Guangxi's tradition of 'food as medicine' — nourishing, warming, and restorative.",
+          "method": "1. Select a mature (old) duck and blanch it to remove impurities.<br>2. Crack and peel fresh ginkgo nuts, removing the bitter core.<br>3. Place duck and ginkgo in a clay pot with ginger and herbs.<br>4. Add water and bring to a boil, then reduce to a bare simmer.<br>5. Stew for 2-3 hours until the duck is tender and the broth golden.<br>6. Season lightly with salt and serve the broth and duck together.",
+          "eatingGuide": "<b>Drink the broth first — that's where the nourishment is.</b> The golden, gingery broth is the reason this dish exists; sip it hot while it's at its most fragrant. Then pick the tender duck meat and eat it with a dipping sauce of soy and chili. The ginkgo nuts are soft and sweet — a treat on their own. Best in autumn and winter.",
+          "culturalCode": "<b>Food as medicine, Guangxi-style.</b> In Xing'an, the ginkgo tree is a living ancestor — villages are built around thousand-year-old trees, and their nuts are woven into both cooking and wellness. Ginkgo stewed duck represents the region's belief that a good meal should also heal and warm the body. It's autumn on a spoon.",
+          "honestTalk": "<b>Ginkgo nuts must be cooked and eaten in moderation.</b> Raw ginkgo is mildly toxic, so this dish must be properly stewed — and even then, the nuts are eaten in small amounts. The broth's medicinal, gingery flavor isn't for everyone, but it's deeply comforting on a cold day. Ask for a smaller portion if you're unsure; it's rich and filling."
+        }
+      ]
+    }
+  ]
+}
