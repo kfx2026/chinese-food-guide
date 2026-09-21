@@ -1,0 +1,203 @@
+{
+  "id": "hangzhou",
+  "name_en": "Hangzhou",
+  "name_zh": "杭州",
+  "en": [
+    {
+      "id": "hangzhou-001",
+      "date": "September 21, 2026",
+      "region": "Zhejiang · Hangzhou",
+      "dishes": [
+        {
+          "name": "Beggar's Chicken（叫花鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Legendary",
+            "Clay-baked",
+            "Banquet Dish"
+          ],
+          "description": "A Hangzhou legend wrapped in lotus leaves and baked in a clay shell. A whole chicken is stuffed with ginger, scallion, and mushrooms, wrapped in layers of lotus leaves, sealed in a crust of clay, and slow-roasted until the steam inside turns the meat impossibly tender and fragrant. The clay is cracked open at the table with a dramatic smash, releasing an aromatic cloud that is half the experience.",
+          "history": "The tale dates to the Qing Dynasty, when a starving beggar stole a chicken and had no pot to cook it in. He wrapped the bird in mud, tossed it into a fire, and hours later cracked it open to find the most tender chicken he had ever tasted. The technique reached Hangzhou's Lou Wai Lou restaurant, which refined it into the banquet classic served today — a dish that has been fed to visiting heads of state for over a century.",
+          "method": "1. Marinate a whole chicken with ginger, scallions, Shaoxing wine, and soy sauce.<br>2. Stuff the cavity with shiitake mushrooms, bamboo shoots, and spices.<br>3. Wrap the chicken in several layers of lotus leaves.<br>4. Seal the bundle inside a thick crust of clay or dough.<br>5. Roast slowly for 3-4 hours until the clay hardens and the chicken steams inside.<br>6. Crack the shell open tableside and unwrap the leaves to serve.",
+          "eatingGuide": "<b>The unveiling is half the fun.</b> Watch the clay shell get cracked open — the rush of steam and lotus fragrance is unforgettable. The meat should pull clean off the bone with chopsticks. Eat the legs first (the most tender part), then the wings, and save the juices pooled at the bottom of the leaves to pour over rice.",
+          "culturalCode": "<b>A dish that turns poverty into poetry.</b> Beggar's Chicken is Hangzhou's ultimate 'from rags to banquet' story — a stolen chicken and a handful of mud elevated into a national treasure. At Lou Wai Lou it has been served to emperors, presidents, and foreign dignitaries, but its heart remains the humble trick of cooking with nothing but fire and earth.",
+          "honestTalk": "<b>Most restaurants need advance notice.</b> Because the chicken roasts for hours, proper Beggar's Chicken must be pre-ordered a day ahead at most places. The clay-cracked version is mostly ceremonial now — many kitchens use a dough shell that is edible. Expect ¥150-260 per chicken; it comfortably feeds four. If a menu offers it without a pre-order, it has likely been reheated."
+        },
+        {
+          "name": "Sister Song's Fish Soup（宋嫂鱼羹）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Soup",
+            "Legend",
+            "Delicate"
+          ],
+          "description": "A silk-textured Hangzhou soup named after a Song Dynasty heroine. Fresh mandarin fish is poached and flaked, then simmered in a clear, umami-rich broth thickened lightly with egg white into delicate ribbons. The result is a soup so refined and smooth it has been called 'the taste of Jiangnan' — subtle, elegant, and quietly luxurious.",
+          "history": "Legend tells of Sister Song, a fisherwoman who saved a poor young man from starvation with a bowl of her fish soup. The young man turned out to be a prince who later became Emperor Gaozong of the Southern Song Dynasty. He sought her out, tasted the soup again, and gave it royal recognition — making it one of Hangzhou's most storied dishes and a fixture of Hangbang (Hangzhou-style) cuisine ever since.",
+          "method": "1. Poach a fresh mandarin fish until just cooked, then carefully remove the flesh.<br>2. Flake the fish into bite-size pieces, discarding all bones.<br>3. Simmer a clear broth with ginger, scallion, and a touch of ham.<br>4. Add the flaked fish and lightly thicken with starch.<br>5. Slowly stream in beaten egg white to create silky ribbons.<br>6. Finish with a few drops of vinegar and a sprinkle of scallion.",
+          "eatingGuide": "<b>Drink it while it is still steaming.</b> The soup is at its peak the moment it leaves the kitchen — smooth, savory, and faintly tangy. Lift the fish flakes gently with your spoon, and sip the broth slowly to catch the delicate umami. It is a starter, not a main course, so order it alongside two or three other Hangbang dishes.",
+          "culturalCode": "<b>The taste of Jiangnan refinement.</b> Sister Song's Fish Soup embodies everything Hangzhou cuisine stands for: fresh ingredients, gentle heat, and a restraint that lets natural flavor shine. It is the polar opposite of Sichuan's bold spice — a reminder that in Jiangnan, elegance is a kind of flavor.",
+          "honestTalk": "<b>It is subtle by design, not by accident.</b> If you are used to strong, spicy food, this soup may feel underwhelming at first. Its beauty is in the silky texture and the clean fish taste, not in intensity. Order it early in the meal, before heavier dishes coat your palate. Ask for a touch of Zhenjiang vinegar on the side — locals sometimes add a few drops to brighten it."
+        },
+        {
+          "name": "Pian'er Chuan Noodles（片儿川）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Noodle",
+            "Breakfast",
+            "Century-old"
+          ],
+          "description": "Hangzhou's signature bowl of noodles, beloved for over a century. Fresh wheat noodles are served in a rich broth topped with three treasures: thin slices of pork, tender bamboo shoots, and preserved mustard greens (雪菜). The snow cabbage brings a bright, savory-sour lift that cuts through the pork's richness — a simple combination that locals insist is the true taste of the city.",
+          "history": "Pian'er Chuan traces back to the late Qing Dynasty, served at the legendary Kui Yuan Guan noodle house. The name means 'sliced pieces' — referring to the pork and bamboo shoots sliced into thin, even strips. For over a hundred years it has been Hangzhou's everyday breakfast, lunch, and late-night comfort food, and Kui Yuan Guan still serves it in the same spot today.",
+          "method": "1. Slice pork, fresh bamboo shoots, and snow cabbage into thin strips.<br>2. Stir-fry the pork with ginger until fragrant.<br>3. Add bamboo shoots and snow cabbage, and briefly toss.<br>4. Pour in stock and simmer into a light, savory broth.<br>5. Cook fresh wheat noodles separately until springy.<br>6. Ladle the broth and toppings over the noodles and serve hot.",
+          "eatingGuide": "<b>Slurp the broth first, then the noodles.</b> The broth is the soul — sip it before mixing. The snow cabbage (雪菜) is the key ingredient; its savory-sour tang is what makes the dish sing. Add a spoon of chili oil if you want heat, but purists drink it clean. Order it at breakfast to eat like a true Hangzhou local.",
+          "culturalCode": "<b>Hangzhou's answer to a rainy-day breakfast.</b> Pian'er Chuan is comfort food in its truest form — a hot, savory bowl that warms you from the inside. While West Lake vinegar fish is for guests, pian'er chuan is what Hangzhou people actually eat every day. It is the taste of home for anyone who grew up in this city.",
+          "honestTalk": "<b>Skip the fancy versions; find a busy noodle shop.</b> The best pian'er chuan is at neighborhood noodle houses where locals line up at dawn, not at tourist restaurants. The bamboo shoot quality varies by season — spring shoots are the best. Expect ¥15-25 for a generous bowl. It is also one of the few Hangzhou classics that is genuinely affordable."
+        },
+        {
+          "name": "Crispy Fried Tofu Skin Rolls（干炸响铃）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Crispy",
+            "Vegetarian-friendly",
+            "Street Food"
+          ],
+          "description": "Paper-thin sheets of tofu skin wrapped into delicate rolls, deep-fried until golden and so crisp they 'ring like a bell' when you bite — hence the name xiang ling (ringing bell). Served with a sweet bean sauce or a light soy dip, each roll shatters satisfyingly, revealing a delicate, almost airy interior.",
+          "history": "The dish is said to have been a favorite of the legendary monk and artist Li Shutong, who valued it for its lightness and Buddhist-friendly simplicity. It became a fixture of Hangzhou temple cuisine and later a beloved snack across the city. The name 'ringing bell' comes from the crisp sound the rolls make — a poetic touch typical of Hangzhou's elegant food culture.",
+          "method": "1. Take fresh sheets of tofu skin (yuba) and trim into neat rectangles.<br>2. Roll each sheet tightly into a slim cylinder.<br>3. Deep-fry in moderate oil until golden brown and shatteringly crisp.<br>4. Drain on paper and keep warm.<br>5. Serve immediately with sweet bean paste or soy-vinegar dip.",
+          "eatingGuide": "<b>Eat within seconds of frying.</b> The rolls lose their crispness quickly, so they must be eaten hot and fresh. Dip lightly — the tofu skin is delicate and will absorb too much sauce if soaked. The classic pairing is a sweet fermented bean paste (甜面酱), but a simple soy and black vinegar dip also works beautifully.",
+          "culturalCode": "<b>A temple dish turned everyday delight.</b> Rooted in Hangzhou's Buddhist vegetarian tradition, xiang ling reflects the city's talent for making humble ingredients feel refined. It is a favorite at both temple vegetarian halls and old-school Hangzhou restaurants — a bite-size testament to Jiangnan's love of lightness and texture.",
+          "honestTalk": "<b>It is essentially a light snack, not a filling dish.</b> Order it as a starter or a side, not a main. The crispness is the whole point, so never order it takeout — by the time it arrives, it will be soft. If you prefer substance over crunch, this one is about the experience of the texture, not big flavor."
+        },
+        {
+          "name": "West Lake Water Shield Soup（西湖莼菜汤）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Soup",
+            "Delicate",
+            "Local Specialty"
+          ],
+          "description": "A clear, delicate soup built around a single ingredient unique to Hangzhou: water shield (莼菜), an aquatic plant that grows only in the clean waters of West Lake. The tender leaves are coated in a slippery, jelly-like gel, floating in a light broth with shredded ham and chicken. The result is an ethereal soup whose silky texture is unlike anything else in Chinese cuisine.",
+          "history": "Water shield has been celebrated in Chinese poetry for over 1,600 years, most famously in the phrase '莼鲈之思' (longing for water shield and perch), which expresses homesickness for Jiangnan. The dish is a direct link to the region's literary past — a soup that generations of poets and scholars craved when far from home.",
+          "method": "1. Harvest or thaw tender water shield leaves, rinsing off the gel only lightly.<br>2. Prepare a clear, seasoned chicken or ham broth.<br>3. Gently drop the water shield into simmering broth.<br>4. Add fine shreds of ham and chicken for umami and color.<br>5. Heat through without boiling hard, to preserve the texture.<br>6. Serve in a white bowl so the pale green leaves are visible.",
+          "eatingGuide": "<b>Sip slowly and let the texture surprise you.</b> The water shield leaves are coated in a natural slippery gel that glides down the throat — a sensation that is strange at first and addictive by the third spoonful. It is meant to be enjoyed as a palate-cleansing starter. Don't expect bold flavor; this soup is about texture, purity, and poetry.",
+          "culturalCode": "<b>A soup that tastes like homesickness.</b> 'Longing for water shield and perch' is one of the most famous expressions of nostalgia in Chinese literature. To eat this soup in Hangzhou is to taste a feeling that poets have written about for sixteen centuries — the quiet, green memory of home.",
+          "honestTalk": "<b>It is an acquired texture, not a crowd-pleaser.</b> The slippery, almost gelatinous mouthfeel of water shield puts some people off. It is a cultural experience more than a flavor bomb. If you are curious about authentic Jiangnan dining, try it once at a reputable Hangbang restaurant; if the texture is not for you, no one will judge you for skipping a second bowl."
+        },
+        {
+          "name": "Cat's Ear Noodles（猫耳朵）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Noodle",
+            "Handmade",
+            "Comfort Food"
+          ],
+          "description": "A Hangzhou classic of hand-pinched dough. Small pieces of wheat dough are pressed and twisted between thumb and finger into tiny, curling shapes that resemble a cat's ear, then simmered in a savory broth with pork, shrimp, and greens. Each tender, chewy morsel catches the broth, making every spoonful a mix of texture and flavor.",
+          "history": "Cat's Ear Noodles have been a Hangzhou specialty for centuries, rooted in the city's tradition of hand-pulled and hand-shaped noodles. The name comes purely from their shape, not their ingredients — a playful touch that speaks to the warmth of Jiangnan home cooking. It remains a beloved everyday dish and a nostalgic comfort food for anyone from the region.",
+          "method": "1. Mix wheat flour and water into a firm dough and rest it.<br>2. Pinch off small pieces and press each with the thumb to form a curling 'ear' shape.<br>3. Prepare a broth with sliced pork, shrimp, and green vegetables.<br>4. Drop the shaped dough into the simmering broth.<br>5. Cook until the 'ears' float and turn tender.<br>6. Season lightly and serve piping hot.",
+          "eatingGuide": "<b>Eat it with a spoon and chopsticks together.</b> The broth-soaked 'ears' are best scooped up with the soup in one motion. The chewy texture is the star, so don't overcook them — good versions stay slightly springy. It is a warming, filling bowl that works for any meal, especially on a cold or rainy Hangzhou day.",
+          "culturalCode": "<b>The playful heart of Jiangnan home cooking.</b> Cat's Ear Noodles show the gentle, whimsical side of Hangzhou food — a dish named for a shape, made by hand, and shared at the family table. It is humble, warm, and deeply comforting, the kind of food that feels like being taken care of.",
+          "honestTalk": "<b>It is simple home food, not a restaurant showpiece.</b> Cat's Ear Noodles are at their best in small family-run shops and noodle houses, not upscale restaurants. Don't expect dramatic flavor — expect a comforting, well-made bowl of chewy dough in good broth. It is an affordable, everyday taste of authentic Hangzhou."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "hangzhou-001",
+      "date": "September 21, 2026",
+      "region": "Zhejiang · Hangzhou",
+      "dishes": [
+        {
+          "name": "Beggar's Chicken（叫花鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Legendary",
+            "Clay-baked",
+            "Banquet Dish"
+          ],
+          "description": "A Hangzhou legend wrapped in lotus leaves and baked in a clay shell. A whole chicken is stuffed with ginger, scallion, and mushrooms, wrapped in layers of lotus leaves, sealed in a crust of clay, and slow-roasted until the steam inside turns the meat impossibly tender and fragrant. The clay is cracked open at the table with a dramatic smash, releasing an aromatic cloud that is half the experience.",
+          "history": "The tale dates to the Qing Dynasty, when a starving beggar stole a chicken and had no pot to cook it in. He wrapped the bird in mud, tossed it into a fire, and hours later cracked it open to find the most tender chicken he had ever tasted. The technique reached Hangzhou's Lou Wai Lou restaurant, which refined it into the banquet classic served today — a dish that has been fed to visiting heads of state for over a century.",
+          "method": "1. Marinate a whole chicken with ginger, scallions, Shaoxing wine, and soy sauce.<br>2. Stuff the cavity with shiitake mushrooms, bamboo shoots, and spices.<br>3. Wrap the chicken in several layers of lotus leaves.<br>4. Seal the bundle inside a thick crust of clay or dough.<br>5. Roast slowly for 3-4 hours until the clay hardens and the chicken steams inside.<br>6. Crack the shell open tableside and unwrap the leaves to serve.",
+          "eatingGuide": "<b>The unveiling is half the fun.</b> Watch the clay shell get cracked open — the rush of steam and lotus fragrance is unforgettable. The meat should pull clean off the bone with chopsticks. Eat the legs first (the most tender part), then the wings, and save the juices pooled at the bottom of the leaves to pour over rice.",
+          "culturalCode": "<b>A dish that turns poverty into poetry.</b> Beggar's Chicken is Hangzhou's ultimate 'from rags to banquet' story — a stolen chicken and a handful of mud elevated into a national treasure. At Lou Wai Lou it has been served to emperors, presidents, and foreign dignitaries, but its heart remains the humble trick of cooking with nothing but fire and earth.",
+          "honestTalk": "<b>Most restaurants need advance notice.</b> Because the chicken roasts for hours, proper Beggar's Chicken must be pre-ordered a day ahead at most places. The clay-cracked version is mostly ceremonial now — many kitchens use a dough shell that is edible. Expect ¥150-260 per chicken; it comfortably feeds four. If a menu offers it without a pre-order, it has likely been reheated."
+        },
+        {
+          "name": "Sister Song's Fish Soup（宋嫂鱼羹）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Soup",
+            "Legend",
+            "Delicate"
+          ],
+          "description": "A silk-textured Hangzhou soup named after a Song Dynasty heroine. Fresh mandarin fish is poached and flaked, then simmered in a clear, umami-rich broth thickened lightly with egg white into delicate ribbons. The result is a soup so refined and smooth it has been called 'the taste of Jiangnan' — subtle, elegant, and quietly luxurious.",
+          "history": "Legend tells of Sister Song, a fisherwoman who saved a poor young man from starvation with a bowl of her fish soup. The young man turned out to be a prince who later became Emperor Gaozong of the Southern Song Dynasty. He sought her out, tasted the soup again, and gave it royal recognition — making it one of Hangzhou's most storied dishes and a fixture of Hangbang (Hangzhou-style) cuisine ever since.",
+          "method": "1. Poach a fresh mandarin fish until just cooked, then carefully remove the flesh.<br>2. Flake the fish into bite-size pieces, discarding all bones.<br>3. Simmer a clear broth with ginger, scallion, and a touch of ham.<br>4. Add the flaked fish and lightly thicken with starch.<br>5. Slowly stream in beaten egg white to create silky ribbons.<br>6. Finish with a few drops of vinegar and a sprinkle of scallion.",
+          "eatingGuide": "<b>Drink it while it is still steaming.</b> The soup is at its peak the moment it leaves the kitchen — smooth, savory, and faintly tangy. Lift the fish flakes gently with your spoon, and sip the broth slowly to catch the delicate umami. It is a starter, not a main course, so order it alongside two or three other Hangbang dishes.",
+          "culturalCode": "<b>The taste of Jiangnan refinement.</b> Sister Song's Fish Soup embodies everything Hangzhou cuisine stands for: fresh ingredients, gentle heat, and a restraint that lets natural flavor shine. It is the polar opposite of Sichuan's bold spice — a reminder that in Jiangnan, elegance is a kind of flavor.",
+          "honestTalk": "<b>It is subtle by design, not by accident.</b> If you are used to strong, spicy food, this soup may feel underwhelming at first. Its beauty is in the silky texture and the clean fish taste, not in intensity. Order it early in the meal, before heavier dishes coat your palate. Ask for a touch of Zhenjiang vinegar on the side — locals sometimes add a few drops to brighten it."
+        },
+        {
+          "name": "Pian'er Chuan Noodles（片儿川）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Noodle",
+            "Breakfast",
+            "Century-old"
+          ],
+          "description": "Hangzhou's signature bowl of noodles, beloved for over a century. Fresh wheat noodles are served in a rich broth topped with three treasures: thin slices of pork, tender bamboo shoots, and preserved mustard greens (雪菜). The snow cabbage brings a bright, savory-sour lift that cuts through the pork's richness — a simple combination that locals insist is the true taste of the city.",
+          "history": "Pian'er Chuan traces back to the late Qing Dynasty, served at the legendary Kui Yuan Guan noodle house. The name means 'sliced pieces' — referring to the pork and bamboo shoots sliced into thin, even strips. For over a hundred years it has been Hangzhou's everyday breakfast, lunch, and late-night comfort food, and Kui Yuan Guan still serves it in the same spot today.",
+          "method": "1. Slice pork, fresh bamboo shoots, and snow cabbage into thin strips.<br>2. Stir-fry the pork with ginger until fragrant.<br>3. Add bamboo shoots and snow cabbage, and briefly toss.<br>4. Pour in stock and simmer into a light, savory broth.<br>5. Cook fresh wheat noodles separately until springy.<br>6. Ladle the broth and toppings over the noodles and serve hot.",
+          "eatingGuide": "<b>Slurp the broth first, then the noodles.</b> The broth is the soul — sip it before mixing. The snow cabbage (雪菜) is the key ingredient; its savory-sour tang is what makes the dish sing. Add a spoon of chili oil if you want heat, but purists drink it clean. Order it at breakfast to eat like a true Hangzhou local.",
+          "culturalCode": "<b>Hangzhou's answer to a rainy-day breakfast.</b> Pian'er Chuan is comfort food in its truest form — a hot, savory bowl that warms you from the inside. While West Lake vinegar fish is for guests, pian'er chuan is what Hangzhou people actually eat every day. It is the taste of home for anyone who grew up in this city.",
+          "honestTalk": "<b>Skip the fancy versions; find a busy noodle shop.</b> The best pian'er chuan is at neighborhood noodle houses where locals line up at dawn, not at tourist restaurants. The bamboo shoot quality varies by season — spring shoots are the best. Expect ¥15-25 for a generous bowl. It is also one of the few Hangzhou classics that is genuinely affordable."
+        },
+        {
+          "name": "Crispy Fried Tofu Skin Rolls（干炸响铃）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Crispy",
+            "Vegetarian-friendly",
+            "Street Food"
+          ],
+          "description": "Paper-thin sheets of tofu skin wrapped into delicate rolls, deep-fried until golden and so crisp they 'ring like a bell' when you bite — hence the name xiang ling (ringing bell). Served with a sweet bean sauce or a light soy dip, each roll shatters satisfyingly, revealing a delicate, almost airy interior.",
+          "history": "The dish is said to have been a favorite of the legendary monk and artist Li Shutong, who valued it for its lightness and Buddhist-friendly simplicity. It became a fixture of Hangzhou temple cuisine and later a beloved snack across the city. The name 'ringing bell' comes from the crisp sound the rolls make — a poetic touch typical of Hangzhou's elegant food culture.",
+          "method": "1. Take fresh sheets of tofu skin (yuba) and trim into neat rectangles.<br>2. Roll each sheet tightly into a slim cylinder.<br>3. Deep-fry in moderate oil until golden brown and shatteringly crisp.<br>4. Drain on paper and keep warm.<br>5. Serve immediately with sweet bean paste or soy-vinegar dip.",
+          "eatingGuide": "<b>Eat within seconds of frying.</b> The rolls lose their crispness quickly, so they must be eaten hot and fresh. Dip lightly — the tofu skin is delicate and will absorb too much sauce if soaked. The classic pairing is a sweet fermented bean paste (甜面酱), but a simple soy and black vinegar dip also works beautifully.",
+          "culturalCode": "<b>A temple dish turned everyday delight.</b> Rooted in Hangzhou's Buddhist vegetarian tradition, xiang ling reflects the city's talent for making humble ingredients feel refined. It is a favorite at both temple vegetarian halls and old-school Hangzhou restaurants — a bite-size testament to Jiangnan's love of lightness and texture.",
+          "honestTalk": "<b>It is essentially a light snack, not a filling dish.</b> Order it as a starter or a side, not a main. The crispness is the whole point, so never order it takeout — by the time it arrives, it will be soft. If you prefer substance over crunch, this one is about the experience of the texture, not big flavor."
+        },
+        {
+          "name": "West Lake Water Shield Soup（西湖莼菜汤）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Soup",
+            "Delicate",
+            "Local Specialty"
+          ],
+          "description": "A clear, delicate soup built around a single ingredient unique to Hangzhou: water shield (莼菜), an aquatic plant that grows only in the clean waters of West Lake. The tender leaves are coated in a slippery, jelly-like gel, floating in a light broth with shredded ham and chicken. The result is an ethereal soup whose silky texture is unlike anything else in Chinese cuisine.",
+          "history": "Water shield has been celebrated in Chinese poetry for over 1,600 years, most famously in the phrase '莼鲈之思' (longing for water shield and perch), which expresses homesickness for Jiangnan. The dish is a direct link to the region's literary past — a soup that generations of poets and scholars craved when far from home.",
+          "method": "1. Harvest or thaw tender water shield leaves, rinsing off the gel only lightly.<br>2. Prepare a clear, seasoned chicken or ham broth.<br>3. Gently drop the water shield into simmering broth.<br>4. Add fine shreds of ham and chicken for umami and color.<br>5. Heat through without boiling hard, to preserve the texture.<br>6. Serve in a white bowl so the pale green leaves are visible.",
+          "eatingGuide": "<b>Sip slowly and let the texture surprise you.</b> The water shield leaves are coated in a natural slippery gel that glides down the throat — a sensation that is strange at first and addictive by the third spoonful. It is meant to be enjoyed as a palate-cleansing starter. Don't expect bold flavor; this soup is about texture, purity, and poetry.",
+          "culturalCode": "<b>A soup that tastes like homesickness.</b> 'Longing for water shield and perch' is one of the most famous expressions of nostalgia in Chinese literature. To eat this soup in Hangzhou is to taste a feeling that poets have written about for sixteen centuries — the quiet, green memory of home.",
+          "honestTalk": "<b>It is an acquired texture, not a crowd-pleaser.</b> The slippery, almost gelatinous mouthfeel of water shield puts some people off. It is a cultural experience more than a flavor bomb. If you are curious about authentic Jiangnan dining, try it once at a reputable Hangbang restaurant; if the texture is not for you, no one will judge you for skipping a second bowl."
+        },
+        {
+          "name": "Cat's Ear Noodles（猫耳朵）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Noodle",
+            "Handmade",
+            "Comfort Food"
+          ],
+          "description": "A Hangzhou classic of hand-pinched dough. Small pieces of wheat dough are pressed and twisted between thumb and finger into tiny, curling shapes that resemble a cat's ear, then simmered in a savory broth with pork, shrimp, and greens. Each tender, chewy morsel catches the broth, making every spoonful a mix of texture and flavor.",
+          "history": "Cat's Ear Noodles have been a Hangzhou specialty for centuries, rooted in the city's tradition of hand-pulled and hand-shaped noodles. The name comes purely from their shape, not their ingredients — a playful touch that speaks to the warmth of Jiangnan home cooking. It remains a beloved everyday dish and a nostalgic comfort food for anyone from the region.",
+          "method": "1. Mix wheat flour and water into a firm dough and rest it.<br>2. Pinch off small pieces and press each with the thumb to form a curling 'ear' shape.<br>3. Prepare a broth with sliced pork, shrimp, and green vegetables.<br>4. Drop the shaped dough into the simmering broth.<br>5. Cook until the 'ears' float and turn tender.<br>6. Season lightly and serve piping hot.",
+          "eatingGuide": "<b>Eat it with a spoon and chopsticks together.</b> The broth-soaked 'ears' are best scooped up with the soup in one motion. The chewy texture is the star, so don't overcook them — good versions stay slightly springy. It is a warming, filling bowl that works for any meal, especially on a cold or rainy Hangzhou day.",
+          "culturalCode": "<b>The playful heart of Jiangnan home cooking.</b> Cat's Ear Noodles show the gentle, whimsical side of Hangzhou food — a dish named for a shape, made by hand, and shared at the family table. It is humble, warm, and deeply comforting, the kind of food that feels like being taken care of.",
+          "honestTalk": "<b>It is simple home food, not a restaurant showpiece.</b> Cat's Ear Noodles are at their best in small family-run shops and noodle houses, not upscale restaurants. Don't expect dramatic flavor — expect a comforting, well-made bowl of chewy dough in good broth. It is an affordable, everyday taste of authentic Hangzhou."
+        }
+      ]
+    }
+  ]
+}
