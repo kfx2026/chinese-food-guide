@@ -1,0 +1,203 @@
+{
+  "id": "lijiang",
+  "name_en": "Yunnan · Lijiang",
+  "name_zh": "云南·丽江",
+  "en": [
+    {
+      "id": "lijiang-001",
+      "date": "October 19, 2026",
+      "region": "Yunnan · Lijiang",
+      "dishes": [
+        {
+          "name": "Lijiang Cured Pork Ribs Hotpot（丽江腊排骨火锅）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Hotpot",
+            "Cured Meat"
+          ],
+          "description": "Lijiang's signature table, built on the Naxi people's ancient art of air-drying pork ribs. Pork ribs are rubbed with salt, Sichuan pepper, and a dozen highland spices, then hung in the dry plateau wind until the meat concentrates into a deep, smoky-sweet savor. The cured ribs are simmered into a milky broth and served in a clay pot over charcoal, with wild mountain greens and homemade dipping sauce on the side.",
+          "history": "The Naxi people, living at 2,400 metres where winters are cold and food once had to last the season, developed air-curing as a way to preserve pork. Cured ribs became the centerpiece of winter feasts and, over generations, the dish that defines Lijiang's old town. Today it is the first thing any local recommends to a visitor.",
+          "method": "1. Rub fresh pork ribs with salt, Sichuan pepper, and highland spices.<br>2. Hang in the dry, cold plateau wind for one to three months until cured.<br>3. Simmer the cured ribs slowly into a rich, milky broth.<br>4. Serve in a clay pot over charcoal, kept at a gentle boil.<br>5. Add wild mountain greens, tofu skin, and potato at the table.",
+          "eatingGuide": "<b>Drink the broth first, then work the ribs.</b> The soup carries all the cured, smoky depth — sip it plain before adding anything. The ribs are meant to be gnawed, not just sliced: the meat closest to the bone is the prize. Dip in a sauce of crushed chili, fermented tofu, and scallion. Add greens last so they stay crisp.",
+          "culturalCode": "<b>A pot of cured ribs is how Lijiang welcomes winter and guests alike.</b> The clay pot over charcoal in the thin mountain air is a scene as old as the town itself. Ordering one is a statement of belonging — Naxi families still cure their own ribs each winter, and the best pots are judged by the depth of the broth, not the decor.",
+          "honestTalk": "<b>It is saltier and gamier than fresh pork — that is the point.</b> Cured meat has a firm, intense character that takes a few bites to appreciate. First-timers should order half a pot with plenty of greens. Expect ¥60-120 for a pot that feeds two to three; the old-town shops are pricier than the ones a few streets back."
+        },
+        {
+          "name": "Chickpea Jelly（鸡豆凉粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Street Food",
+            "Summer"
+          ],
+          "description": "The Naxi people's answer to summer, made from jidou — a small highland chickpea grown only around Lijiang. The peas are ground, boiled, and set into a grey-brown jelly that is served two ways: cold and slippery in a bowl with vinegar, chili oil, and crushed peanuts, or grilled on a hot plate until blistered and smoky, then smothered in the same tangy sauce.",
+          "history": "Jidou chickpeas have been cultivated on the Lijiang plateau for centuries, and the jelly made from them is woven into Naxi daily life. Street vendors have sold it in the old town for generations, making it the snack that connects Lijiang's past with its tourist present.",
+          "method": "1. Soak jidou chickpeas, then grind into a fine paste.<br>2. Boil the paste until it thickens, then set into a firm jelly.<br>3. For the cold version, slice and dress with vinegar, chili oil, and crushed peanuts.<br>4. For the grilled version, cut into slabs and sear on a hot plate.<br>5. Finish with the same tangy-savory sauce, scallions, and sesame.",
+          "eatingGuide": "<b>Try both, but start with the grilled.</b> The cold bowl is refreshing; the grilled slab is the one locals line up for — the char gives the bland jelly a smoky edge that the sauce then balances. Ask for 'ban' (cold) or 'kao' (grilled) and add extra crushed peanuts. Eat it standing at the stall.",
+          "culturalCode": "<b>One jelly, two seasons of Lijiang.</b> In summer it is the cool, slippery bowl that gets the town through the afternoon; in the evening the grilled version appears on night-market grills. It is the taste of the old town's lanes — cheap, ancient, and unchanged by the crowds.",
+          "honestTalk": "<b>The texture is firmer and blander than you expect.</b> On its own the jelly is nearly flavorless — it is a vehicle for the sauce. If you like bolder food, order the grilled version with extra chili. ¥6-12 a bowl; the stalls around the old town market are the real deal."
+        },
+        {
+          "name": "Lijiang Baba（丽江粑粑）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Baked",
+            "Street Food"
+          ],
+          "description": "A Naxi flatbread with more than a century of history, and the taste most associated with Lijiang's old town. Wheat dough is layered with lard and made savory with minced pork, ham, and scallion, or sweet with brown sugar and sesame, then baked on a stone griddle until the outside crackles and the inside stays soft and flaky.",
+          "history": "Lijiang baba has been baked in the old town since the Qing dynasty, when it fed the caravan porters and traders moving along the Tea Horse Road through this mountain town. Its portability and shelf life made it the ideal road food, and it has stayed at the centre of Naxi life ever since.",
+          "method": "1. Knead wheat flour with water into a smooth dough.<br>2. Fold in lard and layer the dough to build flaky texture.<br>3. Fill with savory minced pork and scallion, or sweet brown sugar and sesame.<br>4. Flatten and bake on a heated stone griddle, turning until golden.<br>5. Serve hot, cut into wedges.",
+          "eatingGuide": "<b>Eat it hot, minutes off the griddle.</b> The contrast of crackling crust and soft, layered inside is everything — it goes dense and tough once cold. Order the savory version first (locals consider it the classic), then split a sweet one. One baba is a snack; two is a meal. Pair with a cup of the local snow-mountain tea.",
+          "culturalCode": "<b>The bread that built the Tea Horse Road.</b> Lijiang baba was the fuel of porters and horse caravans for over a century, which is why it is dense and keeps well. Baking it on a stone slab in the thin highland air is a craft passed down in Naxi families — and the smell of baba grilling is the smell of home in Lijiang.",
+          "honestTalk": "<b>It is a filling flatbread, not a delicate pastry.</b> The lard makes it rich, and one portion is heavier than it looks. Skip the tourist-stall versions with too many fillings — the classic pork-and-scallion from an old griddle is the one worth eating. ¥8-20 each."
+        },
+        {
+          "name": "Naxi Grilled Pork（纳西烤肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Grilled",
+            "Night Market"
+          ],
+          "description": "Lijiang's night-market staple: thick slices of pork belly and pork ribs marinated in a Naxi spice blend of cumin, chili, and fermented bean paste, then grilled over open charcoal until the fat renders crisp and the edges char. It arrives on a sizzling plate with a mound of crushed chili and a squeeze of lime.",
+          "history": "Grilling meat over charcoal is as old as the Naxi people's highland life, born of the same fire culture that produced their cured ribs. Naxi grilled pork became the old town's defining evening food as Lijiang grew into a destination, and today it anchors every night-market lane and courtyard restaurant.",
+          "method": "1. Slice pork belly and ribs, marinate in cumin, chili, and fermented bean paste.<br>2. Grill over open charcoal, turning until the fat crisps and edges char.<br>3. Brush with the marinade as it cooks for a glossy finish.<br>4. Serve on a hot plate with crushed chili, sesame, and lime.<br>5. Garnish with scallion and serve immediately.",
+          "eatingGuide": "<b>Eat it off the grill, with a squeeze of lime.</b> The charred fat is the point — let it crisp fully. Dip in the crushed chili, but go easy at first; the Naxi blend builds heat. Order it with a plate of grilled greens or a cold chickpea jelly to cut the richness, and a bottle of local beer.",
+          "culturalCode": "<b>Night in the old town is measured in smoke and sizzle.</b> The charcoal grills of Lijiang's lanes are as much a landmark as the canals. Naxi grilled pork is communal food — plates shared, chopsticks crossing, strangers becoming regulars over the same smoky table.",
+          "honestTalk": "<b>It is rich, smoky, and not for the faint of heart.</b> The fat-to-lean ratio is generous by design, and the marinade is genuinely spicy. Order a small plate first if you are not sure. ¥30-60 a plate; the busiest grills in the old town are busiest for a reason."
+        },
+        {
+          "name": "Water Nature Flower（水性杨花）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Lake Delicacy",
+            "Lugu Lake",
+            "Stir-fried"
+          ],
+          "description": "A delicate aquatic flower that grows only in the clean, cold waters of Lugu Lake and a few Yunnan lakes, its long tender stems the edible part. Stir-fried with garlic, or cooked in a clear broth, it has a crisp, slippery texture and a faint, grassy sweetness that tastes like the highland lakes it came from.",
+          "history": "The plant, called 'sea vegetable flower' by locals, has been harvested from Lugu Lake by the Mosuo people for generations, gathered by hand from wooden boats. It is a food that depends entirely on clean water, making it both a delicacy and a quiet marker of the region's unspoiled environment.",
+          "method": "1. Harvest the tender stems, then wash and trim them.<br>2. Heat oil with garlic and a touch of dried chili.<br>3. Stir-fry the stems quickly over high heat until just wilted.<br>4. Season lightly with salt; do not overcook.<br>5. Serve immediately, ideally in a clear broth or lightly stir-fried.",
+          "eatingGuide": "<b>Order it stir-fried with garlic, or in a clear soup.</b> The charm is the texture — crisp and slippery at once — and the clean, faint sweetness. Do not expect a strong flavor; it is about freshness. It pairs beautifully with the heavier cured-rib hotpot as a palate cleanser.",
+          "culturalCode": "<b>A flower that can only exist in clean water.</b> Water nature flower is a proof of Lugu Lake's purity, harvested by hand from wooden boats in a practice older than the tourist roads. Eating it is, in a small way, eating the health of the highland lakes — and a reminder of what the region is protecting.",
+          "honestTalk": "<b>It is a texture food, not a flavor bomb.</b> The taste is mild and green; if you prefer bold dishes this may feel plain. Freshness matters enormously — order it at a place that turns tables quickly. Seasonal, roughly ¥25-45 a plate, best in spring and summer when the stems are young."
+        },
+        {
+          "name": "Black Goat Hotpot（黑山羊火锅）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Hotpot",
+            "Local Goat",
+            "Winter"
+          ],
+          "description": "Lijiang's other great hotpot, built on the local black goat that grazes the surrounding highland meadows. Thin slices of goat meat and offal are cooked in a clear, herb-scented broth, then dipped in a sharp fermented-tofu and chili sauce. The meat is lean, clean-tasting, and far less gamey than most goat.",
+          "history": "Black goats have been herded on the Lijiang plateau for centuries, and their meat, prized for its leanness and clean flavor, became the region's winter centerpiece alongside cured-rib hotpot. The two pots — one cured and smoky, one fresh and herbal — together define Lijiang's cold-season table.",
+          "method": "1. Slice local black goat meat and offal paper-thin.<br>2. Simmer goat bones with ginger and highland herbs into a clear broth.<br>3. Bring the broth to a rolling boil in a pot over the table.<br>4. Swish the slices briefly until just cooked.<br>5. Dip in fermented-tofu and chili sauce, then drink the finished broth.",
+          "eatingGuide": "<b>Cook each slice for only a few seconds.</b> The meat is thin and will toughen if left in the pot. Dip in the fermented-tofu sauce, which tames the goat's natural edge. Save the broth for last — after all the meat has cooked, it has become a rich goat consommé, and locals finish the meal by drinking it.",
+          "culturalCode": "<b>The winter twin of the cured-rib pot.</b> Where cured ribs bring smoke and age, black-goat hotpot brings freshness and herbs — together they are the two poles of a Naxi winter. Gathering around a goat pot in the cold mountain air is as much about warmth and company as it is about the meat.",
+          "honestTalk": "<b>Goat has a character; the sauce is there to balance it.</b> It is leaner and firmer than beef or lamb, and the offal cuts are for the adventurous. If you are unsure, stick to the meat slices and load up on the fermented-tofu dip. ¥80-150 for two; winter is the season to eat it."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "lijiang-001",
+      "date": "October 19, 2026",
+      "region": "Yunnan · Lijiang",
+      "dishes": [
+        {
+          "name": "Lijiang Cured Pork Ribs Hotpot（丽江腊排骨火锅）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Hotpot",
+            "Cured Meat"
+          ],
+          "description": "Lijiang's signature table, built on the Naxi people's ancient art of air-drying pork ribs. Pork ribs are rubbed with salt, Sichuan pepper, and a dozen highland spices, then hung in the dry plateau wind until the meat concentrates into a deep, smoky-sweet savor. The cured ribs are simmered into a milky broth and served in a clay pot over charcoal, with wild mountain greens and homemade dipping sauce on the side.",
+          "history": "The Naxi people, living at 2,400 metres where winters are cold and food once had to last the season, developed air-curing as a way to preserve pork. Cured ribs became the centerpiece of winter feasts and, over generations, the dish that defines Lijiang's old town. Today it is the first thing any local recommends to a visitor.",
+          "method": "1. Rub fresh pork ribs with salt, Sichuan pepper, and highland spices.<br>2. Hang in the dry, cold plateau wind for one to three months until cured.<br>3. Simmer the cured ribs slowly into a rich, milky broth.<br>4. Serve in a clay pot over charcoal, kept at a gentle boil.<br>5. Add wild mountain greens, tofu skin, and potato at the table.",
+          "eatingGuide": "<b>Drink the broth first, then work the ribs.</b> The soup carries all the cured, smoky depth — sip it plain before adding anything. The ribs are meant to be gnawed, not just sliced: the meat closest to the bone is the prize. Dip in a sauce of crushed chili, fermented tofu, and scallion. Add greens last so they stay crisp.",
+          "culturalCode": "<b>A pot of cured ribs is how Lijiang welcomes winter and guests alike.</b> The clay pot over charcoal in the thin mountain air is a scene as old as the town itself. Ordering one is a statement of belonging — Naxi families still cure their own ribs each winter, and the best pots are judged by the depth of the broth, not the decor.",
+          "honestTalk": "<b>It is saltier and gamier than fresh pork — that is the point.</b> Cured meat has a firm, intense character that takes a few bites to appreciate. First-timers should order half a pot with plenty of greens. Expect ¥60-120 for a pot that feeds two to three; the old-town shops are pricier than the ones a few streets back."
+        },
+        {
+          "name": "Chickpea Jelly（鸡豆凉粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Street Food",
+            "Summer"
+          ],
+          "description": "The Naxi people's answer to summer, made from jidou — a small highland chickpea grown only around Lijiang. The peas are ground, boiled, and set into a grey-brown jelly that is served two ways: cold and slippery in a bowl with vinegar, chili oil, and crushed peanuts, or grilled on a hot plate until blistered and smoky, then smothered in the same tangy sauce.",
+          "history": "Jidou chickpeas have been cultivated on the Lijiang plateau for centuries, and the jelly made from them is woven into Naxi daily life. Street vendors have sold it in the old town for generations, making it the snack that connects Lijiang's past with its tourist present.",
+          "method": "1. Soak jidou chickpeas, then grind into a fine paste.<br>2. Boil the paste until it thickens, then set into a firm jelly.<br>3. For the cold version, slice and dress with vinegar, chili oil, and crushed peanuts.<br>4. For the grilled version, cut into slabs and sear on a hot plate.<br>5. Finish with the same tangy-savory sauce, scallions, and sesame.",
+          "eatingGuide": "<b>Try both, but start with the grilled.</b> The cold bowl is refreshing; the grilled slab is the one locals line up for — the char gives the bland jelly a smoky edge that the sauce then balances. Ask for 'ban' (cold) or 'kao' (grilled) and add extra crushed peanuts. Eat it standing at the stall.",
+          "culturalCode": "<b>One jelly, two seasons of Lijiang.</b> In summer it is the cool, slippery bowl that gets the town through the afternoon; in the evening the grilled version appears on night-market grills. It is the taste of the old town's lanes — cheap, ancient, and unchanged by the crowds.",
+          "honestTalk": "<b>The texture is firmer and blander than you expect.</b> On its own the jelly is nearly flavorless — it is a vehicle for the sauce. If you like bolder food, order the grilled version with extra chili. ¥6-12 a bowl; the stalls around the old town market are the real deal."
+        },
+        {
+          "name": "Lijiang Baba（丽江粑粑）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Baked",
+            "Street Food"
+          ],
+          "description": "A Naxi flatbread with more than a century of history, and the taste most associated with Lijiang's old town. Wheat dough is layered with lard and made savory with minced pork, ham, and scallion, or sweet with brown sugar and sesame, then baked on a stone griddle until the outside crackles and the inside stays soft and flaky.",
+          "history": "Lijiang baba has been baked in the old town since the Qing dynasty, when it fed the caravan porters and traders moving along the Tea Horse Road through this mountain town. Its portability and shelf life made it the ideal road food, and it has stayed at the centre of Naxi life ever since.",
+          "method": "1. Knead wheat flour with water into a smooth dough.<br>2. Fold in lard and layer the dough to build flaky texture.<br>3. Fill with savory minced pork and scallion, or sweet brown sugar and sesame.<br>4. Flatten and bake on a heated stone griddle, turning until golden.<br>5. Serve hot, cut into wedges.",
+          "eatingGuide": "<b>Eat it hot, minutes off the griddle.</b> The contrast of crackling crust and soft, layered inside is everything — it goes dense and tough once cold. Order the savory version first (locals consider it the classic), then split a sweet one. One baba is a snack; two is a meal. Pair with a cup of the local snow-mountain tea.",
+          "culturalCode": "<b>The bread that built the Tea Horse Road.</b> Lijiang baba was the fuel of porters and horse caravans for over a century, which is why it is dense and keeps well. Baking it on a stone slab in the thin highland air is a craft passed down in Naxi families — and the smell of baba grilling is the smell of home in Lijiang.",
+          "honestTalk": "<b>It is a filling flatbread, not a delicate pastry.</b> The lard makes it rich, and one portion is heavier than it looks. Skip the tourist-stall versions with too many fillings — the classic pork-and-scallion from an old griddle is the one worth eating. ¥8-20 each."
+        },
+        {
+          "name": "Naxi Grilled Pork（纳西烤肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Naxi Specialty",
+            "Grilled",
+            "Night Market"
+          ],
+          "description": "Lijiang's night-market staple: thick slices of pork belly and pork ribs marinated in a Naxi spice blend of cumin, chili, and fermented bean paste, then grilled over open charcoal until the fat renders crisp and the edges char. It arrives on a sizzling plate with a mound of crushed chili and a squeeze of lime.",
+          "history": "Grilling meat over charcoal is as old as the Naxi people's highland life, born of the same fire culture that produced their cured ribs. Naxi grilled pork became the old town's defining evening food as Lijiang grew into a destination, and today it anchors every night-market lane and courtyard restaurant.",
+          "method": "1. Slice pork belly and ribs, marinate in cumin, chili, and fermented bean paste.<br>2. Grill over open charcoal, turning until the fat crisps and edges char.<br>3. Brush with the marinade as it cooks for a glossy finish.<br>4. Serve on a hot plate with crushed chili, sesame, and lime.<br>5. Garnish with scallion and serve immediately.",
+          "eatingGuide": "<b>Eat it off the grill, with a squeeze of lime.</b> The charred fat is the point — let it crisp fully. Dip in the crushed chili, but go easy at first; the Naxi blend builds heat. Order it with a plate of grilled greens or a cold chickpea jelly to cut the richness, and a bottle of local beer.",
+          "culturalCode": "<b>Night in the old town is measured in smoke and sizzle.</b> The charcoal grills of Lijiang's lanes are as much a landmark as the canals. Naxi grilled pork is communal food — plates shared, chopsticks crossing, strangers becoming regulars over the same smoky table.",
+          "honestTalk": "<b>It is rich, smoky, and not for the faint of heart.</b> The fat-to-lean ratio is generous by design, and the marinade is genuinely spicy. Order a small plate first if you are not sure. ¥30-60 a plate; the busiest grills in the old town are busiest for a reason."
+        },
+        {
+          "name": "Water Nature Flower（水性杨花）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Lake Delicacy",
+            "Lugu Lake",
+            "Stir-fried"
+          ],
+          "description": "A delicate aquatic flower that grows only in the clean, cold waters of Lugu Lake and a few Yunnan lakes, its long tender stems the edible part. Stir-fried with garlic, or cooked in a clear broth, it has a crisp, slippery texture and a faint, grassy sweetness that tastes like the highland lakes it came from.",
+          "history": "The plant, called 'sea vegetable flower' by locals, has been harvested from Lugu Lake by the Mosuo people for generations, gathered by hand from wooden boats. It is a food that depends entirely on clean water, making it both a delicacy and a quiet marker of the region's unspoiled environment.",
+          "method": "1. Harvest the tender stems, then wash and trim them.<br>2. Heat oil with garlic and a touch of dried chili.<br>3. Stir-fry the stems quickly over high heat until just wilted.<br>4. Season lightly with salt; do not overcook.<br>5. Serve immediately, ideally in a clear broth or lightly stir-fried.",
+          "eatingGuide": "<b>Order it stir-fried with garlic, or in a clear soup.</b> The charm is the texture — crisp and slippery at once — and the clean, faint sweetness. Do not expect a strong flavor; it is about freshness. It pairs beautifully with the heavier cured-rib hotpot as a palate cleanser.",
+          "culturalCode": "<b>A flower that can only exist in clean water.</b> Water nature flower is a proof of Lugu Lake's purity, harvested by hand from wooden boats in a practice older than the tourist roads. Eating it is, in a small way, eating the health of the highland lakes — and a reminder of what the region is protecting.",
+          "honestTalk": "<b>It is a texture food, not a flavor bomb.</b> The taste is mild and green; if you prefer bold dishes this may feel plain. Freshness matters enormously — order it at a place that turns tables quickly. Seasonal, roughly ¥25-45 a plate, best in spring and summer when the stems are young."
+        },
+        {
+          "name": "Black Goat Hotpot（黑山羊火锅）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Hotpot",
+            "Local Goat",
+            "Winter"
+          ],
+          "description": "Lijiang's other great hotpot, built on the local black goat that grazes the surrounding highland meadows. Thin slices of goat meat and offal are cooked in a clear, herb-scented broth, then dipped in a sharp fermented-tofu and chili sauce. The meat is lean, clean-tasting, and far less gamey than most goat.",
+          "history": "Black goats have been herded on the Lijiang plateau for centuries, and their meat, prized for its leanness and clean flavor, became the region's winter centerpiece alongside cured-rib hotpot. The two pots — one cured and smoky, one fresh and herbal — together define Lijiang's cold-season table.",
+          "method": "1. Slice local black goat meat and offal paper-thin.<br>2. Simmer goat bones with ginger and highland herbs into a clear broth.<br>3. Bring the broth to a rolling boil in a pot over the table.<br>4. Swish the slices briefly until just cooked.<br>5. Dip in fermented-tofu and chili sauce, then drink the finished broth.",
+          "eatingGuide": "<b>Cook each slice for only a few seconds.</b> The meat is thin and will toughen if left in the pot. Dip in the fermented-tofu sauce, which tames the goat's natural edge. Save the broth for last — after all the meat has cooked, it has become a rich goat consommé, and locals finish the meal by drinking it.",
+          "culturalCode": "<b>The winter twin of the cured-rib pot.</b> Where cured ribs bring smoke and age, black-goat hotpot brings freshness and herbs — together they are the two poles of a Naxi winter. Gathering around a goat pot in the cold mountain air is as much about warmth and company as it is about the meat.",
+          "honestTalk": "<b>Goat has a character; the sauce is there to balance it.</b> It is leaner and firmer than beef or lamb, and the offal cuts are for the adventurous. If you are unsure, stick to the meat slices and load up on the fermented-tofu dip. ¥80-150 for two; winter is the season to eat it."
+        }
+      ]
+    }
+  ]
+}

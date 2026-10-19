@@ -76,6 +76,20 @@
    "name_zh": "山东省",
    "dish_count": 3,
    "status": "live"
+  },
+  {
+   "id": "kunming",
+   "name_en": "Yunnan · Kunming",
+   "name_zh": "云南·昆明",
+   "dish_count": 6,
+   "status": "live"
+  },
+  {
+   "id": "lijiang",
+   "name_en": "Yunnan · Lijiang",
+   "name_zh": "云南·丽江",
+   "dish_count": 6,
+   "status": "live"
   }
  ]
 }
