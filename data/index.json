@@ -90,6 +90,13 @@
    "name_zh": "云南·丽江",
    "dish_count": 6,
    "status": "live"
+  },
+  {
+   "id": "suzhou",
+   "name_en": "Jiangsu · Suzhou",
+   "name_zh": "江苏·苏州",
+   "dish_count": 6,
+   "status": "live"
   }
  ]
 }

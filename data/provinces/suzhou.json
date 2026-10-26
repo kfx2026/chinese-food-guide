@@ -1,0 +1,203 @@
+{
+  "id": "suzhou",
+  "name_en": "Jiangsu · Suzhou",
+  "name_zh": "江苏·苏州",
+  "en": [
+    {
+      "id": "suzhou-001",
+      "date": "October 26, 2026",
+      "region": "Jiangsu · Suzhou",
+      "dishes": [
+        {
+          "name": "Squirrel-Shaped Mandarin Fish（松鼠鳜鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Signature",
+            "Sweet & Sour"
+          ],
+          "description": "Suzhou's most famous banquet dish and the face of Su cuisine (苏帮菜). A whole mandarin fish is filleted with the head and tail kept intact, the flesh scored in a tight diamond crosshatch, then coated in starch and deep-fried so it curls open like a squirrel's tail. It is finished with a glossy sweet-and-sour sauce of tomato, vinegar and sugar, poured sizzling over the fish at the table so the crisp shell crackles and steams.",
+          "history": "The dish is linked to Qing Emperor Qianlong, who is said to have tasted it at Suzhou's Songhe Lou restaurant in the 18th century, though river-fish preparations existed long before. The 'squirrel' name comes from the shape the scored flesh takes after frying, and the sizzle of the sauce at the table is part of the theatre. To this day it remains the dish that tests a Suzhou chef's knife skills — the crosshatch must be even enough to fry open like a fan.",
+          "method": "1. Select a fresh mandarin fish, fillet it keeping the head and tail attached.<br>2. Score the flesh in a diamond crosshatch without cutting through the skin.<br>3. Coat evenly in starch, then deep-fry at high heat until the flesh curls and turns golden.<br>4. Separately stir-fry a sauce of tomato, vinegar, sugar and stock until glossy.<br>5. Pour the hot sauce over the fish at the table so it sizzles audibly.",
+          "eatingGuide": "<b>Eat it within minutes — the crispness is fleeting.</b> The whole point is the contrast between the shattering shell and the tender fish, so do not let it sit. Take fish and sauce together in every bite, never the sauce alone. It is a sharing dish that feeds two to three; do not order it for one person.",
+          "culturalCode": "<b>The dish that defines Suzhou on the banquet table.</b> Where Nanjing has salted duck and Hangzhou has West Lake fish, Suzhou answers with the squirrel mandarin fish — a dish of pure technique and celebration. The bright red sauce and the theatrical sizzle mark it as a dish for guests, and no Suzhou wedding or New Year table is complete without it.",
+          "honestTalk": "<b>It is sweet-and-sour, and unapologetically so.</b> If you prefer savoury or fiery food, this dish may read as a dessert in disguise — that is the Suzhou palate. The best versions are at proper Suzhou restaurants (Songhe Lou, Dexing Mian Guan); tourist buffets serve a soggy, over-sauced imitation. Expect to pay ¥120-200 for a whole fish."
+        },
+        {
+          "name": "Sizzling Oil Eel Paste（响油鳝糊）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "River Delicacy",
+            "Classic",
+            "Sizzling"
+          ],
+          "description": "A Suzhou classic built on freshwater yellow eel. The eel is deboned, shredded and stir-fried in a rich, slightly sweet soy-and-sugar sauce until glossy, then topped with a mound of minced garlic, ginger and scallion. Boiling oil is poured over at the table — the '响油' (sizzling oil) that gives the dish its name — releasing a cloud of garlic aroma and a loud hiss.",
+          "history": "Eel has been a Suzhou river-table staple for centuries, prized from the network of canals and lakes that surround the city. The sizzling-oil finishing technique, perfected in Suzhou restaurants, turns a humble river eel into a banquet dish by making the final aromatic release part of the serving ritual. It is a showcase of the Suzhou preference for lightness over heat.",
+          "method": "1. Debone fresh yellow eel and cut the flesh into shreds.<br>2. Stir-fry the eel in oil with soy sauce, sugar and a splash of Shaoxing wine.<br>3. Thicken the sauce lightly so it clings and turns glossy.<br>4. Pile minced garlic, ginger and scallion on top.<br>5. Heat oil until smoking and pour over at the table — it should hiss and release the aroma immediately.",
+          "eatingGuide": "<b>Stir the sizzled topping into the eel before eating.</b> The garlic and scallion are meant to mingle with the sauce, not sit on top. Eat it hot, over rice — the sauce is rich and the rice soaks up what the eel leaves behind. It is best as one of several shared dishes, not a main course.",
+          "culturalCode": "<b>Lightness is a point of pride in Suzhou cooking.</b> Where Sichuan cooks chase heat, Suzhou cooks chase a clean, refined sweetness that lets each ingredient speak. Sizzling oil eel paste is that philosophy in one dish: the drama of hot oil, but a sauce that stays elegant and never aggressive.",
+          "honestTalk": "<b>The texture is soft and slippery — some find it an acquired taste.</b> Eel is richer and softer than ordinary fish, and the glossy sauce adds to the silkiness. If you are new to eel, order a small portion first. Expect ¥60-100; the dish is at its best in autumn, when the eels are fattest."
+        },
+        {
+          "name": "Cherry Pork（樱桃肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Traditional",
+            "Red-Braised",
+            "Festive"
+          ],
+          "description": "A traditional Suzhou banquet dish of pork belly cut into neat cubes and braised with red yeast rice (红曲) and rock sugar until each piece glows a translucent ruby red and is tender enough to collapse under chopsticks. The name comes from the colour and size — each glazed cube resembles a cherry. It is the sweeter, more refined cousin of the region's red-braised pork.",
+          "history": "Cherry pork grew out of the Jiangnan tradition of red-braised meat, which uses red yeast rice rather than dark soy sauce to achieve its crimson colour. Suzhou's version, with its emphasis on an even, jewel-like glaze and restrained sweetness, became a fixture of banquet and festival tables, where its red colour signals good fortune and celebration.",
+          "method": "1. Select pork belly with an even fat-to-lean ratio, skin on, and cut into uniform cubes.<br>2. Blanch in boiling water to remove impurities.<br>3. Stir-fry briefly with rock sugar to build a light caramel.<br>4. Add red yeast rice, stock, Shaoxing wine and soy sauce.<br>5. Braise on low heat for an hour or more until each cube is tender and the glaze is glossy and ruby red.",
+          "eatingGuide": "<b>The perfect bite is fat and lean together.</b> The fat should melt on the tongue while the lean stays firm and savoury. Eat one cube at a time with white rice, letting the red glaze soak into the grains. It is rich, so treat it as a shared dish rather than a solo main.",
+          "culturalCode": "<b>Red is the colour of celebration in Suzhou.</b> Cherry pork's ruby glaze makes it a dish for weddings, New Year and guests — a signal of prosperity and warmth. The restraint of its sweetness is the quiet signature of Suzhou cooking: festive, but never shouting.",
+          "honestTalk": "<b>It is sweet, rich and very tender — a little goes a long way.</b> Two or three cubes with rice is deeply satisfying; more than that can feel heavy. If a version is cloyingly sweet rather than delicately sweet, it is a tourist approximation. Expect ¥60-90 for a portion meant to be shared."
+        },
+        {
+          "name": "Biluochun Tea Shrimp（碧螺虾仁）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Tea-infused",
+            "Seasonal",
+            "Refined"
+          ],
+          "description": "Suzhou's most delicate dish. Freshwater river shrimp are peeled and quickly stir-fried, then finished with a spoonful of the region's famous Biluochun green tea leaves. The tea's subtle, almost floral fragrance lifts the shrimp's natural sweetness without overpowering it — a showcase of the 'light and refined' ideal at the heart of Suzhou cuisine.",
+          "history": "Biluochun, one of China's most celebrated green teas, grows on the hills around Taihu Lake near Suzhou. Marrying that tea with the small, sweet river shrimp of the same waters was a natural act of local pride, and the dish became a marker of refinement on Suzhou menus — a dish that could only come from this one place, where the tea and the shrimp share a landscape.",
+          "method": "1. Peel small freshwater river shrimp and rinse gently.<br>2. Marinate the shrimp briefly with a little salt and cornstarch.<br>3. Stir-fry the shrimp quickly over high heat until just pink.<br>4. Add a spoonful of freshly steeped Biluochun tea leaves and a splash of the tea liquor.<br>5. Toss once and serve immediately — the shrimp must stay springy.",
+          "eatingGuide": "<b>Eat it plain, and eat it fast.</b> This dish is about the pure sweetness of the shrimp against the faint tea perfume, so do not drown it in sauce. Use chopsticks to pick up shrimp and a leaf or two together. It is at its best in spring, when both the shrimp and the new-season tea are at their peak.",
+          "culturalCode": "<b>A dish that could only exist in Suzhou.</b> Biluochun tea and Taihu river shrimp share the same hills and waters, so the dish is a taste of place as much as a taste of food. It embodies the Suzhou ideal of refinement: two subtle things brought together so carefully that neither is lost.",
+          "honestTalk": "<b>The flavour is genuinely subtle.</b> If you are expecting a strong tea taste, you will be surprised — the tea is a whisper, not a shout. That subtlety is the point, but it can read as bland to palates used to bolder seasoning. Order it fresh in a proper Suzhou restaurant, where the shrimp are still springy; ¥80-140 a portion."
+        },
+        {
+          "name": "Suzhou Noodle Soup（苏式汤面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Comfort Food",
+            "Daily Staple"
+          ],
+          "description": "Suzhou's daily breakfast and its quiet obsession. Thin, delicate wheat noodles sit in a clear, deeply savoury broth of pork and hen, topped with a choice of braised pork (焖肉), eel, shrimp or mushrooms. The broth is the point — clear, never cloudy — and the noodle firmness is specified by each diner when ordering, in a small vocabulary every local knows.",
+          "history": "Suzhou noodle shops have served the same style since the Qing dynasty, and ordering carries its own vocabulary — 'kuan tang' (extra soup), 'zhong mian' (medium noodle), 'zhong qing' (extra scallion). Regulars order the same bowl for decades. It is the most everyday expression of Suzhou's reputation for refined, unhurried food.",
+          "method": "1. Simmer pork bones and hen for hours into a clear, savoury broth — never letting it cloud.<br>2. Cook thin wheat noodles to the exact firmness requested.<br>3. Place the noodles in a bowl and ladle the clear broth over.<br>4. Top with the chosen topping: braised pork, eel, shrimp or mushrooms.<br>5. Finish with scallion and serve immediately.",
+          "eatingGuide": "<b>Order at the counter, then carry your own bowl.</b> For breakfast, choose the braised-pork topping; at noon, the shrimp. Say 'kuan tang' if you like extra broth, and sip the soup first to appreciate its clarity before mixing in the toppings. Eat before 9 AM for the freshest broth.",
+          "culturalCode": "<b>A bowl of noodles is how Suzhou wakes up.</b> Every neighbourhood has its favourite shop, and the morning ritual of a bowl of noodles is as constant as the canals. The clear broth and precise noodle texture are a small daily lesson in the Suzhou way: refined, exact, and never rushed.",
+          "honestTalk": "<b>Skip the hotel breakfast and find a neighbourhood shop.</b> The best bowls are at hole-in-the-wall places where the broth has been simmering since dawn, not at tourist spots. The famous old shops — Tong De Xing, Zhu Hong Xing — are worth the queue, but a random local shop with a morning crowd is just as good. ¥12-35 a bowl depending on topping."
+        },
+        {
+          "name": "Osmanthus Sugar Congee（桂花糖粥）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Dessert",
+            "Sweet",
+            "Autumn"
+          ],
+          "description": "Suzhou's autumn dessert. Glutinous rice and red beans are simmered into a silky, flowing congee, sweetened with sugar and finished with a spoonful of osmanthus flower syrup. The osmanthus — Suzhou's city flower — releases its honeyed, floral fragrance from the warm bowl, making it the taste of a Suzhou autumn in a single spoon.",
+          "history": "Osmanthus has been Suzhou's city flower for centuries, and its fragrance is inseparable from autumn in the old city. Sugar was historically a mark of the region's wealth, and the city developed a whole repertoire of sweets around it, served in teahouses alongside pingtan storytelling. Osmanthus sugar congee became the simplest and most beloved of these.",
+          "method": "1. Soak glutinous rice and red beans, then simmer gently until both are soft.<br>2. Stir constantly as the congee thickens into a silky, flowing texture.<br>3. Sweeten with sugar to taste.<br>4. Finish with a spoonful of osmanthus flower syrup.<br>5. Serve warm, the osmanthus fragrance rising from the bowl.",
+          "eatingGuide": "<b>Eat it warm, and slowly.</b> The fragrance is part of the experience — pause to let the osmanthus rise as you exhale. It is traditionally an afternoon treat in a teahouse, ideally with pingtan storytelling in the background, not a rushed takeaway. In autumn the fresh flowers make it noticeably more aromatic.",
+          "culturalCode": "<b>Autumn distilled into a dessert.</b> Osmanthus represents nobility and the fleeting beauty of autumn in Chinese culture, and it is woven into Suzhou's identity as deeply as its gardens. A warm bowl of osmanthus congee is comfort and ceremony at once — the kind of sweet that feels like home.",
+          "honestTalk": "<b>The sweetness is gentle, not a sugar rush.</b> If you expect a punchy Western-style dessert, this will feel understated — its charm is the balance of silky rice, soft red beans and a floral finish. Best eaten fresh and warm; cold or reheated versions lose the fragrance. ¥10-30 a bowl at a teahouse or old sweet shop."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "suzhou-001",
+      "date": "October 26, 2026",
+      "region": "Jiangsu · Suzhou",
+      "dishes": [
+        {
+          "name": "Squirrel-Shaped Mandarin Fish（松鼠鳜鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Signature",
+            "Sweet & Sour"
+          ],
+          "description": "Suzhou's most famous banquet dish and the face of Su cuisine (苏帮菜). A whole mandarin fish is filleted with the head and tail kept intact, the flesh scored in a tight diamond crosshatch, then coated in starch and deep-fried so it curls open like a squirrel's tail. It is finished with a glossy sweet-and-sour sauce of tomato, vinegar and sugar, poured sizzling over the fish at the table so the crisp shell crackles and steams.",
+          "history": "The dish is linked to Qing Emperor Qianlong, who is said to have tasted it at Suzhou's Songhe Lou restaurant in the 18th century, though river-fish preparations existed long before. The 'squirrel' name comes from the shape the scored flesh takes after frying, and the sizzle of the sauce at the table is part of the theatre. To this day it remains the dish that tests a Suzhou chef's knife skills — the crosshatch must be even enough to fry open like a fan.",
+          "method": "1. Select a fresh mandarin fish, fillet it keeping the head and tail attached.<br>2. Score the flesh in a diamond crosshatch without cutting through the skin.<br>3. Coat evenly in starch, then deep-fry at high heat until the flesh curls and turns golden.<br>4. Separately stir-fry a sauce of tomato, vinegar, sugar and stock until glossy.<br>5. Pour the hot sauce over the fish at the table so it sizzles audibly.",
+          "eatingGuide": "<b>Eat it within minutes — the crispness is fleeting.</b> The whole point is the contrast between the shattering shell and the tender fish, so do not let it sit. Take fish and sauce together in every bite, never the sauce alone. It is a sharing dish that feeds two to three; do not order it for one person.",
+          "culturalCode": "<b>The dish that defines Suzhou on the banquet table.</b> Where Nanjing has salted duck and Hangzhou has West Lake fish, Suzhou answers with the squirrel mandarin fish — a dish of pure technique and celebration. The bright red sauce and the theatrical sizzle mark it as a dish for guests, and no Suzhou wedding or New Year table is complete without it.",
+          "honestTalk": "<b>It is sweet-and-sour, and unapologetically so.</b> If you prefer savoury or fiery food, this dish may read as a dessert in disguise — that is the Suzhou palate. The best versions are at proper Suzhou restaurants (Songhe Lou, Dexing Mian Guan); tourist buffets serve a soggy, over-sauced imitation. Expect to pay ¥120-200 for a whole fish."
+        },
+        {
+          "name": "Sizzling Oil Eel Paste（响油鳝糊）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "River Delicacy",
+            "Classic",
+            "Sizzling"
+          ],
+          "description": "A Suzhou classic built on freshwater yellow eel. The eel is deboned, shredded and stir-fried in a rich, slightly sweet soy-and-sugar sauce until glossy, then topped with a mound of minced garlic, ginger and scallion. Boiling oil is poured over at the table — the '响油' (sizzling oil) that gives the dish its name — releasing a cloud of garlic aroma and a loud hiss.",
+          "history": "Eel has been a Suzhou river-table staple for centuries, prized from the network of canals and lakes that surround the city. The sizzling-oil finishing technique, perfected in Suzhou restaurants, turns a humble river eel into a banquet dish by making the final aromatic release part of the serving ritual. It is a showcase of the Suzhou preference for lightness over heat.",
+          "method": "1. Debone fresh yellow eel and cut the flesh into shreds.<br>2. Stir-fry the eel in oil with soy sauce, sugar and a splash of Shaoxing wine.<br>3. Thicken the sauce lightly so it clings and turns glossy.<br>4. Pile minced garlic, ginger and scallion on top.<br>5. Heat oil until smoking and pour over at the table — it should hiss and release the aroma immediately.",
+          "eatingGuide": "<b>Stir the sizzled topping into the eel before eating.</b> The garlic and scallion are meant to mingle with the sauce, not sit on top. Eat it hot, over rice — the sauce is rich and the rice soaks up what the eel leaves behind. It is best as one of several shared dishes, not a main course.",
+          "culturalCode": "<b>Lightness is a point of pride in Suzhou cooking.</b> Where Sichuan cooks chase heat, Suzhou cooks chase a clean, refined sweetness that lets each ingredient speak. Sizzling oil eel paste is that philosophy in one dish: the drama of hot oil, but a sauce that stays elegant and never aggressive.",
+          "honestTalk": "<b>The texture is soft and slippery — some find it an acquired taste.</b> Eel is richer and softer than ordinary fish, and the glossy sauce adds to the silkiness. If you are new to eel, order a small portion first. Expect ¥60-100; the dish is at its best in autumn, when the eels are fattest."
+        },
+        {
+          "name": "Cherry Pork（樱桃肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Traditional",
+            "Red-Braised",
+            "Festive"
+          ],
+          "description": "A traditional Suzhou banquet dish of pork belly cut into neat cubes and braised with red yeast rice (红曲) and rock sugar until each piece glows a translucent ruby red and is tender enough to collapse under chopsticks. The name comes from the colour and size — each glazed cube resembles a cherry. It is the sweeter, more refined cousin of the region's red-braised pork.",
+          "history": "Cherry pork grew out of the Jiangnan tradition of red-braised meat, which uses red yeast rice rather than dark soy sauce to achieve its crimson colour. Suzhou's version, with its emphasis on an even, jewel-like glaze and restrained sweetness, became a fixture of banquet and festival tables, where its red colour signals good fortune and celebration.",
+          "method": "1. Select pork belly with an even fat-to-lean ratio, skin on, and cut into uniform cubes.<br>2. Blanch in boiling water to remove impurities.<br>3. Stir-fry briefly with rock sugar to build a light caramel.<br>4. Add red yeast rice, stock, Shaoxing wine and soy sauce.<br>5. Braise on low heat for an hour or more until each cube is tender and the glaze is glossy and ruby red.",
+          "eatingGuide": "<b>The perfect bite is fat and lean together.</b> The fat should melt on the tongue while the lean stays firm and savoury. Eat one cube at a time with white rice, letting the red glaze soak into the grains. It is rich, so treat it as a shared dish rather than a solo main.",
+          "culturalCode": "<b>Red is the colour of celebration in Suzhou.</b> Cherry pork's ruby glaze makes it a dish for weddings, New Year and guests — a signal of prosperity and warmth. The restraint of its sweetness is the quiet signature of Suzhou cooking: festive, but never shouting.",
+          "honestTalk": "<b>It is sweet, rich and very tender — a little goes a long way.</b> Two or three cubes with rice is deeply satisfying; more than that can feel heavy. If a version is cloyingly sweet rather than delicately sweet, it is a tourist approximation. Expect ¥60-90 for a portion meant to be shared."
+        },
+        {
+          "name": "Biluochun Tea Shrimp（碧螺虾仁）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Tea-infused",
+            "Seasonal",
+            "Refined"
+          ],
+          "description": "Suzhou's most delicate dish. Freshwater river shrimp are peeled and quickly stir-fried, then finished with a spoonful of the region's famous Biluochun green tea leaves. The tea's subtle, almost floral fragrance lifts the shrimp's natural sweetness without overpowering it — a showcase of the 'light and refined' ideal at the heart of Suzhou cuisine.",
+          "history": "Biluochun, one of China's most celebrated green teas, grows on the hills around Taihu Lake near Suzhou. Marrying that tea with the small, sweet river shrimp of the same waters was a natural act of local pride, and the dish became a marker of refinement on Suzhou menus — a dish that could only come from this one place, where the tea and the shrimp share a landscape.",
+          "method": "1. Peel small freshwater river shrimp and rinse gently.<br>2. Marinate the shrimp briefly with a little salt and cornstarch.<br>3. Stir-fry the shrimp quickly over high heat until just pink.<br>4. Add a spoonful of freshly steeped Biluochun tea leaves and a splash of the tea liquor.<br>5. Toss once and serve immediately — the shrimp must stay springy.",
+          "eatingGuide": "<b>Eat it plain, and eat it fast.</b> This dish is about the pure sweetness of the shrimp against the faint tea perfume, so do not drown it in sauce. Use chopsticks to pick up shrimp and a leaf or two together. It is at its best in spring, when both the shrimp and the new-season tea are at their peak.",
+          "culturalCode": "<b>A dish that could only exist in Suzhou.</b> Biluochun tea and Taihu river shrimp share the same hills and waters, so the dish is a taste of place as much as a taste of food. It embodies the Suzhou ideal of refinement: two subtle things brought together so carefully that neither is lost.",
+          "honestTalk": "<b>The flavour is genuinely subtle.</b> If you are expecting a strong tea taste, you will be surprised — the tea is a whisper, not a shout. That subtlety is the point, but it can read as bland to palates used to bolder seasoning. Order it fresh in a proper Suzhou restaurant, where the shrimp are still springy; ¥80-140 a portion."
+        },
+        {
+          "name": "Suzhou Noodle Soup（苏式汤面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Comfort Food",
+            "Daily Staple"
+          ],
+          "description": "Suzhou's daily breakfast and its quiet obsession. Thin, delicate wheat noodles sit in a clear, deeply savoury broth of pork and hen, topped with a choice of braised pork (焖肉), eel, shrimp or mushrooms. The broth is the point — clear, never cloudy — and the noodle firmness is specified by each diner when ordering, in a small vocabulary every local knows.",
+          "history": "Suzhou noodle shops have served the same style since the Qing dynasty, and ordering carries its own vocabulary — 'kuan tang' (extra soup), 'zhong mian' (medium noodle), 'zhong qing' (extra scallion). Regulars order the same bowl for decades. It is the most everyday expression of Suzhou's reputation for refined, unhurried food.",
+          "method": "1. Simmer pork bones and hen for hours into a clear, savoury broth — never letting it cloud.<br>2. Cook thin wheat noodles to the exact firmness requested.<br>3. Place the noodles in a bowl and ladle the clear broth over.<br>4. Top with the chosen topping: braised pork, eel, shrimp or mushrooms.<br>5. Finish with scallion and serve immediately.",
+          "eatingGuide": "<b>Order at the counter, then carry your own bowl.</b> For breakfast, choose the braised-pork topping; at noon, the shrimp. Say 'kuan tang' if you like extra broth, and sip the soup first to appreciate its clarity before mixing in the toppings. Eat before 9 AM for the freshest broth.",
+          "culturalCode": "<b>A bowl of noodles is how Suzhou wakes up.</b> Every neighbourhood has its favourite shop, and the morning ritual of a bowl of noodles is as constant as the canals. The clear broth and precise noodle texture are a small daily lesson in the Suzhou way: refined, exact, and never rushed.",
+          "honestTalk": "<b>Skip the hotel breakfast and find a neighbourhood shop.</b> The best bowls are at hole-in-the-wall places where the broth has been simmering since dawn, not at tourist spots. The famous old shops — Tong De Xing, Zhu Hong Xing — are worth the queue, but a random local shop with a morning crowd is just as good. ¥12-35 a bowl depending on topping."
+        },
+        {
+          "name": "Osmanthus Sugar Congee（桂花糖粥）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Dessert",
+            "Sweet",
+            "Autumn"
+          ],
+          "description": "Suzhou's autumn dessert. Glutinous rice and red beans are simmered into a silky, flowing congee, sweetened with sugar and finished with a spoonful of osmanthus flower syrup. The osmanthus — Suzhou's city flower — releases its honeyed, floral fragrance from the warm bowl, making it the taste of a Suzhou autumn in a single spoon.",
+          "history": "Osmanthus has been Suzhou's city flower for centuries, and its fragrance is inseparable from autumn in the old city. Sugar was historically a mark of the region's wealth, and the city developed a whole repertoire of sweets around it, served in teahouses alongside pingtan storytelling. Osmanthus sugar congee became the simplest and most beloved of these.",
+          "method": "1. Soak glutinous rice and red beans, then simmer gently until both are soft.<br>2. Stir constantly as the congee thickens into a silky, flowing texture.<br>3. Sweeten with sugar to taste.<br>4. Finish with a spoonful of osmanthus flower syrup.<br>5. Serve warm, the osmanthus fragrance rising from the bowl.",
+          "eatingGuide": "<b>Eat it warm, and slowly.</b> The fragrance is part of the experience — pause to let the osmanthus rise as you exhale. It is traditionally an afternoon treat in a teahouse, ideally with pingtan storytelling in the background, not a rushed takeaway. In autumn the fresh flowers make it noticeably more aromatic.",
+          "culturalCode": "<b>Autumn distilled into a dessert.</b> Osmanthus represents nobility and the fleeting beauty of autumn in Chinese culture, and it is woven into Suzhou's identity as deeply as its gardens. A warm bowl of osmanthus congee is comfort and ceremony at once — the kind of sweet that feels like home.",
+          "honestTalk": "<b>The sweetness is gentle, not a sugar rush.</b> If you expect a punchy Western-style dessert, this will feel understated — its charm is the balance of silky rice, soft red beans and a floral finish. Best eaten fresh and warm; cold or reheated versions lose the fragrance. ¥10-30 a bowl at a teahouse or old sweet shop."
+        }
+      ]
+    }
+  ]
+}
