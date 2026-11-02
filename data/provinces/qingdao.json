@@ -1,0 +1,203 @@
+{
+  "id": "qingdao",
+  "name_en": "Shandong · Qingdao",
+  "name_zh": "山东·青岛",
+  "en": [
+    {
+      "id": "qingdao-001",
+      "date": "November 2, 2026",
+      "region": "Shandong · Qingdao",
+      "dishes": [
+        {
+          "name": "Spicy Stir-fried Clams（辣炒蛤蜊）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Seafood",
+            "Street Classic",
+            "Beer Companion"
+          ],
+          "description": "The undisputed king of Qingdao's seafood scene. Live clams from the Hongdao shallows are stir-fried at scorching heat with dried chilies, ginger, and scallions until every shell pops open, locking the briny-sweet meat inside a fiery, garlicky glaze. It is the dish that launched a thousand beer bottles.",
+          "history": "Qingdao locals have a saying '哈啤酒，吃蛤蜊' (drink beer, eat clams) that captures the city's soul. The Hongdao clams, prized for their plumpness and clean flavor, have been the city's everyday luxury for generations, turning a humble shellfish into a cultural emblem.",
+          "method": "1. Soak live clams in salted water to purge all sand.<br>2. Heat a wok until smoking, add oil, ginger, and dried chilies.<br>3. Add clams and stir-fry at maximum heat.<br>4. Splash in cooking wine and a touch of water, cover briefly.<br>5. Once shells open, toss with scallions and serve immediately.",
+          "eatingGuide": "<b>The first bite goes with a cold Tsingtao beer.</b> Suck the meat and juice straight from the shell — that brine is pure ocean. Don't wait for it to cool; clams turn rubbery fast. Order it as the opener of any Qingdao meal, never as an afterthought.",
+          "culturalCode": "<b>'Beer and clams' is not a snack — it is Qingdao's identity.</b> On summer evenings the seaside food streets are packed with tables of red-shelled clams and frosty beer mugs. The dish is the city's way of saying: the sea is generous, and life should be enjoyed slowly.",
+          "honestTalk": "<b>Sand is the only real risk.</b> A good restaurant purges clams thoroughly, but a stray grain or two happens. Bite gently. Order from the busy seaside stalls — high turnover means fresher clams. Hongdao (红岛) clams are the premium label worth the small premium."
+        },
+        {
+          "name": "Seaweed Jelly（海菜凉粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cold Dish",
+            "Summer",
+            "Local Specialty"
+          ],
+          "description": "Qingdao's signature summer dish with a texture unlike any other. The agar-rich 'shicai' seaweed is simmered until its gelatine dissolves, then set into a jade-green jelly that is sliced and tossed with crushed garlic, aged vinegar, and a whisper of chili oil. Cool, bouncy, and impossibly refreshing.",
+          "history": "Made from the wild 'shicai' (Gelidium) seaweed gathered from the rocky shores of the Yellow Sea, this jelly has been a Qingdao staple for over a century. It was originally a fisherman's way to turn an abundant seaweed into a nourishing, cooling dish through the hot coastal summers.",
+          "method": "1. Rinse and soak dried shicai seaweed repeatedly to remove sand.<br>2. Simmer gently for hours until the gelatine fully dissolves.<br>3. Strain the liquid and let it cool and set into jelly.<br>4. Slice into translucent strips.<br>5. Toss with garlic, vinegar, and chili oil, serve chilled.",
+          "eatingGuide": "<b>Eat it cold, with plenty of garlic and vinegar.</b> The jelly itself is nearly flavorless — its magic is the texture and the dressing. It is the palate-cleanser and heat-beater of the table. Order it alongside grilled seafood to cut through the richness.",
+          "culturalCode": "<b>Qingdao's answer to the summer heat.</b> Every family has its own garlic-vinegar ratio, but all agree on one thing: no summer table is complete without it. It represents the frugal wisdom of the coast — nothing from the sea goes to waste.",
+          "honestTalk": "<b>If it is hard or chewy, the shop used agar powder instead of real seaweed.</b> Real shicai jelly has a soft 'give' and a subtle marine note. The powdered version is firmer and blander. Ask locals to point you to a stall that boils real seaweed."
+        },
+        {
+          "name": "Spanish Mackerel Dumplings（鲅鱼水饺）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Dumplings",
+            "Handmade",
+            "Coastal Classic"
+          ],
+          "description": "The pride of Jiaodong coastal cooking. Fresh Spanish mackerel is deboned and scraped into a snowy paste, whipped with pork fat and chives until springy, then wrapped in hand-rolled dough and boiled. Each dumpling bursts with clean, sweet ocean flavor and a silky, juicy filling.",
+          "history": "The tradition runs deep in the fishing towns of the Jiaodong Peninsula, where mackerel was the most abundant catch. Legend says a bride was judged by how finely she could debone the fish and how springy she could whip the filling — the dumpling became a test of a coastal household's skill.",
+          "method": "1. Fillet fresh Spanish mackerel, scrape the flesh from the skin.<br>2. Mince fish with pork fat, add chives and seasonings.<br>3. Whip the filling in one direction until sticky and springy.<br>4. Wrap in hand-rolled dough into plump dumplings.<br>5. Boil in rolling water until they float, then cook one extra minute.",
+          "eatingGuide": "<b>Dip lightly — the fish flavor needs to breathe.</b> A simple dip of vinegar and a drop of soy sauce is enough; never drown it in chili oil. Bite the corner first to let the hot juice cool, then eat the whole thing. The broth trapped inside is the reward.",
+          "culturalCode": "<b>The taste of the Jiaodong fishing villages.</b> Mackerel dumplings mark festivals and family reunions along the coast. To make them from scratch for a guest is a gesture of genuine welcome — it says the sea's best is on the table for you.",
+          "honestTalk": "<b>Real mackerel dumplings are never fishy.</b> If they smell strongly of fish, the mackerel was not fresh or was mixed with cheap filler. The filling should taste clean and slightly sweet. Order them at a shop that proudly says '手包' (hand-wrapped)."
+        },
+        {
+          "name": "Qingdao Potstickers（青岛锅贴）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Pan-fried",
+            "Snack"
+          ],
+          "description": "A century-old Qingdao street snack centered on Pichai Yuan, the city's historic food alley. Plump dumplings filled with three-freshness stuffing — pork, shrimp, and chives — are pan-fried in a shallow pool of oil until the bottoms turn into a lacy golden crust, crisp on the base and juicy within.",
+          "history": "Pichai Yuan (劈柴院) was once a firewood market that evolved into Qingdao's most famous food street in the early 1900s. The potsticker stalls there perfected the 'open-ended' guotie shape that lets steam escape and lets the filling stay moist while the base crisps.",
+          "method": "1. Prepare a filling of minced pork, shrimp, and chives.<br>2. Wrap into long, open-ended dumplings.<br>3. Arrange in a hot, oiled pan in tight rows.<br>4. Fry until the bases turn golden, then add flour-water.<br>5. Cover to steam, then uncover to crisp the bottom fully.",
+          "eatingGuide": "<b>Eat the crunchy base first.</b> The golden lattice on the bottom is the prize — it should shatter, not bend. Dip in vinegar with a sliver of garlic. Order them fresh off the pan; a reheated potsticker loses its crisp.",
+          "culturalCode": "<b>A stroll through Pichai Yuan is a walk through Qingdao's memory.</b> The narrow alley with its sizzling pans and vinegar-scented air is where old Qingdao still lives. Potstickers here are less a meal than a ritual of slowing down.",
+          "honestTalk": "<b>Watch for the oil.</b> The classic style is unapologetically oily — that is what makes the crust. If you want them lighter, ask for 'less oil' (少油). The shrimp-pork-chive filling is the classic; skip novelty fillings at tourist traps."
+        },
+        {
+          "name": "Laoshan Mushroom Chicken Stew（崂山菇炖鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Stew",
+            "Mountain Flavor",
+            "Comfort Food"
+          ],
+          "description": "The dish that pairs Qingdao's mountain with its sea. Free-range chicken from the Laoshan foothills is slow-braised with wild mushrooms gathered from the mountain — pine mushrooms, hazel boletes, and golden mushrooms — until the broth turns deep amber and earthy, the meat falling from the bone.",
+          "history": "Laoshan Mountain, rising beside the sea, has fed the locals with wild mushrooms for centuries. Farmers combined these forest treasures with their free-range chickens into a rustic stew that became the signature of the mountain villages and, later, the city's most comforting cold-weather dish.",
+          "method": "1. Cut free-range chicken into pieces, blanch to clean.<br>2. Soak and clean a medley of wild Laoshan mushrooms.<br>3. Sauté ginger and scallion, then brown the chicken.<br>4. Add mushrooms and water, simmer on low heat for 1-2 hours.<br>5. Season simply with salt and a few goji berries.",
+          "eatingGuide": "<b>Drink the broth first.</b> The essence of the dish is in the amber liquid — earthy, sweet, and deeply savory. Then eat the mushrooms, which have absorbed the chicken's richness, and finally the tender meat. It is best shared family-style with a bowl of rice.",
+          "culturalCode": "<b>A mountain's generosity on the table.</b> Laoshan mushrooms are a seasonal gift that locals treat with reverence. The stew embodies the balance Qingdao lives by — mountain and sea, wild and domestic, frugal and abundant.",
+          "honestTalk": "<b>Wild-mushroom season matters.</b> The best versions come in autumn after the rains, when the mushrooms are freshly picked. Many restaurants use cultivated mushrooms year-round — still good, but less fragrant. Ask if the mushrooms are '崂山野蘑菇' (wild Laoshan mushrooms) before ordering."
+        },
+        {
+          "name": "Steamed Red Sea Bream（清蒸加吉鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Steamed",
+            "Banquet Dish",
+            "Fresh Seafood"
+          ],
+          "description": "The centerpiece of a Qingdao seafood banquet. A whole red sea bream — 'jiaji fish' — prized for its firm, sweet, delicately layered flesh, is steamed to the exact moment of flake, then finished with a pour of smoking oil over fresh scallions, ginger, and a clear soy-based sauce that respects the fish rather than masking it.",
+          "history": "The red sea bream, called '加吉鱼' locally, has long been considered the most auspicious fish of the Yellow Sea, its name sounding like 'add fortune'. In old Qingdao it graced only the most important tables — weddings, New Year, and honored guests — a symbol of abundance and good wishes.",
+          "method": "1. Select a fresh whole red sea bream, scale and clean.<br>2. Score the thick sides and stuff with ginger and scallion.<br>3. Steam over high heat for exactly 8-10 minutes.<br>4. Discard the steamed aromatics and fish water.<br>5. Top with fresh scallions and ginger, pour smoking oil over, drizzle with seasoned soy sauce.",
+          "eatingGuide": "<b>The cheek is the hidden treasure.</b> After the flaky side fillets, seek out the small, silky cheek meat — locals fight over it. Use chopsticks to lift the flesh gently; the fish should flake, never crumble. Serve with plain rice to catch the sauce.",
+          "culturalCode": "<b>A fish that means good fortune.</b> Presenting a whole steamed bream, head and tail intact, signals wholeness and prosperity. It is the dish that turns an ordinary meal into an occasion, and no Qingdao wedding banquet is considered complete without it.",
+          "honestTalk": "<b>Freshness is everything — and it costs.</b> A truly fresh bream is steamed, never fried or sauced heavily. If the eyes are cloudy or the flesh sticks to the bone, it is not fresh. Expect a premium for a live one from the tank; it is the one seafood worth the splurge."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "qingdao-001",
+      "date": "November 2, 2026",
+      "region": "Shandong · Qingdao",
+      "dishes": [
+        {
+          "name": "Spicy Stir-fried Clams（辣炒蛤蜊）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Seafood",
+            "Street Classic",
+            "Beer Companion"
+          ],
+          "description": "The undisputed king of Qingdao's seafood scene. Live clams from the Hongdao shallows are stir-fried at scorching heat with dried chilies, ginger, and scallions until every shell pops open, locking the briny-sweet meat inside a fiery, garlicky glaze. It is the dish that launched a thousand beer bottles.",
+          "history": "Qingdao locals have a saying '哈啤酒，吃蛤蜊' (drink beer, eat clams) that captures the city's soul. The Hongdao clams, prized for their plumpness and clean flavor, have been the city's everyday luxury for generations, turning a humble shellfish into a cultural emblem.",
+          "method": "1. Soak live clams in salted water to purge all sand.<br>2. Heat a wok until smoking, add oil, ginger, and dried chilies.<br>3. Add clams and stir-fry at maximum heat.<br>4. Splash in cooking wine and a touch of water, cover briefly.<br>5. Once shells open, toss with scallions and serve immediately.",
+          "eatingGuide": "<b>The first bite goes with a cold Tsingtao beer.</b> Suck the meat and juice straight from the shell — that brine is pure ocean. Don't wait for it to cool; clams turn rubbery fast. Order it as the opener of any Qingdao meal, never as an afterthought.",
+          "culturalCode": "<b>'Beer and clams' is not a snack — it is Qingdao's identity.</b> On summer evenings the seaside food streets are packed with tables of red-shelled clams and frosty beer mugs. The dish is the city's way of saying: the sea is generous, and life should be enjoyed slowly.",
+          "honestTalk": "<b>Sand is the only real risk.</b> A good restaurant purges clams thoroughly, but a stray grain or two happens. Bite gently. Order from the busy seaside stalls — high turnover means fresher clams. Hongdao (红岛) clams are the premium label worth the small premium."
+        },
+        {
+          "name": "Seaweed Jelly（海菜凉粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cold Dish",
+            "Summer",
+            "Local Specialty"
+          ],
+          "description": "Qingdao's signature summer dish with a texture unlike any other. The agar-rich 'shicai' seaweed is simmered until its gelatine dissolves, then set into a jade-green jelly that is sliced and tossed with crushed garlic, aged vinegar, and a whisper of chili oil. Cool, bouncy, and impossibly refreshing.",
+          "history": "Made from the wild 'shicai' (Gelidium) seaweed gathered from the rocky shores of the Yellow Sea, this jelly has been a Qingdao staple for over a century. It was originally a fisherman's way to turn an abundant seaweed into a nourishing, cooling dish through the hot coastal summers.",
+          "method": "1. Rinse and soak dried shicai seaweed repeatedly to remove sand.<br>2. Simmer gently for hours until the gelatine fully dissolves.<br>3. Strain the liquid and let it cool and set into jelly.<br>4. Slice into translucent strips.<br>5. Toss with garlic, vinegar, and chili oil, serve chilled.",
+          "eatingGuide": "<b>Eat it cold, with plenty of garlic and vinegar.</b> The jelly itself is nearly flavorless — its magic is the texture and the dressing. It is the palate-cleanser and heat-beater of the table. Order it alongside grilled seafood to cut through the richness.",
+          "culturalCode": "<b>Qingdao's answer to the summer heat.</b> Every family has its own garlic-vinegar ratio, but all agree on one thing: no summer table is complete without it. It represents the frugal wisdom of the coast — nothing from the sea goes to waste.",
+          "honestTalk": "<b>If it is hard or chewy, the shop used agar powder instead of real seaweed.</b> Real shicai jelly has a soft 'give' and a subtle marine note. The powdered version is firmer and blander. Ask locals to point you to a stall that boils real seaweed."
+        },
+        {
+          "name": "Spanish Mackerel Dumplings（鲅鱼水饺）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Dumplings",
+            "Handmade",
+            "Coastal Classic"
+          ],
+          "description": "The pride of Jiaodong coastal cooking. Fresh Spanish mackerel is deboned and scraped into a snowy paste, whipped with pork fat and chives until springy, then wrapped in hand-rolled dough and boiled. Each dumpling bursts with clean, sweet ocean flavor and a silky, juicy filling.",
+          "history": "The tradition runs deep in the fishing towns of the Jiaodong Peninsula, where mackerel was the most abundant catch. Legend says a bride was judged by how finely she could debone the fish and how springy she could whip the filling — the dumpling became a test of a coastal household's skill.",
+          "method": "1. Fillet fresh Spanish mackerel, scrape the flesh from the skin.<br>2. Mince fish with pork fat, add chives and seasonings.<br>3. Whip the filling in one direction until sticky and springy.<br>4. Wrap in hand-rolled dough into plump dumplings.<br>5. Boil in rolling water until they float, then cook one extra minute.",
+          "eatingGuide": "<b>Dip lightly — the fish flavor needs to breathe.</b> A simple dip of vinegar and a drop of soy sauce is enough; never drown it in chili oil. Bite the corner first to let the hot juice cool, then eat the whole thing. The broth trapped inside is the reward.",
+          "culturalCode": "<b>The taste of the Jiaodong fishing villages.</b> Mackerel dumplings mark festivals and family reunions along the coast. To make them from scratch for a guest is a gesture of genuine welcome — it says the sea's best is on the table for you.",
+          "honestTalk": "<b>Real mackerel dumplings are never fishy.</b> If they smell strongly of fish, the mackerel was not fresh or was mixed with cheap filler. The filling should taste clean and slightly sweet. Order them at a shop that proudly says '手包' (hand-wrapped)."
+        },
+        {
+          "name": "Qingdao Potstickers（青岛锅贴）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Pan-fried",
+            "Snack"
+          ],
+          "description": "A century-old Qingdao street snack centered on Pichai Yuan, the city's historic food alley. Plump dumplings filled with three-freshness stuffing — pork, shrimp, and chives — are pan-fried in a shallow pool of oil until the bottoms turn into a lacy golden crust, crisp on the base and juicy within.",
+          "history": "Pichai Yuan (劈柴院) was once a firewood market that evolved into Qingdao's most famous food street in the early 1900s. The potsticker stalls there perfected the 'open-ended' guotie shape that lets steam escape and lets the filling stay moist while the base crisps.",
+          "method": "1. Prepare a filling of minced pork, shrimp, and chives.<br>2. Wrap into long, open-ended dumplings.<br>3. Arrange in a hot, oiled pan in tight rows.<br>4. Fry until the bases turn golden, then add flour-water.<br>5. Cover to steam, then uncover to crisp the bottom fully.",
+          "eatingGuide": "<b>Eat the crunchy base first.</b> The golden lattice on the bottom is the prize — it should shatter, not bend. Dip in vinegar with a sliver of garlic. Order them fresh off the pan; a reheated potsticker loses its crisp.",
+          "culturalCode": "<b>A stroll through Pichai Yuan is a walk through Qingdao's memory.</b> The narrow alley with its sizzling pans and vinegar-scented air is where old Qingdao still lives. Potstickers here are less a meal than a ritual of slowing down.",
+          "honestTalk": "<b>Watch for the oil.</b> The classic style is unapologetically oily — that is what makes the crust. If you want them lighter, ask for 'less oil' (少油). The shrimp-pork-chive filling is the classic; skip novelty fillings at tourist traps."
+        },
+        {
+          "name": "Laoshan Mushroom Chicken Stew（崂山菇炖鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Stew",
+            "Mountain Flavor",
+            "Comfort Food"
+          ],
+          "description": "The dish that pairs Qingdao's mountain with its sea. Free-range chicken from the Laoshan foothills is slow-braised with wild mushrooms gathered from the mountain — pine mushrooms, hazel boletes, and golden mushrooms — until the broth turns deep amber and earthy, the meat falling from the bone.",
+          "history": "Laoshan Mountain, rising beside the sea, has fed the locals with wild mushrooms for centuries. Farmers combined these forest treasures with their free-range chickens into a rustic stew that became the signature of the mountain villages and, later, the city's most comforting cold-weather dish.",
+          "method": "1. Cut free-range chicken into pieces, blanch to clean.<br>2. Soak and clean a medley of wild Laoshan mushrooms.<br>3. Sauté ginger and scallion, then brown the chicken.<br>4. Add mushrooms and water, simmer on low heat for 1-2 hours.<br>5. Season simply with salt and a few goji berries.",
+          "eatingGuide": "<b>Drink the broth first.</b> The essence of the dish is in the amber liquid — earthy, sweet, and deeply savory. Then eat the mushrooms, which have absorbed the chicken's richness, and finally the tender meat. It is best shared family-style with a bowl of rice.",
+          "culturalCode": "<b>A mountain's generosity on the table.</b> Laoshan mushrooms are a seasonal gift that locals treat with reverence. The stew embodies the balance Qingdao lives by — mountain and sea, wild and domestic, frugal and abundant.",
+          "honestTalk": "<b>Wild-mushroom season matters.</b> The best versions come in autumn after the rains, when the mushrooms are freshly picked. Many restaurants use cultivated mushrooms year-round — still good, but less fragrant. Ask if the mushrooms are '崂山野蘑菇' (wild Laoshan mushrooms) before ordering."
+        },
+        {
+          "name": "Steamed Red Sea Bream（清蒸加吉鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Steamed",
+            "Banquet Dish",
+            "Fresh Seafood"
+          ],
+          "description": "The centerpiece of a Qingdao seafood banquet. A whole red sea bream — 'jiaji fish' — prized for its firm, sweet, delicately layered flesh, is steamed to the exact moment of flake, then finished with a pour of smoking oil over fresh scallions, ginger, and a clear soy-based sauce that respects the fish rather than masking it.",
+          "history": "The red sea bream, called '加吉鱼' locally, has long been considered the most auspicious fish of the Yellow Sea, its name sounding like 'add fortune'. In old Qingdao it graced only the most important tables — weddings, New Year, and honored guests — a symbol of abundance and good wishes.",
+          "method": "1. Select a fresh whole red sea bream, scale and clean.<br>2. Score the thick sides and stuff with ginger and scallion.<br>3. Steam over high heat for exactly 8-10 minutes.<br>4. Discard the steamed aromatics and fish water.<br>5. Top with fresh scallions and ginger, pour smoking oil over, drizzle with seasoned soy sauce.",
+          "eatingGuide": "<b>The cheek is the hidden treasure.</b> After the flaky side fillets, seek out the small, silky cheek meat — locals fight over it. Use chopsticks to lift the flesh gently; the fish should flake, never crumble. Serve with plain rice to catch the sauce.",
+          "culturalCode": "<b>A fish that means good fortune.</b> Presenting a whole steamed bream, head and tail intact, signals wholeness and prosperity. It is the dish that turns an ordinary meal into an occasion, and no Qingdao wedding banquet is considered complete without it.",
+          "honestTalk": "<b>Freshness is everything — and it costs.</b> A truly fresh bream is steamed, never fried or sauced heavily. If the eyes are cloudy or the flesh sticks to the bone, it is not fresh. Expect a premium for a live one from the tank; it is the one seafood worth the splurge."
+        }
+      ]
+    }
+  ]
+}
