@@ -104,6 +104,13 @@
    "name_zh": "山东·青岛",
    "dish_count": 6,
    "status": "live"
+  },
+  {
+   "id": "wuhan",
+   "name_en": "Hubei · Wuhan",
+   "name_zh": "湖北·武汉",
+   "dish_count": 6,
+   "status": "live"
   }
  ]
 }

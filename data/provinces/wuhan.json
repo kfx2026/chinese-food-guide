@@ -1,0 +1,203 @@
+{
+  "id": "wuhan",
+  "name_en": "Hubei · Wuhan",
+  "name_zh": "湖北·武汉",
+  "en": [
+    {
+      "id": "wuhan-001",
+      "date": "November 9, 2026",
+      "region": "Hubei · Wuhan",
+      "dishes": [
+        {
+          "name": "Hot Dry Noodles（热干面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Street Food",
+            "City Icon"
+          ],
+          "description": "The undisputed king of Wuhan's breakfast table and China's most famous noodle breakfast. Fresh alkaline noodles are pre-boiled, shaken with sesame oil, and left to cool overnight; at dawn they are re-scalded for a few seconds, then tossed with sesame paste, soy sauce, chopped scallion, pickled radish, and a splash of chili oil. The result is chewy, nutty, and boldly savory.",
+          "history": "Born in the 1930s along the docks of Hankou, hot dry noodles grew from a street vendor's experiment in keeping noodles fresh in the hot, humid Yangtze climate. It soon became the ritual breakfast of a working river city, and today 'guò zǎo' (过 早, eating breakfast) in Wuhan without a bowl of hot dry noodles is unthinkable.",
+          "method": "1. Boil alkaline noodles until just done, drain and toss with sesame oil.<br>2. Spread to cool and firm overnight.<br>3. Re-scald in boiling water for 10 seconds before serving.<br>4. Toss with thinned sesame paste, soy sauce, and a touch of vinegar.<br>5. Finish with chopped scallion, pickled radish, and optional chili oil.",
+          "eatingGuide": "<b>Eat it fast and eat it standing up.</b> The noodles must be scalded and tossed right before serving — once the sesame paste sets, the magic is gone. Local rule: mix thoroughly the moment it arrives, slurp within minutes. Pair it with a bowl of sweet fermented rice wine (蛋酒) or a fried dough stick.",
+          "culturalCode": "<b>Wuhan people don't sit down for breakfast — they eat it on the move.</b> Hot dry noodles are the taste of the city's docks, its early risers, and its unapologetic pace. Every neighborhood argues over which stall does it best, and every local can taste the difference in the sesame paste.",
+          "honestTalk": "<b>It's dry, sticky, and intense — that's the point.</b> First-timers often find it too heavy. Order a 'small bowl' (小份), ask for less sesame paste if you prefer it lighter, and always get a drink on the side. The best versions come from small morning stalls, not hotel buffets."
+        },
+        {
+          "name": "Three Delicacies Bean Skin（三鲜豆皮）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Pan-fried",
+            "Local Classic"
+          ],
+          "description": "Wuhan's other breakfast icon — a savory 'sandwich' built in a giant wok. A thin crepe of mung-bean and rice batter is laid over a bed of seasoned glutinous rice, stuffed with diced pork, bamboo shoots, mushrooms and dried tofu, then pan-fried until the outer skin turns golden and crisp while the rice inside stays soft and glossy.",
+          "history": "Developed in the early 20th century, bean skin is said to have been refined by a Hankou snack master who wanted a filling breakfast that could be cooked fast in bulk. It became the go-to breakfast of laborers and, later, a beloved symbol of old Hankou.",
+          "method": "1. Whisk mung-bean and rice flour into a thin batter.<br>2. Pour into a hot wok to form a thin skin.<br>3. Layer seasoned glutinous rice and the three-delicacy filling on top.<br>4. Fold the skin over and pan-fry with oil until golden.<br>5. Cut into squares and serve hot with a light soy dip.",
+          "eatingGuide": "<b>The crispy outer skin and the soft rice inside are eaten together.</b> Pick a piece with plenty of filling and a browned edge. It's rich, so two or three squares make a full breakfast. Best eaten fresh off the wok at a specialty shop like 'Lao Tong Cheng' (老通城).",
+          "culturalCode": "<b>A breakfast built for a city of workers.</b> Bean skin packs rice, protein, and vegetables into one portable, filling square. It reflects Wuhan's practicality — nothing wasted, everything hearty — and remains a point of hometown pride for old Hankou families.",
+          "honestTalk": "<b>It's a heavy, greasy breakfast.</b> If you prefer light mornings, share one portion between two people. Ask for it 'extra crispy skin' (皮要脆) if you like texture. The filling can contain pork, so vegetarians should confirm the ingredients first."
+        },
+        {
+          "name": "Mianwo（面窝）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Street Food",
+            "Crispy"
+          ],
+          "description": "A ring-shaped fried snack with a thick, soft center and a crispy outer rim — Wuhan's answer to the doughnut. A batter of rice and soybean flour with chopped ginger and scallion is ladled into a special mold and deep-fried until the center is tender-chewy and the rim shatters with a satisfying crunch.",
+          "history": "Named for its doughnut-like 'nest' (窝) shape, mianwo emerged in the early 20th century and quickly joined the city's breakfast trinity alongside hot dry noodles and bean skin. Its distinct texture — crispy outside, soft inside — made it an instant dockside favorite.",
+          "method": "1. Soak rice and soybeans, grind into a thick batter.<br>2. Season with chopped ginger and scallion.<br>3. Ladle batter into a ring-shaped mold.<br>4. Deep-fry in hot oil until golden and crisp.<br>5. Drain and serve immediately, ideally still hot.",
+          "eatingGuide": "<b>Eat it while it's still crackling hot.</b> Bite the crispy rim first, then the soft, savory center. It's the perfect sidekick to hot dry noodles or a bowl of sweet rice wine. Freshly fried is non-negotiable — a cold mianwo is a sad mianwo.",
+          "culturalCode": "<b>The golden ring of a Wuhan morning.</b> You'll see mianwo piled high at every breakfast stall, a warm, greasy halo at the heart of the city's morning rush. It's humble street food, but locals will tell you no proper breakfast is complete without one.",
+          "honestTalk": "<b>It's fried — enjoy it as a treat, not a health food.</b> One is usually enough; they're more filling than they look. Order one fresh from a busy stall where the oil is clean and the turnover is fast."
+        },
+        {
+          "name": "Steamed Wuchang Fish（清蒸武昌鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Steamed",
+            "Hubei Classic"
+          ],
+          "description": "The most famous dish of Hubei cuisine, named after the bream that swims in the waters around Wuchang. The whole fish is steamed with ginger, scallion, and shiitake, then finished with a pour of smoking-hot oil and a light soy glaze that lets the delicate, sweet flesh speak for itself.",
+          "history": "Immortalized by Mao Zedong's poem 'I have just drunk the water of Changsha, and eaten the fish of Wuchang,' this dish elevated a humble local fish into a symbol of the region. The bream's fine, tender meat has been prized in Hubei since the Three Kingdoms era.",
+          "method": "1. Select a fresh Wuchang bream, clean and score the skin.<br>2. Season with ginger, scallion, and thin shiitake slices.<br>3. Steam over high heat until the flesh is just opaque.<br>4. Remove excess liquid, scatter fresh scallion on top.<br>5. Pour smoking-hot oil over, then drizzle with light soy sauce.",
+          "eatingGuide": "<b>The cheek meat is the prize, and the sauce-soaked belly is next.</b> The flesh is so tender it should flake at the touch of chopsticks. Savor the natural sweetness first, then drag each piece through the soy-and-oil glaze at the bottom of the plate.",
+          "culturalCode": "<b>A fish that carries a poem.</b> To eat Wuchang fish is to taste the waters of the Yangtze and the literary memory of the region. It is the centerpiece of Hubei banquets — delicate, elegant, and unmistakably of this place.",
+          "honestTalk": "<b>The fish is bony — eat slowly and carefully.</b> The flavor is subtle, so don't drown it in soy sauce. If you dislike picking bones, ask for the belly section or a fillet version. Freshness matters more than the sauce, so order it at a restaurant with live seafood."
+        },
+        {
+          "name": "Pork Rib and Lotus Root Soup（排骨藕汤）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Comfort Food",
+            "Soup",
+            "Home Cooking"
+          ],
+          "description": "The soul of Wuhan home cooking — a long-simmered soup of pork ribs and the region's famously starchy lotus root. Cooked slowly in a clay pot, the lotus root turns soft, pink, and slightly sweet, releasing a silky starch that thickens the broth into a deeply comforting, savory-sweet elixir.",
+          "history": "Hubei is the home of Chinese lotus root, and this soup has simmered in Wuhan kitchens for generations. It is the dish every returning local craves — the taste of grandmother's pot, of winter nights, and of the family table.",
+          "method": "1. Blanch pork ribs to remove impurities.<br>2. Peel and cut lotus root into thick chunks.<br>3. Add ribs, lotus root, ginger, and water to a clay pot.<br>4. Bring to a boil, then simmer on low for 2-3 hours.<br>5. Season lightly with salt, garnish with scallion.",
+          "eatingGuide": "<b>The broth is the point — sip it first, then eat the lotus root.</b> The lotus root should be soft enough to nearly pull apart into threads. Dip the ribs in a little soy and chili on the side. This soup is best in autumn and winter, when the lotus root is at its starchiest.",
+          "culturalCode": "<b>The taste of coming home.</b> Every Wuhan family has its own version, and every version is defended fiercely. The soft, stringy lotus root and the clear, sweet broth together are what 'home cooking' means in this city.",
+          "honestTalk": "<b>The lotus root, not the ribs, is the real star.</b> Ask for extra lotus root if you love it — the starchy variety (粉藕) is prized over the crisp kind. Don't expect a spicy or bold flavor; this soup is all about quiet, patient depth."
+        },
+        {
+          "name": "Hutangfen（糊汤粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Soup",
+            "Street Food"
+          ],
+          "description": "A lesser-known Wuhan morning treasure: delicate rice vermicelli bathed in a thick, peppery fish soup, topped with a sprinkle of dried shrimp skin and chopped scallion, and traditionally paired with a fried dough stick (油条) for dunking. It is Wuhan's most underrated breakfast — warm, peppery, and deeply savory.",
+          "history": "Born in the fishing settlements along the Han River, hutangfen turned the day's small fish into a rich, thickened broth, stretching the catch into a breakfast for whole families. It remains a favorite among locals who know where to find the old stalls.",
+          "method": "1. Simmer small river fish with ginger until the broth turns milky.<br>2. Strain and thicken the broth slightly.<br>3. Cook fine rice vermicelli in boiling water.<br>4. Ladle the peppery fish broth over the noodles.<br>5. Top with dried shrimp skin and scallion, serve with a fried dough stick.",
+          "eatingGuide": "<b>Dip the fried dough stick into the broth — that's the ritual.</b> The crisp, oily dough soaks up the peppery fish soup and becomes the best bite of the morning. Slurp the noodles while the broth is piping hot, and add a dash of vinegar if you like it tangier.",
+          "culturalCode": "<b>The breakfast of the river people.</b> Hutangfen carries the memory of Wuhan's fishing past — humble fish, patiently thickened, stretched to feed a family. It is the quiet sibling to hot dry noodles, loved by those who know the city's old streets.",
+          "honestTalk": "<b>It has a strong fishy, peppery flavor — not for everyone.</b> If you're sensitive to fishiness, ask for extra pepper and a little vinegar to balance it. The best bowls come from tiny morning stalls that sell out by 9 AM, so go early."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "wuhan-001",
+      "date": "November 9, 2026",
+      "region": "Hubei · Wuhan",
+      "dishes": [
+        {
+          "name": "Hot Dry Noodles（热干面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Street Food",
+            "City Icon"
+          ],
+          "description": "The undisputed king of Wuhan's breakfast table and China's most famous noodle breakfast. Fresh alkaline noodles are pre-boiled, shaken with sesame oil, and left to cool overnight; at dawn they are re-scalded for a few seconds, then tossed with sesame paste, soy sauce, chopped scallion, pickled radish, and a splash of chili oil. The result is chewy, nutty, and boldly savory.",
+          "history": "Born in the 1930s along the docks of Hankou, hot dry noodles grew from a street vendor's experiment in keeping noodles fresh in the hot, humid Yangtze climate. It soon became the ritual breakfast of a working river city, and today 'guò zǎo' (过 早, eating breakfast) in Wuhan without a bowl of hot dry noodles is unthinkable.",
+          "method": "1. Boil alkaline noodles until just done, drain and toss with sesame oil.<br>2. Spread to cool and firm overnight.<br>3. Re-scald in boiling water for 10 seconds before serving.<br>4. Toss with thinned sesame paste, soy sauce, and a touch of vinegar.<br>5. Finish with chopped scallion, pickled radish, and optional chili oil.",
+          "eatingGuide": "<b>Eat it fast and eat it standing up.</b> The noodles must be scalded and tossed right before serving — once the sesame paste sets, the magic is gone. Local rule: mix thoroughly the moment it arrives, slurp within minutes. Pair it with a bowl of sweet fermented rice wine (蛋酒) or a fried dough stick.",
+          "culturalCode": "<b>Wuhan people don't sit down for breakfast — they eat it on the move.</b> Hot dry noodles are the taste of the city's docks, its early risers, and its unapologetic pace. Every neighborhood argues over which stall does it best, and every local can taste the difference in the sesame paste.",
+          "honestTalk": "<b>It's dry, sticky, and intense — that's the point.</b> First-timers often find it too heavy. Order a 'small bowl' (小份), ask for less sesame paste if you prefer it lighter, and always get a drink on the side. The best versions come from small morning stalls, not hotel buffets."
+        },
+        {
+          "name": "Three Delicacies Bean Skin（三鲜豆皮）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Pan-fried",
+            "Local Classic"
+          ],
+          "description": "Wuhan's other breakfast icon — a savory 'sandwich' built in a giant wok. A thin crepe of mung-bean and rice batter is laid over a bed of seasoned glutinous rice, stuffed with diced pork, bamboo shoots, mushrooms and dried tofu, then pan-fried until the outer skin turns golden and crisp while the rice inside stays soft and glossy.",
+          "history": "Developed in the early 20th century, bean skin is said to have been refined by a Hankou snack master who wanted a filling breakfast that could be cooked fast in bulk. It became the go-to breakfast of laborers and, later, a beloved symbol of old Hankou.",
+          "method": "1. Whisk mung-bean and rice flour into a thin batter.<br>2. Pour into a hot wok to form a thin skin.<br>3. Layer seasoned glutinous rice and the three-delicacy filling on top.<br>4. Fold the skin over and pan-fry with oil until golden.<br>5. Cut into squares and serve hot with a light soy dip.",
+          "eatingGuide": "<b>The crispy outer skin and the soft rice inside are eaten together.</b> Pick a piece with plenty of filling and a browned edge. It's rich, so two or three squares make a full breakfast. Best eaten fresh off the wok at a specialty shop like 'Lao Tong Cheng' (老通城).",
+          "culturalCode": "<b>A breakfast built for a city of workers.</b> Bean skin packs rice, protein, and vegetables into one portable, filling square. It reflects Wuhan's practicality — nothing wasted, everything hearty — and remains a point of hometown pride for old Hankou families.",
+          "honestTalk": "<b>It's a heavy, greasy breakfast.</b> If you prefer light mornings, share one portion between two people. Ask for it 'extra crispy skin' (皮要脆) if you like texture. The filling can contain pork, so vegetarians should confirm the ingredients first."
+        },
+        {
+          "name": "Mianwo（面窝）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Street Food",
+            "Crispy"
+          ],
+          "description": "A ring-shaped fried snack with a thick, soft center and a crispy outer rim — Wuhan's answer to the doughnut. A batter of rice and soybean flour with chopped ginger and scallion is ladled into a special mold and deep-fried until the center is tender-chewy and the rim shatters with a satisfying crunch.",
+          "history": "Named for its doughnut-like 'nest' (窝) shape, mianwo emerged in the early 20th century and quickly joined the city's breakfast trinity alongside hot dry noodles and bean skin. Its distinct texture — crispy outside, soft inside — made it an instant dockside favorite.",
+          "method": "1. Soak rice and soybeans, grind into a thick batter.<br>2. Season with chopped ginger and scallion.<br>3. Ladle batter into a ring-shaped mold.<br>4. Deep-fry in hot oil until golden and crisp.<br>5. Drain and serve immediately, ideally still hot.",
+          "eatingGuide": "<b>Eat it while it's still crackling hot.</b> Bite the crispy rim first, then the soft, savory center. It's the perfect sidekick to hot dry noodles or a bowl of sweet rice wine. Freshly fried is non-negotiable — a cold mianwo is a sad mianwo.",
+          "culturalCode": "<b>The golden ring of a Wuhan morning.</b> You'll see mianwo piled high at every breakfast stall, a warm, greasy halo at the heart of the city's morning rush. It's humble street food, but locals will tell you no proper breakfast is complete without one.",
+          "honestTalk": "<b>It's fried — enjoy it as a treat, not a health food.</b> One is usually enough; they're more filling than they look. Order one fresh from a busy stall where the oil is clean and the turnover is fast."
+        },
+        {
+          "name": "Steamed Wuchang Fish（清蒸武昌鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Banquet Dish",
+            "Steamed",
+            "Hubei Classic"
+          ],
+          "description": "The most famous dish of Hubei cuisine, named after the bream that swims in the waters around Wuchang. The whole fish is steamed with ginger, scallion, and shiitake, then finished with a pour of smoking-hot oil and a light soy glaze that lets the delicate, sweet flesh speak for itself.",
+          "history": "Immortalized by Mao Zedong's poem 'I have just drunk the water of Changsha, and eaten the fish of Wuchang,' this dish elevated a humble local fish into a symbol of the region. The bream's fine, tender meat has been prized in Hubei since the Three Kingdoms era.",
+          "method": "1. Select a fresh Wuchang bream, clean and score the skin.<br>2. Season with ginger, scallion, and thin shiitake slices.<br>3. Steam over high heat until the flesh is just opaque.<br>4. Remove excess liquid, scatter fresh scallion on top.<br>5. Pour smoking-hot oil over, then drizzle with light soy sauce.",
+          "eatingGuide": "<b>The cheek meat is the prize, and the sauce-soaked belly is next.</b> The flesh is so tender it should flake at the touch of chopsticks. Savor the natural sweetness first, then drag each piece through the soy-and-oil glaze at the bottom of the plate.",
+          "culturalCode": "<b>A fish that carries a poem.</b> To eat Wuchang fish is to taste the waters of the Yangtze and the literary memory of the region. It is the centerpiece of Hubei banquets — delicate, elegant, and unmistakably of this place.",
+          "honestTalk": "<b>The fish is bony — eat slowly and carefully.</b> The flavor is subtle, so don't drown it in soy sauce. If you dislike picking bones, ask for the belly section or a fillet version. Freshness matters more than the sauce, so order it at a restaurant with live seafood."
+        },
+        {
+          "name": "Pork Rib and Lotus Root Soup（排骨藕汤）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Comfort Food",
+            "Soup",
+            "Home Cooking"
+          ],
+          "description": "The soul of Wuhan home cooking — a long-simmered soup of pork ribs and the region's famously starchy lotus root. Cooked slowly in a clay pot, the lotus root turns soft, pink, and slightly sweet, releasing a silky starch that thickens the broth into a deeply comforting, savory-sweet elixir.",
+          "history": "Hubei is the home of Chinese lotus root, and this soup has simmered in Wuhan kitchens for generations. It is the dish every returning local craves — the taste of grandmother's pot, of winter nights, and of the family table.",
+          "method": "1. Blanch pork ribs to remove impurities.<br>2. Peel and cut lotus root into thick chunks.<br>3. Add ribs, lotus root, ginger, and water to a clay pot.<br>4. Bring to a boil, then simmer on low for 2-3 hours.<br>5. Season lightly with salt, garnish with scallion.",
+          "eatingGuide": "<b>The broth is the point — sip it first, then eat the lotus root.</b> The lotus root should be soft enough to nearly pull apart into threads. Dip the ribs in a little soy and chili on the side. This soup is best in autumn and winter, when the lotus root is at its starchiest.",
+          "culturalCode": "<b>The taste of coming home.</b> Every Wuhan family has its own version, and every version is defended fiercely. The soft, stringy lotus root and the clear, sweet broth together are what 'home cooking' means in this city.",
+          "honestTalk": "<b>The lotus root, not the ribs, is the real star.</b> Ask for extra lotus root if you love it — the starchy variety (粉藕) is prized over the crisp kind. Don't expect a spicy or bold flavor; this soup is all about quiet, patient depth."
+        },
+        {
+          "name": "Hutangfen（糊汤粉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Soup",
+            "Street Food"
+          ],
+          "description": "A lesser-known Wuhan morning treasure: delicate rice vermicelli bathed in a thick, peppery fish soup, topped with a sprinkle of dried shrimp skin and chopped scallion, and traditionally paired with a fried dough stick (油条) for dunking. It is Wuhan's most underrated breakfast — warm, peppery, and deeply savory.",
+          "history": "Born in the fishing settlements along the Han River, hutangfen turned the day's small fish into a rich, thickened broth, stretching the catch into a breakfast for whole families. It remains a favorite among locals who know where to find the old stalls.",
+          "method": "1. Simmer small river fish with ginger until the broth turns milky.<br>2. Strain and thicken the broth slightly.<br>3. Cook fine rice vermicelli in boiling water.<br>4. Ladle the peppery fish broth over the noodles.<br>5. Top with dried shrimp skin and scallion, serve with a fried dough stick.",
+          "eatingGuide": "<b>Dip the fried dough stick into the broth — that's the ritual.</b> The crisp, oily dough soaks up the peppery fish soup and becomes the best bite of the morning. Slurp the noodles while the broth is piping hot, and add a dash of vinegar if you like it tangier.",
+          "culturalCode": "<b>The breakfast of the river people.</b> Hutangfen carries the memory of Wuhan's fishing past — humble fish, patiently thickened, stretched to feed a family. It is the quiet sibling to hot dry noodles, loved by those who know the city's old streets.",
+          "honestTalk": "<b>It has a strong fishy, peppery flavor — not for everyone.</b> If you're sensitive to fishiness, ask for extra pepper and a little vinegar to balance it. The best bowls come from tiny morning stalls that sell out by 9 AM, so go early."
+        }
+      ]
+    }
+  ]
+}
