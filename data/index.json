@@ -111,6 +111,13 @@
    "name_zh": "湖北·武汉",
    "dish_count": 6,
    "status": "live"
+  },
+  {
+   "id": "leshan",
+   "name_en": "Sichuan · Leshan",
+   "name_zh": "四川·乐山",
+   "dish_count": 6,
+   "status": "live"
   }
  ]
 }

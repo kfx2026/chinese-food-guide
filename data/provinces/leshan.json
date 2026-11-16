@@ -1,0 +1,203 @@
+{
+  "id": "leshan",
+  "name_en": "Sichuan · Leshan",
+  "name_zh": "四川·乐山",
+  "en": [
+    {
+      "id": "leshan-001",
+      "date": "November 16, 2026",
+      "region": "Sichuan · Leshan",
+      "dishes": [
+        {
+          "name": "Leshan Sweet-Skin Duck（乐山甜皮鸭）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Sweet-Savory",
+            "Roasted"
+          ],
+          "description": "Leshan's defining dish and the taste the whole city is proudest of. A whole duck is braised in a spiced soy broth until tender, then brushed with a glossy coat of maltose syrup and roasted or fried until the skin turns translucent, amber, and candy-crisp. Beneath the sweet, crackling skin lies meat that stays savory and juicy — the perfect sweet-meets-savory contrast.",
+          "history": "Sweet-skin duck is specific to Leshan and has been made here for generations. The exact balance between the savory braise and the sweet glaze is the mark of a good shop, and locals insist no other city gets it right. It is the dish Leshan people carry to relatives when they visit, sold by weight from shops across town.",
+          "method": "1. Braise a whole duck in a spiced soy broth until tender.<br>2. Lift out and air-dry the skin.<br>3. Brush evenly with a melted maltose-and-sugar glaze.<br>4. Roast or deep-fry until the skin is amber and crisp.<br>5. Chop into pieces and serve, ideally the same day.",
+          "eatingGuide": "<b>Eat the skin first — that is the whole point.</b> The sweet, glassy skin is the prize; the savory meat underneath is the reward. Buy it chopped to eat on the spot, or a whole one vacuum-packed to take home. It is best within a day, so don't let it sit.",
+          "culturalCode": "<b>The dish every Leshan person brings home.</b> A queue outside a sweet-duck shop, with ducks piled glossy in the window, is as much a part of Leshan as the Giant Buddha. It is not the roast duck of Beijing or Guangdong — the braise and the glaze are both uniquely local.",
+          "honestTalk": "<b>It looks sweet but it is not a dessert.</b> The glaze is a thin, caramelized layer over deeply savory meat. Find a shop with a queue and a fresh pile of ducks; avoid pre-chopped packs that have been sitting under glass. Expect to pay ¥40–70 for a whole duck."
+        },
+        {
+          "name": "Qiaojiao Beef Soup（跷脚牛肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Soup",
+            "Herbal",
+            "Comfort Food"
+          ],
+          "description": "A Leshan specialty whose name means 'crossed-leg beef' — beef slices and offal cooked in a light, fragrant broth scented with Chinese herbs, served in a bowl with a small dish of dry chili powder on the side. The broth is clear, clean, and warming; the beef is tender; and the dish is not spicy unless you dip it in the chili yourself.",
+          "history": "The dish comes from the Leshan area, tied to the local cattle trade and the tradition of using every part of the animal. The name is said to come from early customers who ate standing up with one foot propped on a stool, because the shops were so crowded. The herbs in the broth are a traditional, restorative touch — a lighter, warmer alternative to hotpot.",
+          "method": "1. Simmer beef bones with Chinese herbs into a clear, aromatic broth.<br>2. Slice beef and offal thinly.<br>3. Swirl each slice briefly in the hot broth until just cooked.<br>4. Serve in a bowl with broth, herbs, and a dish of dry chili dip.<br>5. Mix the chili powder with a little broth before dipping.",
+          "eatingGuide": "<b>Dip, don't pour.</b> The standard way is to mix the dry chili powder with a spoonful of broth, then dip each piece of beef in it. Drink the broth — it is the best part, clean and gently herbal. Order a mix of beef slices and offal to try both textures.",
+          "culturalCode": "<b>The warming bowl of the cattle town.</b> Qiaojiao beef is Leshan's answer to hotpot: lighter, cleaner, and rooted in the region's cattle culture. It is eaten by workers, families, and anyone who wants something restorative rather than fiery. The nearby town of Suji claims to be its true home.",
+          "honestTalk": "<b>The broth is the star, not the chili.</b> If you only taste the dip, you miss the point — the clear, herbal broth is what makes it special. It is a light meal, so add rice or a plate of greens to make it a full lunch. Expect ¥30–60 per person."
+        },
+        {
+          "name": "Bobo Chicken（钵钵鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Cold",
+            "Spicy-Numbing"
+          ],
+          "description": "A Leshan street-food invention: skewers of cooked chicken, offal, vegetables, tofu, and seaweed, chilled and steeped in a pot of spiced chili oil — either the red chili-oil version or the sesame-and-peppercorn 'tengjiao' version. You pick the skewers you want, dip, and pay by the stick. Cold, numbing, fragrant, and dangerously moreish.",
+          "history": "Bobo chicken was invented in Leshan and spread across Sichuan; the name 'bobo' refers to the clay pot or bowl in which the skewers are served. It grew from the city's street carts and small shops, and it is one of the dishes Leshan people most associate with their own city.",
+          "method": "1. Cook chicken, offal, vegetables, tofu, and seaweed separately.<br>2. Thread each onto small bamboo skewers.<br>3. Chill the skewers until cold.<br>4. Steep in a pot of red chili oil or sesame-peppercorn broth.<br>5. Serve at street temperature, pay by counting skewers.",
+          "eatingGuide": "<b>Hold the skewer over the pot and eat in a couple of bites.</b> Pick a mix of meat and vegetable skewers — chicken skin, gizzard, and tofu skin are the classics. If you prefer less heat, choose the sesame-peppercorn (tengjiao) version. Count the sticks to pay, usually ¥1–3 each.",
+          "culturalCode": "<b>Cold, numbing, and eaten on the street at any hour.</b> Bobo chicken is Leshan's quintessential street snack — a pot of red oil and skewers shared from a cart or a small shop. It is one of the dishes locals are proudest to claim as their own.",
+          "honestTalk": "<b>It is cold, and the heat builds slowly.</b> The numbness creeps up on you, so pace yourself. The meat is pre-cooked, so focus on the flavor of the oil rather than expecting a hot, freshly-grilled bite. A full serving runs ¥30–50 per person."
+        },
+        {
+          "name": "Leshan Tofu Pudding（乐山豆腐脑）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Comfort Food",
+            "Local Classic"
+          ],
+          "description": "Not the sweet or plain tofu pudding you may know — Leshan's version is a whole bowl of silky soft tofu in a savory, thickened broth, topped with minced beef, dried chili, peanuts, pickles, and scallion, with a fried dough stick (youtiao) on the side. It is a complete breakfast in itself, eaten with a spoon, and a defining morning ritual of the city.",
+          "history": "Leshan tofu pudding is a local institution with its own style, quite different from the tofu pudding of other parts of Sichuan. The thick, savory broth and the beef topping turn it into a meal rather than a snack, and some shops have made nothing else for decades.",
+          "method": "1. Make soft, silken tofu from fresh soybeans.<br>2. Simmer a thickened, savory broth as the base.<br>3. Spoon the soft tofu into a bowl of hot broth.<br>4. Top with minced beef, dried chili, peanuts, pickles, and scallion.<br>5. Serve with a fried dough stick for dipping.",
+          "eatingGuide": "<b>Stir it up so the tofu, broth, and toppings mix.</b> Order a fried dough stick to dip into the hot broth. Ask for 'less chili' (少辣) if you need to — the default is quite spicy. Eat it for breakfast, the local time; the good shops sell out by mid-morning.",
+          "culturalCode": "<b>The bowl that starts a Leshan morning.</b> A big pot, a queue before 8 AM, and locals spooning hot tofu pudding with a youtiao — this is the city waking up. It is breakfast, comfort, and hometown pride in a single bowl.",
+          "honestTalk": "<b>It is savory and spicy, not sweet.</b> If you expect the sweet tofu dessert of southern China, this will surprise you. It is rich and filling — a full breakfast on its own. Expect ¥8–15 a bowl, and go before 9 AM to catch the best stalls."
+        },
+        {
+          "name": "Linjiang Shredded Eel（临江鳝丝）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Fresh-Spicy",
+            "Intangible Heritage",
+            "Banquet Dish"
+          ],
+          "description": "A Leshan delicacy built on skill: fresh rice-paddy eels deboned with an ox-bone knife into perfect, even shreds, then quick-fried in pork fat with pickled chilies, Sichuan pepper, and local herbs. The eel is firm and springy, the heat fresh and fragrant, and the technique is listed as an intangible cultural heritage item.",
+          "history": "Named for the Linjiang River area near Leshan, this dish grew from the region's rice paddies, where eels were plentiful. The signature knife-work — turning a whole eel into delicate shreds with a single bone knife — became a point of local pride and was eventually recognized as intangible cultural heritage.",
+          "method": "1. Select fresh rice-paddy eels, clean thoroughly.<br>2. Deboned each with an ox-bone knife into even shreds.<br>3. Heat pork fat until fragrant, add pickled chilies and Sichuan pepper.<br>4. Quick-fry the eel shreds over high heat.<br>5. Finish with local herbs and serve hot.",
+          "eatingGuide": "<b>The springy texture and fresh heat are the reward.</b> The eel should be firm, not mushy, with a clean bite. The spiciness is bright and fragrant rather than oily-heavy. Eat it with plain rice to catch the sauce, and don't miss the herbs that give it its local character.",
+          "culturalCode": "<b>Knife-work elevated to heritage.</b> Shredding a whole eel into even strands with a single bone knife is a skill passed down through generations — a reminder that Leshan's food is as much about technique as about flavor. It is the dish locals order to impress guests.",
+          "honestTalk": "<b>It is eel — the texture may surprise you.</b> The firm, slightly springy bite is the point, but not everyone loves it. Ask for it less spicy if you prefer, and make sure the eel is fresh — a reputable shop fries it to order rather than from a batch. It is a specialty dish, so expect a higher price."
+        },
+        {
+          "name": "Suji Fried Rice Puff Candy（苏稽米花糖）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Snack",
+            "Sweet-Crunchy",
+            "Traditional"
+          ],
+          "description": "A traditional Leshan sweet from the town of Suji: premium glutinous rice puffed in pork fat and bound with maltose syrup into snowy-white blocks studded with peanuts and sesame. Each bite shatters with a clean crunch, then melts into a delicate, nutty sweetness — the taste of Leshan's festivals and tea tables.",
+          "history": "Made in Suji, the same town famed for qiaojiao beef, rice puff candy has been a Leshan sweet for generations. It was a festival and gift tradition, made by hand in small batches, and it remains a beloved local snack that visitors carry home in boxes.",
+          "method": "1. Soak and steam premium glutinous rice, then dry it.<br>2. Puff the dried rice in hot pork fat until crisp.<br>3. Melt maltose syrup and bind the puffed rice together.<br>4. Mix in peanuts and sesame, press into blocks.<br>5. Cool, then cut into even pieces.",
+          "eatingGuide": "<b>Bite through the crunch, then let it melt.</b> The best pieces shatter cleanly without being hard. It is sweet, so one or two pieces with tea is the traditional way to enjoy it. Buy it fresh from a Suji maker or a reputable Leshan shop.",
+          "culturalCode": "<b>The sweet that marks a festival.</b> Rice puff candy is Leshan's answer to the gift-box tradition — crunchy, sweet, and made with the same patient, small-batch craft as the city's other specialties. It pairs with a cup of tea and a slow afternoon.",
+          "honestTalk": "<b>It is very sweet and very crunchy.</b> If you dislike sticky-sweet snacks, a small taste will do. Freshness matters — it goes soft if it sits too long, so buy from a shop with fast turnover. Keep it sealed to preserve the crunch."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "leshan-001",
+      "date": "November 16, 2026",
+      "region": "Sichuan · Leshan",
+      "dishes": [
+        {
+          "name": "Leshan Sweet-Skin Duck（乐山甜皮鸭）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Sweet-Savory",
+            "Roasted"
+          ],
+          "description": "Leshan's defining dish and the taste the whole city is proudest of. A whole duck is braised in a spiced soy broth until tender, then brushed with a glossy coat of maltose syrup and roasted or fried until the skin turns translucent, amber, and candy-crisp. Beneath the sweet, crackling skin lies meat that stays savory and juicy — the perfect sweet-meets-savory contrast.",
+          "history": "Sweet-skin duck is specific to Leshan and has been made here for generations. The exact balance between the savory braise and the sweet glaze is the mark of a good shop, and locals insist no other city gets it right. It is the dish Leshan people carry to relatives when they visit, sold by weight from shops across town.",
+          "method": "1. Braise a whole duck in a spiced soy broth until tender.<br>2. Lift out and air-dry the skin.<br>3. Brush evenly with a melted maltose-and-sugar glaze.<br>4. Roast or deep-fry until the skin is amber and crisp.<br>5. Chop into pieces and serve, ideally the same day.",
+          "eatingGuide": "<b>Eat the skin first — that is the whole point.</b> The sweet, glassy skin is the prize; the savory meat underneath is the reward. Buy it chopped to eat on the spot, or a whole one vacuum-packed to take home. It is best within a day, so don't let it sit.",
+          "culturalCode": "<b>The dish every Leshan person brings home.</b> A queue outside a sweet-duck shop, with ducks piled glossy in the window, is as much a part of Leshan as the Giant Buddha. It is not the roast duck of Beijing or Guangdong — the braise and the glaze are both uniquely local.",
+          "honestTalk": "<b>It looks sweet but it is not a dessert.</b> The glaze is a thin, caramelized layer over deeply savory meat. Find a shop with a queue and a fresh pile of ducks; avoid pre-chopped packs that have been sitting under glass. Expect to pay ¥40–70 for a whole duck."
+        },
+        {
+          "name": "Qiaojiao Beef Soup（跷脚牛肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Soup",
+            "Herbal",
+            "Comfort Food"
+          ],
+          "description": "A Leshan specialty whose name means 'crossed-leg beef' — beef slices and offal cooked in a light, fragrant broth scented with Chinese herbs, served in a bowl with a small dish of dry chili powder on the side. The broth is clear, clean, and warming; the beef is tender; and the dish is not spicy unless you dip it in the chili yourself.",
+          "history": "The dish comes from the Leshan area, tied to the local cattle trade and the tradition of using every part of the animal. The name is said to come from early customers who ate standing up with one foot propped on a stool, because the shops were so crowded. The herbs in the broth are a traditional, restorative touch — a lighter, warmer alternative to hotpot.",
+          "method": "1. Simmer beef bones with Chinese herbs into a clear, aromatic broth.<br>2. Slice beef and offal thinly.<br>3. Swirl each slice briefly in the hot broth until just cooked.<br>4. Serve in a bowl with broth, herbs, and a dish of dry chili dip.<br>5. Mix the chili powder with a little broth before dipping.",
+          "eatingGuide": "<b>Dip, don't pour.</b> The standard way is to mix the dry chili powder with a spoonful of broth, then dip each piece of beef in it. Drink the broth — it is the best part, clean and gently herbal. Order a mix of beef slices and offal to try both textures.",
+          "culturalCode": "<b>The warming bowl of the cattle town.</b> Qiaojiao beef is Leshan's answer to hotpot: lighter, cleaner, and rooted in the region's cattle culture. It is eaten by workers, families, and anyone who wants something restorative rather than fiery. The nearby town of Suji claims to be its true home.",
+          "honestTalk": "<b>The broth is the star, not the chili.</b> If you only taste the dip, you miss the point — the clear, herbal broth is what makes it special. It is a light meal, so add rice or a plate of greens to make it a full lunch. Expect ¥30–60 per person."
+        },
+        {
+          "name": "Bobo Chicken（钵钵鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Street Food",
+            "Cold",
+            "Spicy-Numbing"
+          ],
+          "description": "A Leshan street-food invention: skewers of cooked chicken, offal, vegetables, tofu, and seaweed, chilled and steeped in a pot of spiced chili oil — either the red chili-oil version or the sesame-and-peppercorn 'tengjiao' version. You pick the skewers you want, dip, and pay by the stick. Cold, numbing, fragrant, and dangerously moreish.",
+          "history": "Bobo chicken was invented in Leshan and spread across Sichuan; the name 'bobo' refers to the clay pot or bowl in which the skewers are served. It grew from the city's street carts and small shops, and it is one of the dishes Leshan people most associate with their own city.",
+          "method": "1. Cook chicken, offal, vegetables, tofu, and seaweed separately.<br>2. Thread each onto small bamboo skewers.<br>3. Chill the skewers until cold.<br>4. Steep in a pot of red chili oil or sesame-peppercorn broth.<br>5. Serve at street temperature, pay by counting skewers.",
+          "eatingGuide": "<b>Hold the skewer over the pot and eat in a couple of bites.</b> Pick a mix of meat and vegetable skewers — chicken skin, gizzard, and tofu skin are the classics. If you prefer less heat, choose the sesame-peppercorn (tengjiao) version. Count the sticks to pay, usually ¥1–3 each.",
+          "culturalCode": "<b>Cold, numbing, and eaten on the street at any hour.</b> Bobo chicken is Leshan's quintessential street snack — a pot of red oil and skewers shared from a cart or a small shop. It is one of the dishes locals are proudest to claim as their own.",
+          "honestTalk": "<b>It is cold, and the heat builds slowly.</b> The numbness creeps up on you, so pace yourself. The meat is pre-cooked, so focus on the flavor of the oil rather than expecting a hot, freshly-grilled bite. A full serving runs ¥30–50 per person."
+        },
+        {
+          "name": "Leshan Tofu Pudding（乐山豆腐脑）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Breakfast",
+            "Comfort Food",
+            "Local Classic"
+          ],
+          "description": "Not the sweet or plain tofu pudding you may know — Leshan's version is a whole bowl of silky soft tofu in a savory, thickened broth, topped with minced beef, dried chili, peanuts, pickles, and scallion, with a fried dough stick (youtiao) on the side. It is a complete breakfast in itself, eaten with a spoon, and a defining morning ritual of the city.",
+          "history": "Leshan tofu pudding is a local institution with its own style, quite different from the tofu pudding of other parts of Sichuan. The thick, savory broth and the beef topping turn it into a meal rather than a snack, and some shops have made nothing else for decades.",
+          "method": "1. Make soft, silken tofu from fresh soybeans.<br>2. Simmer a thickened, savory broth as the base.<br>3. Spoon the soft tofu into a bowl of hot broth.<br>4. Top with minced beef, dried chili, peanuts, pickles, and scallion.<br>5. Serve with a fried dough stick for dipping.",
+          "eatingGuide": "<b>Stir it up so the tofu, broth, and toppings mix.</b> Order a fried dough stick to dip into the hot broth. Ask for 'less chili' (少辣) if you need to — the default is quite spicy. Eat it for breakfast, the local time; the good shops sell out by mid-morning.",
+          "culturalCode": "<b>The bowl that starts a Leshan morning.</b> A big pot, a queue before 8 AM, and locals spooning hot tofu pudding with a youtiao — this is the city waking up. It is breakfast, comfort, and hometown pride in a single bowl.",
+          "honestTalk": "<b>It is savory and spicy, not sweet.</b> If you expect the sweet tofu dessert of southern China, this will surprise you. It is rich and filling — a full breakfast on its own. Expect ¥8–15 a bowl, and go before 9 AM to catch the best stalls."
+        },
+        {
+          "name": "Linjiang Shredded Eel（临江鳝丝）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Fresh-Spicy",
+            "Intangible Heritage",
+            "Banquet Dish"
+          ],
+          "description": "A Leshan delicacy built on skill: fresh rice-paddy eels deboned with an ox-bone knife into perfect, even shreds, then quick-fried in pork fat with pickled chilies, Sichuan pepper, and local herbs. The eel is firm and springy, the heat fresh and fragrant, and the technique is listed as an intangible cultural heritage item.",
+          "history": "Named for the Linjiang River area near Leshan, this dish grew from the region's rice paddies, where eels were plentiful. The signature knife-work — turning a whole eel into delicate shreds with a single bone knife — became a point of local pride and was eventually recognized as intangible cultural heritage.",
+          "method": "1. Select fresh rice-paddy eels, clean thoroughly.<br>2. Deboned each with an ox-bone knife into even shreds.<br>3. Heat pork fat until fragrant, add pickled chilies and Sichuan pepper.<br>4. Quick-fry the eel shreds over high heat.<br>5. Finish with local herbs and serve hot.",
+          "eatingGuide": "<b>The springy texture and fresh heat are the reward.</b> The eel should be firm, not mushy, with a clean bite. The spiciness is bright and fragrant rather than oily-heavy. Eat it with plain rice to catch the sauce, and don't miss the herbs that give it its local character.",
+          "culturalCode": "<b>Knife-work elevated to heritage.</b> Shredding a whole eel into even strands with a single bone knife is a skill passed down through generations — a reminder that Leshan's food is as much about technique as about flavor. It is the dish locals order to impress guests.",
+          "honestTalk": "<b>It is eel — the texture may surprise you.</b> The firm, slightly springy bite is the point, but not everyone loves it. Ask for it less spicy if you prefer, and make sure the eel is fresh — a reputable shop fries it to order rather than from a batch. It is a specialty dish, so expect a higher price."
+        },
+        {
+          "name": "Suji Fried Rice Puff Candy（苏稽米花糖）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Snack",
+            "Sweet-Crunchy",
+            "Traditional"
+          ],
+          "description": "A traditional Leshan sweet from the town of Suji: premium glutinous rice puffed in pork fat and bound with maltose syrup into snowy-white blocks studded with peanuts and sesame. Each bite shatters with a clean crunch, then melts into a delicate, nutty sweetness — the taste of Leshan's festivals and tea tables.",
+          "history": "Made in Suji, the same town famed for qiaojiao beef, rice puff candy has been a Leshan sweet for generations. It was a festival and gift tradition, made by hand in small batches, and it remains a beloved local snack that visitors carry home in boxes.",
+          "method": "1. Soak and steam premium glutinous rice, then dry it.<br>2. Puff the dried rice in hot pork fat until crisp.<br>3. Melt maltose syrup and bind the puffed rice together.<br>4. Mix in peanuts and sesame, press into blocks.<br>5. Cool, then cut into even pieces.",
+          "eatingGuide": "<b>Bite through the crunch, then let it melt.</b> The best pieces shatter cleanly without being hard. It is sweet, so one or two pieces with tea is the traditional way to enjoy it. Buy it fresh from a Suji maker or a reputable Leshan shop.",
+          "culturalCode": "<b>The sweet that marks a festival.</b> Rice puff candy is Leshan's answer to the gift-box tradition — crunchy, sweet, and made with the same patient, small-batch craft as the city's other specialties. It pairs with a cup of tea and a slow afternoon.",
+          "honestTalk": "<b>It is very sweet and very crunchy.</b> If you dislike sticky-sweet snacks, a small taste will do. Freshness matters — it goes soft if it sits too long, so buy from a shop with fast turnover. Keep it sealed to preserve the crunch."
+        }
+      ]
+    }
+  ]
+}
