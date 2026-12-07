@@ -118,6 +118,13 @@
    "name_zh": "四川·乐山",
    "dish_count": 6,
    "status": "live"
+  },
+  {
+   "id": "yaan",
+   "name_en": "Sichuan · Ya'an",
+   "name_zh": "四川·雅安",
+   "dish_count": 6,
+   "status": "live"
   }
  ]
 }

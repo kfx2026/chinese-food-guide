@@ -1,0 +1,203 @@
+{
+  "id": "yaan",
+  "name_en": "Sichuan · Ya'an",
+  "name_zh": "四川·雅安",
+  "en": [
+    {
+      "id": "yaan-001",
+      "date": "December 7, 2026",
+      "region": "Sichuan · Ya'an",
+      "dishes": [
+        {
+          "name": "Claypot Ya'an Fish（砂锅雅鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Claypot",
+            "Fresh-Water Fish"
+          ],
+          "description": "The dish that carries Ya'an's name, and the first of the city's 'Three Treasures' (Ya rain, Ya fish, Ya girls). The Ya fish is a cold-water carp found only in the clear streams around Ya'an — legend says it has a sword-shaped bone in its head. It is braised whole in a claypot with ham, chicken, shiitake, and bamboo shoots until the broth turns milky and the meat is delicate and sweet.",
+          "history": "Ya fish has been a tribute and banquet dish for centuries, tied to the rivers that pour off the western Sichuan mountains. The claypot preparation — a whole fish simmered gently with ham and mushrooms — is the local way of honoring a fish so precious it was once reserved for special occasions.",
+          "method": "1. Select a fresh Ya fish, clean and score lightly.<br>2. Layer ham, chicken, shiitake, and bamboo shoots in a claypot.<br>3. Add the fish and cold water, bring to a gentle simmer.<br>4. Skim and simmer slowly until the broth turns milky white.<br>5. Season lightly and serve bubbling in the claypot.",
+          "eatingGuide": "<b>Drink the broth first — it is the soul of the dish.</b> The milk-white broth is rich, clean, and deeply savory without a trace of fishiness. Then lift the tender flesh from the bone. Look for the legendary sword-shaped bone in the head — locals keep it as a small souvenir. Eat it with rice and share the pot family-style.",
+          "culturalCode": "<b>The fish that gave the city its name.</b> Ya'an's 'Three Treasures' begin with the Ya fish, a symbol of the clean mountain water that defines this rainy city. A claypot of Ya fish is what locals order to welcome guests — a dish that can only be truly made here, with fish that live only here.",
+          "honestTalk": "<b>True wild Ya fish is now rare and protected.</b> Most restaurants use farmed or substitute fish, which still taste excellent in the claypot. The sword-shaped bone is a fun talking point, not an everyday guarantee. Expect ¥80–150 for a full pot serving two to four people."
+        },
+        {
+          "name": "Yingjing Bang Bang Chicken（荥经棒棒鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cold Dish",
+            "Intangible Heritage",
+            "Numbing-Spicy"
+          ],
+          "description": "A famed cold chicken from Yingjing county, named for the wooden stick — 'bangbang' — used to beat the cooked chicken so the meat tears into shreds that drink up sauce. The shredded chicken is tossed with a dark, aromatic sauce of chili oil, Sichuan pepper, sesame, and aged soy, finished with a handful of crisp roasted peanuts.",
+          "history": "Bang bang chicken has been made in Yingjing for over a century and is a recognized intangible cultural heritage item. The name and the sound of the stick against the chopping board are part of the ritual — the beating breaks the fibers so every strand of meat absorbs the sauce. It spread from Yingjing across Sichuan and beyond.",
+          "method": "1. Poach a whole chicken until just cooked, then cool.<br>2. Beat the meat with a wooden stick to loosen the fibers.<br>3. Tear the chicken into fine shreds by hand.<br>4. Mix chili oil, Sichuan pepper, sesame, and aged soy into a dark sauce.<br>5. Toss the shreds in the sauce, top with roasted peanuts.",
+          "eatingGuide": "<b>Mix everything well so every strand is coated.</b> The joy is in the texture — soft, sauce-soaked shreds with a slow, numbing heat and a nutty crunch from the peanuts. It is a cold dish, perfect as a starter or with rice. Order it extra 'ma' (numbing) if you enjoy Sichuan pepper.",
+          "culturalCode": "<b>A dish you can hear being made.</b> The rhythmic thud of the bangbang stick is the soundtrack of Yingjing's food stalls. It is humble chicken elevated by technique and a sauce built on the region's famous Hanyuan pepper — a reminder that Ya'an's food is as much craft as flavor.",
+          "honestTalk": "<b>It is a cold, spicy, nutty salad — not a hot entrée.</b> If you dislike numbing spice or cold meat, this may not be for you. The sauce is the star; a good shop balances the chili oil so it is fragrant rather than harsh. Expect ¥20–40 per portion."
+        },
+        {
+          "name": "Ya'an Tata Noodles（雅安挞挞面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Handmade Noodles",
+            "Street Food",
+            "Local Classic"
+          ],
+          "description": "Ya'an's signature noodle, named for the 'tata' — the sound of dough slapped against the board. Hand-kneaded dough is folded, stretched, and beaten until it forms a wide, thick, satisfyingly chewy ribbon, served in a clean broth or dressed with chili oil, minced pork, and pickled greens. It is the everyday noodle of the city.",
+          "history": "Tata noodles come from Ya'an's tradition of hand-pulled wheat noodles, made fresh to order by street vendors and small shops. The name captures the slap of dough on the work surface, a sound that still echoes through the city's breakfast stalls. It is breakfast, lunch, and comfort food rolled into one.",
+          "method": "1. Knead wheat flour with water and a little salt into smooth dough.<br>2. Fold and slap the dough against the board until springy.<br>3. Stretch and cut into wide, thick ribbons.<br>4. Boil briefly, then top with minced pork, chili oil, and pickled greens.<br>5. Serve in broth or dry with sauce.",
+          "eatingGuide": "<b>Eat it fresh — the chewiness fades as it sits.</b> The wide ribbon should be springy with a satisfying bite. Order it 'dry' (干拌) with chili oil and minced pork, or in a light broth for a gentler start to the day. Slurp it down while it is hot; this is street food at its most honest.",
+          "culturalCode": "<b>The slap that wakes the city.</b> The sound of dough hitting the board is Ya'an's morning alarm clock. Tata noodles are unglamorous, filling, and made one bowl at a time — the food of a mountain town that values the simple, well-made thing.",
+          "honestTalk": "<b>It is heavy, chewy wheat — a full meal in a bowl.</b> If you prefer thin, delicate noodles, this will feel substantial. It is best eaten freshly slapped by a vendor who makes it to order. Expect ¥8–15 a bowl."
+        },
+        {
+          "name": "Hanyuan Jar-Cured Pork（汉源坛子肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cured Meat",
+            "Traditional",
+            "Mountain Flavor"
+          ],
+          "description": "A Hanyuan county specialty of cured pork belly layered with salt and spices in a sealed earthenware jar for months, until the fat turns translucent and the meat develops a deep, mellow umami. It is usually steamed or stir-fried with chilies and garlic, the rich cured fat melting into whatever it touches.",
+          "history": "Hanyuan, tucked in the mountains south of Ya'an, developed jar-curing as a way to preserve pork through the seasons without refrigeration. The sealed jar keeps air out and flavor in, turning a humble cut into a prized ingredient. It remains a defining taste of the region's mountain tables.",
+          "method": "1. Cut pork belly into thick pieces and salt generously.<br>2. Pack into an earthenware jar with spices in tight layers.<br>3. Seal the jar and cure for two to three months.<br>4. Slice the cured pork thinly.<br>5. Steam, or stir-fry with chilies and garlic until the fat is glossy.",
+          "eatingGuide": "<b>Let the cured fat be the flavor, not the enemy.</b> Well-made jar-cured pork has fat that is translucent and fragrant rather than greasy. Eat it with plain rice and a plate of greens — the salt and umami of the meat carry the meal. A little goes a long way.",
+          "culturalCode": "<b>The taste of a mountain pantry.</b> Jar-cured pork is preservation as craft, a record of how Ya'an's mountain people fed themselves through the year. The earthenware jar is as much a part of the recipe as the pork itself.",
+          "honestTalk": "<b>It is salty, fatty, and intensely savory.</b> If you are watching salt or fat, treat it as a seasoning rather than a main. It is best at its source in Hanyuan, where the curing is done the traditional way. Expect ¥30–60 for a home-style portion."
+        },
+        {
+          "name": "Shimian Barbecue（石棉烧烤）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Barbecue",
+            "Night Market",
+            "Charcoal-Grilled"
+          ],
+          "description": "Shimian county's charcoal barbecue, famed across western Sichuan for its thin, hand-cut meats marinated and grilled over open charcoal until smoky and caramelized at the edges. Beef, lamb, pork, and offal are the staples, finished with a dusting of cumin, chili, and crushed Sichuan pepper.",
+          "history": "Shimian, a county town on the route into the mountains, built its reputation on open-charcoal grilling. The thin cuts and hot coals give the meat a char that the region's fans travel for, turning a small-town barbecue into a destination in its own right.",
+          "method": "1. Slice beef, lamb, and pork very thinly against the grain.<br>2. Marinate with soy, cumin, and chili.<br>3. Grill over hot charcoal, turning quickly for a charred edge.<br>4. Dust with cumin, chili, and crushed Sichuan pepper.<br>5. Serve sizzling, often with dipping powder on the side.",
+          "eatingGuide": "<b>Eat it straight off the grill, while the edges are still crisp.</b> The contrast between charred exterior and juicy interior is the whole point. Order a mix of meats and offal, and pair it with cold beer. Don't be shy about the cumin and pepper — that is the Shimian signature.",
+          "culturalCode": "<b>The smoky heart of a mountain town's nights.</b> Shimian barbecue is social, smoky, and unapologetically charred — the kind of food that turns a stop on the road into a memory. It is the dish locals recommend when they want to show off their county.",
+          "honestTalk": "<b>It is greasy, smoky, and best eaten standing or at a plastic table.</b> The char is intentional — don't mistake it for burnt. If you prefer lighter food, order more vegetables and less offal. Expect ¥50–100 per person for a proper spread."
+        },
+        {
+          "name": "Mengding Mountain Cured Pork（蒙顶山腊肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cured Meat",
+            "Mountain Flavor",
+            "Smoked"
+          ],
+          "description": "Smoked cured pork from the villages around Mengding Mountain, the tea mountain that rises above Ya'an. Pork belly and leg are dry-rubbed with salt, pepper, and local spices, then hung and slow-smoked over the wood of fruit trees and tea bushes until the meat takes on a deep, woody fragrance and a glistening layer of fat.",
+          "history": "Mengding Mountain is one of China's oldest tea-growing regions, and the villages on its slopes have cured and smoked pork for as long as they have picked tea. The smoke from local woods gives the meat a character tied to the mountain itself — the taste of a place where tea and pork share the same hills.",
+          "method": "1. Rub pork belly and leg with salt, pepper, and spices.<br>2. Press and cure for several days.<br>3. Hang and slow-smoke over fruit-tree and tea-bush wood.<br>4. Age until the fat turns translucent and fragrant.<br>5. Slice and steam, or stir-fry with garlic shoots and chili.",
+          "eatingGuide": "<b>Steam it to let the smoky, woody flavor come through.</b> Thin slices of the cured pork, lightly steamed or quick-fried with garlic shoots, are the classic way to eat it. The fat should be glossy and the meat deeply savory. Eat with rice and a hot cup of Mengding tea to cut the richness.",
+          "culturalCode": "<b>Tea mountain smoke, cured into meat.</b> Mengding pork carries the smell of the woods that grow China's oldest tea. It is food tied to a landscape — a taste of the slopes where tea and smoke and pork have shared a history for centuries.",
+          "honestTalk": "<b>It is intensely smoky and salty — a flavor, not a light bite.</b> If you are sensitive to strong cured flavors, order a small portion first. The best is bought from a village maker on the mountain rather than a tourist shop. Expect ¥40–80 per home-style serving."
+        }
+      ]
+    }
+  ],
+  "zh": [
+    {
+      "id": "yaan-001",
+      "date": "December 7, 2026",
+      "region": "Sichuan · Ya'an",
+      "dishes": [
+        {
+          "name": "Claypot Ya'an Fish（砂锅雅鱼）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Signature",
+            "Claypot",
+            "Fresh-Water Fish"
+          ],
+          "description": "The dish that carries Ya'an's name, and the first of the city's 'Three Treasures' (Ya rain, Ya fish, Ya girls). The Ya fish is a cold-water carp found only in the clear streams around Ya'an — legend says it has a sword-shaped bone in its head. It is braised whole in a claypot with ham, chicken, shiitake, and bamboo shoots until the broth turns milky and the meat is delicate and sweet.",
+          "history": "Ya fish has been a tribute and banquet dish for centuries, tied to the rivers that pour off the western Sichuan mountains. The claypot preparation — a whole fish simmered gently with ham and mushrooms — is the local way of honoring a fish so precious it was once reserved for special occasions.",
+          "method": "1. Select a fresh Ya fish, clean and score lightly.<br>2. Layer ham, chicken, shiitake, and bamboo shoots in a claypot.<br>3. Add the fish and cold water, bring to a gentle simmer.<br>4. Skim and simmer slowly until the broth turns milky white.<br>5. Season lightly and serve bubbling in the claypot.",
+          "eatingGuide": "<b>Drink the broth first — it is the soul of the dish.</b> The milk-white broth is rich, clean, and deeply savory without a trace of fishiness. Then lift the tender flesh from the bone. Look for the legendary sword-shaped bone in the head — locals keep it as a small souvenir. Eat it with rice and share the pot family-style.",
+          "culturalCode": "<b>The fish that gave the city its name.</b> Ya'an's 'Three Treasures' begin with the Ya fish, a symbol of the clean mountain water that defines this rainy city. A claypot of Ya fish is what locals order to welcome guests — a dish that can only be truly made here, with fish that live only here.",
+          "honestTalk": "<b>True wild Ya fish is now rare and protected.</b> Most restaurants use farmed or substitute fish, which still taste excellent in the claypot. The sword-shaped bone is a fun talking point, not an everyday guarantee. Expect ¥80–150 for a full pot serving two to four people."
+        },
+        {
+          "name": "Yingjing Bang Bang Chicken（荥经棒棒鸡）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cold Dish",
+            "Intangible Heritage",
+            "Numbing-Spicy"
+          ],
+          "description": "A famed cold chicken from Yingjing county, named for the wooden stick — 'bangbang' — used to beat the cooked chicken so the meat tears into shreds that drink up sauce. The shredded chicken is tossed with a dark, aromatic sauce of chili oil, Sichuan pepper, sesame, and aged soy, finished with a handful of crisp roasted peanuts.",
+          "history": "Bang bang chicken has been made in Yingjing for over a century and is a recognized intangible cultural heritage item. The name and the sound of the stick against the chopping board are part of the ritual — the beating breaks the fibers so every strand of meat absorbs the sauce. It spread from Yingjing across Sichuan and beyond.",
+          "method": "1. Poach a whole chicken until just cooked, then cool.<br>2. Beat the meat with a wooden stick to loosen the fibers.<br>3. Tear the chicken into fine shreds by hand.<br>4. Mix chili oil, Sichuan pepper, sesame, and aged soy into a dark sauce.<br>5. Toss the shreds in the sauce, top with roasted peanuts.",
+          "eatingGuide": "<b>Mix everything well so every strand is coated.</b> The joy is in the texture — soft, sauce-soaked shreds with a slow, numbing heat and a nutty crunch from the peanuts. It is a cold dish, perfect as a starter or with rice. Order it extra 'ma' (numbing) if you enjoy Sichuan pepper.",
+          "culturalCode": "<b>A dish you can hear being made.</b> The rhythmic thud of the bangbang stick is the soundtrack of Yingjing's food stalls. It is humble chicken elevated by technique and a sauce built on the region's famous Hanyuan pepper — a reminder that Ya'an's food is as much craft as flavor.",
+          "honestTalk": "<b>It is a cold, spicy, nutty salad — not a hot entrée.</b> If you dislike numbing spice or cold meat, this may not be for you. The sauce is the star; a good shop balances the chili oil so it is fragrant rather than harsh. Expect ¥20–40 per portion."
+        },
+        {
+          "name": "Ya'an Tata Noodles（雅安挞挞面）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Handmade Noodles",
+            "Street Food",
+            "Local Classic"
+          ],
+          "description": "Ya'an's signature noodle, named for the 'tata' — the sound of dough slapped against the board. Hand-kneaded dough is folded, stretched, and beaten until it forms a wide, thick, satisfyingly chewy ribbon, served in a clean broth or dressed with chili oil, minced pork, and pickled greens. It is the everyday noodle of the city.",
+          "history": "Tata noodles come from Ya'an's tradition of hand-pulled wheat noodles, made fresh to order by street vendors and small shops. The name captures the slap of dough on the work surface, a sound that still echoes through the city's breakfast stalls. It is breakfast, lunch, and comfort food rolled into one.",
+          "method": "1. Knead wheat flour with water and a little salt into smooth dough.<br>2. Fold and slap the dough against the board until springy.<br>3. Stretch and cut into wide, thick ribbons.<br>4. Boil briefly, then top with minced pork, chili oil, and pickled greens.<br>5. Serve in broth or dry with sauce.",
+          "eatingGuide": "<b>Eat it fresh — the chewiness fades as it sits.</b> The wide ribbon should be springy with a satisfying bite. Order it 'dry' (干拌) with chili oil and minced pork, or in a light broth for a gentler start to the day. Slurp it down while it is hot; this is street food at its most honest.",
+          "culturalCode": "<b>The slap that wakes the city.</b> The sound of dough hitting the board is Ya'an's morning alarm clock. Tata noodles are unglamorous, filling, and made one bowl at a time — the food of a mountain town that values the simple, well-made thing.",
+          "honestTalk": "<b>It is heavy, chewy wheat — a full meal in a bowl.</b> If you prefer thin, delicate noodles, this will feel substantial. It is best eaten freshly slapped by a vendor who makes it to order. Expect ¥8–15 a bowl."
+        },
+        {
+          "name": "Hanyuan Jar-Cured Pork（汉源坛子肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cured Meat",
+            "Traditional",
+            "Mountain Flavor"
+          ],
+          "description": "A Hanyuan county specialty of cured pork belly layered with salt and spices in a sealed earthenware jar for months, until the fat turns translucent and the meat develops a deep, mellow umami. It is usually steamed or stir-fried with chilies and garlic, the rich cured fat melting into whatever it touches.",
+          "history": "Hanyuan, tucked in the mountains south of Ya'an, developed jar-curing as a way to preserve pork through the seasons without refrigeration. The sealed jar keeps air out and flavor in, turning a humble cut into a prized ingredient. It remains a defining taste of the region's mountain tables.",
+          "method": "1. Cut pork belly into thick pieces and salt generously.<br>2. Pack into an earthenware jar with spices in tight layers.<br>3. Seal the jar and cure for two to three months.<br>4. Slice the cured pork thinly.<br>5. Steam, or stir-fry with chilies and garlic until the fat is glossy.",
+          "eatingGuide": "<b>Let the cured fat be the flavor, not the enemy.</b> Well-made jar-cured pork has fat that is translucent and fragrant rather than greasy. Eat it with plain rice and a plate of greens — the salt and umami of the meat carry the meal. A little goes a long way.",
+          "culturalCode": "<b>The taste of a mountain pantry.</b> Jar-cured pork is preservation as craft, a record of how Ya'an's mountain people fed themselves through the year. The earthenware jar is as much a part of the recipe as the pork itself.",
+          "honestTalk": "<b>It is salty, fatty, and intensely savory.</b> If you are watching salt or fat, treat it as a seasoning rather than a main. It is best at its source in Hanyuan, where the curing is done the traditional way. Expect ¥30–60 for a home-style portion."
+        },
+        {
+          "name": "Shimian Barbecue（石棉烧烤）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Barbecue",
+            "Night Market",
+            "Charcoal-Grilled"
+          ],
+          "description": "Shimian county's charcoal barbecue, famed across western Sichuan for its thin, hand-cut meats marinated and grilled over open charcoal until smoky and caramelized at the edges. Beef, lamb, pork, and offal are the staples, finished with a dusting of cumin, chili, and crushed Sichuan pepper.",
+          "history": "Shimian, a county town on the route into the mountains, built its reputation on open-charcoal grilling. The thin cuts and hot coals give the meat a char that the region's fans travel for, turning a small-town barbecue into a destination in its own right.",
+          "method": "1. Slice beef, lamb, and pork very thinly against the grain.<br>2. Marinate with soy, cumin, and chili.<br>3. Grill over hot charcoal, turning quickly for a charred edge.<br>4. Dust with cumin, chili, and crushed Sichuan pepper.<br>5. Serve sizzling, often with dipping powder on the side.",
+          "eatingGuide": "<b>Eat it straight off the grill, while the edges are still crisp.</b> The contrast between charred exterior and juicy interior is the whole point. Order a mix of meats and offal, and pair it with cold beer. Don't be shy about the cumin and pepper — that is the Shimian signature.",
+          "culturalCode": "<b>The smoky heart of a mountain town's nights.</b> Shimian barbecue is social, smoky, and unapologetically charred — the kind of food that turns a stop on the road into a memory. It is the dish locals recommend when they want to show off their county.",
+          "honestTalk": "<b>It is greasy, smoky, and best eaten standing or at a plastic table.</b> The char is intentional — don't mistake it for burnt. If you prefer lighter food, order more vegetables and less offal. Expect ¥50–100 per person for a proper spread."
+        },
+        {
+          "name": "Mengding Mountain Cured Pork（蒙顶山腊肉）",
+          "image": "images/chinese-food-hero.png",
+          "tags": [
+            "Cured Meat",
+            "Mountain Flavor",
+            "Smoked"
+          ],
+          "description": "Smoked cured pork from the villages around Mengding Mountain, the tea mountain that rises above Ya'an. Pork belly and leg are dry-rubbed with salt, pepper, and local spices, then hung and slow-smoked over the wood of fruit trees and tea bushes until the meat takes on a deep, woody fragrance and a glistening layer of fat.",
+          "history": "Mengding Mountain is one of China's oldest tea-growing regions, and the villages on its slopes have cured and smoked pork for as long as they have picked tea. The smoke from local woods gives the meat a character tied to the mountain itself — the taste of a place where tea and pork share the same hills.",
+          "method": "1. Rub pork belly and leg with salt, pepper, and spices.<br>2. Press and cure for several days.<br>3. Hang and slow-smoke over fruit-tree and tea-bush wood.<br>4. Age until the fat turns translucent and fragrant.<br>5. Slice and steam, or stir-fry with garlic shoots and chili.",
+          "eatingGuide": "<b>Steam it to let the smoky, woody flavor come through.</b> Thin slices of the cured pork, lightly steamed or quick-fried with garlic shoots, are the classic way to eat it. The fat should be glossy and the meat deeply savory. Eat with rice and a hot cup of Mengding tea to cut the richness.",
+          "culturalCode": "<b>Tea mountain smoke, cured into meat.</b> Mengding pork carries the smell of the woods that grow China's oldest tea. It is food tied to a landscape — a taste of the slopes where tea and smoke and pork have shared a history for centuries.",
+          "honestTalk": "<b>It is intensely smoky and salty — a flavor, not a light bite.</b> If you are sensitive to strong cured flavors, order a small portion first. The best is bought from a village maker on the mountain rather than a tourist shop. Expect ¥40–80 per home-style serving."
+        }
+      ]
+    }
+  ]
+}
